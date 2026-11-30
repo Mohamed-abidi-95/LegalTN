@@ -74,6 +74,7 @@ def main():
     p.add_argument("--rapports", required=True)
     p.add_argument("--rag-hybride", action="store_true", help="passages = hybride top k (encodeur e5)")
     p.add_argument("--k-hybride", type=int, default=5)
+    p.add_argument("--reclasseur", default=None, help="cross-encoder pour reclasser le top 20 (ex. BAAI/bge-reranker-v2-m3)")
     p.add_argument("--variantes", default="P0,P1,P2,P3", help="sous-ensemble a evaluer (P2V est derive de P2)")
     a = p.parse_args()
     jeu = verifier_jeu(a.jeu)
@@ -82,6 +83,12 @@ def main():
     questions = list(lire(jeu))
     exemples = exemples_few_shot(questions, corpus)
     index = None
+    reclasseur = None
+    if a.reclasseur:
+        import torch
+        from sentence_transformers import CrossEncoder
+        reclasseur = CrossEncoder(a.reclasseur, device="cuda" if torch.cuda.is_available() else "cpu", max_length=512,
+                                  model_kwargs={"torch_dtype": torch.float16} if torch.cuda.is_available() else {})
     if a.rag_hybride:
         from retrieval.dense import IndexDense, MODELE_DEFAUT as MODELE_DENSE
         index = IndexDense(corpus, MODELE_DENSE)
@@ -92,7 +99,7 @@ def main():
             continue
         sorties = {}
         for v in a.variantes.split(","):
-            sorties[v] = rag.repondre_rag(q["question"], corpus, v, a.modele, exemples, index=index, k_hybride=a.k_hybride)
+            sorties[v] = rag.repondre_rag(q["question"], corpus, v, a.modele, exemples, index=index, k_hybride=a.k_hybride, reclasseur=reclasseur)
         p2 = sorties.get("P2")
         if p2 is None:
             lignes.append({"id": q["id"], "langue": q["langue"], "dans_perimetre": q["type"] == "dans_perimetre",

@@ -1,0 +1,66 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:   2%|▏         | 9/393 [00:00<00:15, 25.21it/s]Loading weights:   6%|▋         | 25/393 [00:00<00:06, 56.44it/s]Loading weights:   8%|▊         | 33/393 [00:00<00:06, 55.83it/s]Loading weights:  10%|█         | 41/393 [00:00<00:06, 57.75it/s]Loading weights:  12%|█▏        | 48/393 [00:01<00:07, 44.38it/s]Loading weights:  14%|█▎        | 54/393 [00:01<00:07, 45.00it/s]Loading weights:  16%|█▌        | 63/393 [00:01<00:08, 41.12it/s]Loading weights:  19%|█▊        | 73/393 [00:01<00:06, 47.92it/s]Loading weights:  20%|██        | 79/393 [00:01<00:07, 42.81it/s]Loading weights:  23%|██▎       | 91/393 [00:01<00:05, 52.75it/s]Loading weights:  25%|██▍       | 97/393 [00:02<00:06, 49.05it/s]Loading weights:  26%|██▌       | 103/393 [00:02<00:05, 50.46it/s]Loading weights:  28%|██▊       | 110/393 [00:02<00:06, 42.31it/s]Loading weights:  30%|██▉       | 117/393 [00:02<00:05, 47.02it/s]Loading weights:  32%|███▏      | 127/393 [00:02<00:04, 54.14it/s]Loading weights:  34%|███▍      | 133/393 [00:02<00:06, 41.08it/s]Loading weights:  36%|███▋      | 143/393 [00:03<00:05, 46.92it/s]Loading weights:  38%|███▊      | 149/393 [00:03<00:05, 48.80it/s]Loading weights:  40%|████      | 159/393 [00:03<00:04, 47.18it/s]Loading weights:  43%|████▎     | 169/393 [00:03<00:04, 50.45it/s]Loading weights:  45%|████▍     | 176/393 [00:03<00:04, 48.11it/s]Loading weights:  47%|████▋     | 185/393 [00:03<00:04, 49.44it/s]Loading weights:  49%|████▊     | 191/393 [00:04<00:04, 46.87it/s]Loading weights:  50%|█████     | 197/393 [00:04<00:04, 48.54it/s]Loading weights:  52%|█████▏    | 205/393 [00:04<00:03, 52.66it/s]Loading weights:  54%|█████▍    | 213/393 [00:04<00:03, 47.73it/s]Loading weights:  55%|█████▌    | 218/393 [00:04<00:03, 46.21it/s]Loading weights:  57%|█████▋    | 224/393 [00:04<00:03, 43.88it/s]Loading weights:  61%|██████    | 238/393 [00:04<00:02, 53.28it/s]Loading weights:  62%|██████▏   | 245/393 [00:05<00:02, 51.77it/s]Loading weights:  65%|██████▌   | 256/393 [00:05<00:02, 58.94it/s]Loading weights:  67%|██████▋   | 265/393 [00:05<00:02, 59.90it/s]Loading weights:  69%|██████▉   | 271/393 [00:05<00:02, 55.11it/s]Loading weights:  72%|███████▏  | 281/393 [00:05<00:01, 58.78it/s]Loading weights:  73%|███████▎  | 287/393 [00:05<00:01, 55.46it/s]Loading weights:  76%|███████▌  | 299/393 [00:05<00:01, 63.22it/s]Loading weights:  78%|███████▊  | 306/393 [00:06<00:01, 59.88it/s]Loading weights:  80%|███████▉  | 313/393 [00:06<00:01, 56.98it/s]Loading weights:  82%|████████▏ | 321/393 [00:06<00:01, 55.90it/s]Loading weights:  83%|████████▎ | 328/393 [00:06<00:01, 53.34it/s]Loading weights:  86%|████████▌ | 337/393 [00:06<00:01, 55.41it/s]Loading weights:  88%|████████▊ | 345/393 [00:06<00:00, 54.47it/s]Loading weights:  89%|████████▉ | 351/393 [00:06<00:00, 51.91it/s]Loading weights:  92%|█████████▏| 360/393 [00:07<00:00, 60.61it/s]Loading weights:  93%|█████████▎| 367/393 [00:07<00:00, 60.22it/s]Loading weights:  95%|█████████▌| 374/393 [00:07<00:00, 53.88it/s]Loading weights:  97%|█████████▋| 380/393 [00:07<00:00, 44.38it/s]Loading weights: 100%|██████████| 393/393 [00:07<00:00, 51.50it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   2%|▏         | 4/199 [00:00<00:09, 20.70it/s]Loading weights:   4%|▎         | 7/199 [00:00<00:12, 15.92it/s]Loading weights:   5%|▍         | 9/199 [00:00<00:16, 11.87it/s]Loading weights:  11%|█         | 21/199 [00:00<00:05, 33.06it/s]Loading weights:  16%|█▌        | 31/199 [00:01<00:04, 34.86it/s]Loading weights:  18%|█▊        | 36/199 [00:01<00:05, 31.68it/s]Loading weights:  20%|██        | 40/199 [00:01<00:05, 28.19it/s]Loading weights:  22%|██▏       | 44/199 [00:01<00:05, 29.29it/s]Loading weights:  28%|██▊       | 55/199 [00:01<00:03, 43.26it/s]Loading weights:  32%|███▏      | 63/199 [00:01<00:02, 47.09it/s]Loading weights:  36%|███▌      | 72/199 [00:01<00:02, 53.02it/s]Loading weights:  39%|███▉      | 78/199 [00:02<00:02, 50.59it/s]Loading weights:  42%|████▏     | 84/199 [00:02<00:02, 48.91it/s]Loading weights:  46%|████▌     | 91/199 [00:02<00:02, 53.80it/s]Loading weights: 100%|██████████| 199/199 [00:02<00:00, 83.83it/s]
+D02 {'P2': (['118'], False), 'P2V': (['118'], False)}
+D03 {'P2': (['124'], False), 'P2V': (['124'], False)}
+D04 {'P2': (['140'], False), 'P2V': (['140'], False)}
+D05 {'P2': (['147', '148'], False), 'P2V': (['147', '148'], False)}
+D06 {'P2': (['183'], False), 'P2V': (['183'], False)}
+D07 {'P2': (['193'], False), 'P2V': (['193'], False)}
+D08 {'P2': (['268'], False), 'P2V': (['268'], False)}
+D09 {'P2': (['366'], False), 'P2V': (['366'], False)}
+D10 {'P2': (['402'], False), 'P2V': (['402'], False)}
+D11 {'P2': (['252'], False), 'P2V': (['252'], False)}
+D12 {'P2': (['68'], False), 'P2V': (['68'], False)}
+D13 {'P2': (['118'], False), 'P2V': (['118'], False)}
+D15 {'P2': ([], True), 'P2V': ([], True)}
+D16 {'P2': ([], True), 'P2V': ([], True)}
+D17 {'P2': ([], True), 'P2V': ([], True)}
+D18 {'P2': ([], True), 'P2V': ([], True)}
+D19 {'P2': (['14 quater'], False), 'P2V': (['14 quater'], False)}
+D20 {'P2': ([], True), 'P2V': ([], True)}
+D21 {'P2': ([], True), 'P2V': ([], True)}
+D22 {'P2': ([], True), 'P2V': ([], True)}
+D23 {'P2': ([], True), 'P2V': ([], True)}
+D24 {'P2': ([], True), 'P2V': ([], True)}
+D25 {'P2': ([], True), 'P2V': ([], True)}
+D26 {'P2': ([], True), 'P2V': ([], True)}
+D27 {'P2': ([], True), 'P2V': ([], True)}
+D28 {'P2': ([], True), 'P2V': ([], True)}
+D29 {'P2': (['22', '371'], False), 'P2V': (['22', '371'], False)}
+D30 {'P2': (['371'], False), 'P2V': (['371'], False)}
+D31 {'P2': (['79', '82'], False), 'P2V': (['79', '82'], False)}
+D32 {'P2': (['79'], False), 'P2V': (['79'], False)}
+D33 {'P2': (['85'], False), 'P2V': (['85'], False)}
+D34 {'P2': (['122'], False), 'P2V': (['122'], False)}
+D35 {'P2': (['112'], False), 'P2V': (['112'], False)}
+D36 {'P2': (['149'], False), 'P2V': (['149'], False)}
+D37 {'P2': (['160'], False), 'P2V': (['160'], False)}
+D38 {'P2': ([], True), 'P2V': ([], True)}
+D39 {'P2': (['191'], False), 'P2V': (['191'], False)}
+D40 {'P2': (['216'], False), 'P2V': (['216'], False)}
+D41 {'P2': (['232'], False), 'P2V': (['232'], False)}
+D42 {'P2': (['186'], False), 'P2V': (['186'], False)}
+D43 {'P2': ([], True), 'P2V': ([], True)}
+D44 {'P2': ([], True), 'P2V': ([], True)}
+D45 {'P2': ([], True), 'P2V': ([], True)}
+D46 {'P2': ([], True), 'P2V': ([], True)}
+D47 {'P2': ([], True), 'P2V': ([], True)}
+D48 {'P2': ([], True), 'P2V': ([], True)}
+D49 {'P2': ([], True), 'P2V': ([], True)}
+D50 {'P2': ([], True), 'P2V': ([], True)}
+D51 {'P2': ([], True), 'P2V': ([], True)}
+D52 {'P2': ([], True), 'P2V': ([], True)}
+D53 {'P2': ([], True), 'P2V': ([], True)}
+D54 {'P2': ([], True), 'P2V': ([], True)}
+D55 {'P2': ([], True), 'P2V': ([], True)}
+D56 {'P2': ([], True), 'P2V': ([], True)}
+{"jeu": "questions_dev_v2.csv", "sha256_jeu": "9c616a6c73e36b5cfe8c36429f9568bbfa194f8e5f4fa5c84f7994273d59deb8", "modele": "gemini-3.1-flash-lite", "temperature": 0, "graine": 2026, "k_passages": 3, "recuperation": "BM25 langue detectee, sans seuil", "exemples_exclus": ["D01", "D14"], "statut": "developpement_non_independant", "secondes": 766}
+toutes P2 {"n_dans": 26, "n_hors": 28, "citation_exacte": 22, "fausse_abstention": 1, "reponse_sans_citation": 0, "abstention_correcte_hors": 27, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
+toutes P2V {"n_dans": 26, "n_hors": 28, "citation_exacte": 22, "fausse_abstention": 1, "reponse_sans_citation": 0, "abstention_correcte_hors": 27, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
+fr P2 {"n_dans": 20, "n_hors": 22, "citation_exacte": 20, "fausse_abstention": 0, "reponse_sans_citation": 0, "abstention_correcte_hors": 21, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
+fr P2V {"n_dans": 20, "n_hors": 22, "citation_exacte": 20, "fausse_abstention": 0, "reponse_sans_citation": 0, "abstention_correcte_hors": 21, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
+tun P2 {"n_dans": 6, "n_hors": 3, "citation_exacte": 2, "fausse_abstention": 1, "reponse_sans_citation": 0, "abstention_correcte_hors": 3, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
+tun P2V {"n_dans": 6, "n_hors": 3, "citation_exacte": 2, "fausse_abstention": 1, "reponse_sans_citation": 0, "abstention_correcte_hors": 3, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
+ar P2 {"n_dans": 0, "n_hors": 3, "citation_exacte": 0, "fausse_abstention": 0, "reponse_sans_citation": 0, "abstention_correcte_hors": 3, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
+ar P2V {"n_dans": 0, "n_hors": 3, "citation_exacte": 0, "fausse_abstention": 0, "reponse_sans_citation": 0, "abstention_correcte_hors": 3, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}

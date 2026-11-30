@@ -943,3 +943,11 @@ Ne jamais modifier une entrée passée : ajouter une nouvelle entrée pour corri
 - Script : src/gold/reclasseur.py ; sortie reports/gold/reclasseur/. Cross-encoder BAAI/bge-reranker-v2-m3 (GPU, fp16, 268 s), texte de l'article dans l'écriture de la question. Questions Gold traduites (cache), 37 avec article.
 - R@1 / R@3 / R@5, hybride → reclassé : total 18 / 27 / 27 → 19 / 26 / 30 ; arabe 9 / 13 / 13 → 10 / 13 / 14 ; tunisien 5 / 9 / 9 → 6 / 9 / 10 ; arabizi 4 / 5 / 5 → 3 / 4 / 6.
 - Lecture : aucun gain au top 3 (celui donné au LLM), +3 au top 5. Non retenu tel quel ; utile seulement si l'on donne 5 passages à un générateur capable de les trier (Gemini).
+
+## 2026-11-30 — Stratégie 80 % : Gemini générateur + 5 passages reclassés (hybride top 20 → bge-reranker-v2-m3 → top 5)
+- Option ajoutée : rag.passages_hybrides(..., reclasseur=CrossEncoder) ; --reclasseur dans les scripts d'évaluation. Défaut de l'application inchangé.
+- Remarque : sans reclasseur, l'hybride top 5 ne contient pas plus de bons articles que le top 3 (27/37) ; le gain du top 5 vient du reclasseur (30/37).
+- Gold 50 avec traduction (reports/gold/transfert_reclasse_traduction_gemini-31-flash-lite_raghybride) : bon article 25/37 — arabe 12/15 (80 %), tunisien 9/13 (69 %), arabizi 4/9 (44 %) ; fausses abstentions 9/37 ; abstentions correctes 11/13.
+- Dev v2 (reports/gold/rag_dev_k5_reclasse_gemini), P2V : FR 20/20 ; hors périmètre refusé 27/28 ; fausses abstentions 1/26 ; tunisien (sans traduction) 2/6.
+- Comparaison avec Gemini + hybride top 3 : Gold 21 → 25/37 ; dev hors refusé 28 → 27/28 ; fausses abstentions dev 4 → 1/26.
+- Lecture : meilleure configuration mesurée. Arabe standard au seuil de 80 % ; tunisien et arabizi en dessous. Mesuré sur les questions ayant servi aux décisions : validation sur un jeu séparé nécessaire.
