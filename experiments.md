@@ -925,3 +925,10 @@ Ne jamais modifier une entrée passée : ajouter une nouvelle entrée pour corri
 - Environnement : l'encodeur demande sentence-transformers (présent dans D:\LegalTN\LegalTN_actuel\.venv, absent de .venv). pyspellchecker 0.9.1 et symspellpy 6.10.2 ajoutés à l'environnement D: pour pouvoir y lancer l'API. Tests (.venv) : 105 réussis (repli BM25).
 - Vérification manuelle (pas une mesure) : la question arabe sur la durée maximale du travail reçoit les passages 79, 90, 88 et cite 79 ; la question arabizi équivalente est traduite puis cite 85 (attendu 79).
 - Remarque : un premier test envoyé par curl depuis Git Bash avait un corps arabe mal encodé (passages 96, 406, 403) ; refait en Python, correct.
+
+## 2026-11-30 — Stratégie 80 %, étape 1 : plafond de rappel de la recherche (sans LLM, sans réglage)
+- Script : src/gold/plafond_rappel.py ; sortie reports/gold/plafond_rappel.json. Questions Gold avec article (37), version traduite par la couche dialecte (cache).
+- Hybride, R@1 / R@3 / R@5 / R@10 / R@20 / R@50 : total 18 / 27 / 27 / 30 / 33 / 34 ; arabe (15) 9 / 13 / 13 / 15 / 15 / 15 ; tunisien (13) 5 / 9 / 9 / 10 / 11 / 12 ; arabizi (9) 4 / 5 / 5 / 5 / 7 / 7.
+- e5 seul R@20 : total 33, tunisien 11, arabizi 7 ; BM25 seul R@20 : total 28.
+- Répartition des échecs du RAG avec hybride top 3 (reports/gold/transfert_traduction_raghybride_k3) : 16 corrects ; 10 où l'article n'est pas dans les 3 passages ; 8 où il est fourni mais le LLM s'abstient ; 3 où il est fourni mais le LLM cite un autre article.
+- Lecture : avec les passages hybrides, le LLM devient un goulot (11 pertes sur 27 articles fournis). Plafond si la sélection était parfaite dans le top 20 : arabe 15/15, tunisien 11/13 (85 %), arabizi 7/9 (78 %) ; 80 % en arabizi demanderait aussi une meilleure recherche.

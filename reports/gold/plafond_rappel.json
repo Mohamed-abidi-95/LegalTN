@@ -1,0 +1,374 @@
+{
+ "source": "reports\\gold\\transfert_traduction\\resultats.json",
+ "resume": {
+  "toutes": {
+   "n": 37,
+   "bm25": {
+    "R@1": 13,
+    "R@3": 17,
+    "R@5": 19,
+    "R@10": 28,
+    "R@20": 28,
+    "R@50": 29
+   },
+   "dense": {
+    "R@1": 14,
+    "R@3": 24,
+    "R@5": 26,
+    "R@10": 31,
+    "R@20": 33,
+    "R@50": 35
+   },
+   "hybride": {
+    "R@1": 18,
+    "R@3": 27,
+    "R@5": 27,
+    "R@10": 30,
+    "R@20": 33,
+    "R@50": 34
+   }
+  },
+  "arabe": {
+   "n": 15,
+   "bm25": {
+    "R@1": 7,
+    "R@3": 10,
+    "R@5": 11,
+    "R@10": 14,
+    "R@20": 14,
+    "R@50": 15
+   },
+   "dense": {
+    "R@1": 6,
+    "R@3": 10,
+    "R@5": 11,
+    "R@10": 14,
+    "R@20": 15,
+    "R@50": 15
+   },
+   "hybride": {
+    "R@1": 9,
+    "R@3": 13,
+    "R@5": 13,
+    "R@10": 15,
+    "R@20": 15,
+    "R@50": 15
+   }
+  },
+  "tunisien": {
+   "n": 13,
+   "bm25": {
+    "R@1": 4,
+    "R@3": 5,
+    "R@5": 5,
+    "R@10": 9,
+    "R@20": 9,
+    "R@50": 9
+   },
+   "dense": {
+    "R@1": 6,
+    "R@3": 9,
+    "R@5": 9,
+    "R@10": 10,
+    "R@20": 11,
+    "R@50": 13
+   },
+   "hybride": {
+    "R@1": 5,
+    "R@3": 9,
+    "R@5": 9,
+    "R@10": 10,
+    "R@20": 11,
+    "R@50": 12
+   }
+  },
+  "arabizi": {
+   "n": 9,
+   "bm25": {
+    "R@1": 2,
+    "R@3": 2,
+    "R@5": 3,
+    "R@10": 5,
+    "R@20": 5,
+    "R@50": 5
+   },
+   "dense": {
+    "R@1": 2,
+    "R@3": 5,
+    "R@5": 6,
+    "R@10": 7,
+    "R@20": 7,
+    "R@50": 7
+   },
+   "hybride": {
+    "R@1": 4,
+    "R@3": 5,
+    "R@5": 5,
+    "R@10": 5,
+    "R@20": 7,
+    "R@50": 7
+   }
+  }
+ },
+ "questions": [
+  {
+   "id": "G01",
+   "langue": "tunisien",
+   "rang_bm25": 1,
+   "rang_dense": 1,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G02",
+   "langue": "tunisien",
+   "rang_bm25": 6,
+   "rang_dense": 1,
+   "rang_hybride": 2
+  },
+  {
+   "id": "G03",
+   "langue": "tunisien",
+   "rang_bm25": 1,
+   "rang_dense": 3,
+   "rang_hybride": 3
+  },
+  {
+   "id": "G04",
+   "langue": "tunisien",
+   "rang_bm25": 1,
+   "rang_dense": 2,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G05",
+   "langue": "tunisien",
+   "rang_bm25": 169,
+   "rang_dense": 21,
+   "rang_hybride": 49
+  },
+  {
+   "id": "G06",
+   "langue": "tunisien",
+   "rang_bm25": 7,
+   "rang_dense": 6,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G08",
+   "langue": "tunisien",
+   "rang_bm25": 269,
+   "rang_dense": 31,
+   "rang_hybride": 87
+  },
+  {
+   "id": "G09",
+   "langue": "tunisien",
+   "rang_bm25": 1,
+   "rang_dense": 1,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G10",
+   "langue": "tunisien",
+   "rang_bm25": 54,
+   "rang_dense": 2,
+   "rang_hybride": 10
+  },
+  {
+   "id": "G11",
+   "langue": "tunisien",
+   "rang_bm25": 2,
+   "rang_dense": 1,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G12",
+   "langue": "tunisien",
+   "rang_bm25": 60,
+   "rang_dense": 1,
+   "rang_hybride": 12
+  },
+  {
+   "id": "G14",
+   "langue": "tunisien",
+   "rang_bm25": 7,
+   "rang_dense": 12,
+   "rang_hybride": 3
+  },
+  {
+   "id": "G15",
+   "langue": "tunisien",
+   "rang_bm25": 7,
+   "rang_dense": 1,
+   "rang_hybride": 2
+  },
+  {
+   "id": "G16",
+   "langue": "arabizi",
+   "rang_bm25": 61,
+   "rang_dense": 3,
+   "rang_hybride": 14
+  },
+  {
+   "id": "G17",
+   "langue": "arabizi",
+   "rang_bm25": 8,
+   "rang_dense": 3,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G18",
+   "langue": "arabizi",
+   "rang_bm25": 1,
+   "rang_dense": 2,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G19",
+   "langue": "arabizi",
+   "rang_bm25": 145,
+   "rang_dense": 238,
+   "rang_hybride": 203
+  },
+  {
+   "id": "G20",
+   "langue": "arabizi",
+   "rang_bm25": 4,
+   "rang_dense": 7,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G22",
+   "langue": "arabizi",
+   "rang_bm25": 1,
+   "rang_dense": 1,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G23",
+   "langue": "arabizi",
+   "rang_bm25": null,
+   "rang_dense": 271,
+   "rang_hybride": 271
+  },
+  {
+   "id": "G24",
+   "langue": "arabizi",
+   "rang_bm25": 91,
+   "rang_dense": 5,
+   "rang_hybride": 14
+  },
+  {
+   "id": "G25",
+   "langue": "arabizi",
+   "rang_bm25": 7,
+   "rang_dense": 1,
+   "rang_hybride": 2
+  },
+  {
+   "id": "G26",
+   "langue": "arabe",
+   "rang_bm25": 1,
+   "rang_dense": 1,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G27",
+   "langue": "arabe",
+   "rang_bm25": 3,
+   "rang_dense": 4,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G28",
+   "langue": "arabe",
+   "rang_bm25": 6,
+   "rang_dense": 8,
+   "rang_hybride": 8
+  },
+  {
+   "id": "G29",
+   "langue": "arabe",
+   "rang_bm25": 1,
+   "rang_dense": 2,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G30",
+   "langue": "arabe",
+   "rang_bm25": 1,
+   "rang_dense": 1,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G31",
+   "langue": "arabe",
+   "rang_bm25": 4,
+   "rang_dense": 7,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G32",
+   "langue": "arabe",
+   "rang_bm25": 1,
+   "rang_dense": 1,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G33",
+   "langue": "arabe",
+   "rang_bm25": 6,
+   "rang_dense": 7,
+   "rang_hybride": 3
+  },
+  {
+   "id": "G34",
+   "langue": "arabe",
+   "rang_bm25": 2,
+   "rang_dense": 2,
+   "rang_hybride": 2
+  },
+  {
+   "id": "G35",
+   "langue": "arabe",
+   "rang_bm25": 1,
+   "rang_dense": 1,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G36",
+   "langue": "arabe",
+   "rang_bm25": 6,
+   "rang_dense": 13,
+   "rang_hybride": 3
+  },
+  {
+   "id": "G37",
+   "langue": "arabe",
+   "rang_bm25": 2,
+   "rang_dense": 2,
+   "rang_hybride": 2
+  },
+  {
+   "id": "G38",
+   "langue": "arabe",
+   "rang_bm25": 1,
+   "rang_dense": 1,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G39",
+   "langue": "arabe",
+   "rang_bm25": 1,
+   "rang_dense": 1,
+   "rang_hybride": 1
+  },
+  {
+   "id": "G40",
+   "langue": "arabe",
+   "rang_bm25": 32,
+   "rang_dense": 2,
+   "rang_hybride": 9
+  }
+ ]
+}
