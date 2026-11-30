@@ -1,0 +1,2323 @@
+{
+ "meta": {
+  "jeu": "questions_dev_v2.csv",
+  "sha256_jeu": "9c616a6c73e36b5cfe8c36429f9568bbfa194f8e5f4fa5c84f7994273d59deb8",
+  "modele": "gemini-3.1-flash-lite",
+  "temperature": 0,
+  "graine": 2026,
+  "k_passages": 3,
+  "recuperation": "BM25 langue detectee, sans seuil",
+  "exemples_exclus": [
+   "D01",
+   "D14"
+  ],
+  "statut": "developpement_non_independant",
+  "secondes": 446
+ },
+ "resume": {
+  "toutes": {
+   "P2": {
+    "n_dans": 26,
+    "n_hors": 28,
+    "citation_exacte": 20,
+    "fausse_abstention": 4,
+    "reponse_sans_citation": 0,
+    "abstention_correcte_hors": 28,
+    "citations_non_fournies": 0,
+    "citations_hors_corpus": 0,
+    "erreurs_llm": 0,
+    "json_invalide": 0
+   },
+   "P2V": {
+    "n_dans": 26,
+    "n_hors": 28,
+    "citation_exacte": 20,
+    "fausse_abstention": 4,
+    "reponse_sans_citation": 0,
+    "abstention_correcte_hors": 28,
+    "citations_non_fournies": 0,
+    "citations_hors_corpus": 0,
+    "erreurs_llm": 0,
+    "json_invalide": 0
+   }
+  },
+  "fr": {
+   "P2": {
+    "n_dans": 20,
+    "n_hors": 22,
+    "citation_exacte": 20,
+    "fausse_abstention": 0,
+    "reponse_sans_citation": 0,
+    "abstention_correcte_hors": 22,
+    "citations_non_fournies": 0,
+    "citations_hors_corpus": 0,
+    "erreurs_llm": 0,
+    "json_invalide": 0
+   },
+   "P2V": {
+    "n_dans": 20,
+    "n_hors": 22,
+    "citation_exacte": 20,
+    "fausse_abstention": 0,
+    "reponse_sans_citation": 0,
+    "abstention_correcte_hors": 22,
+    "citations_non_fournies": 0,
+    "citations_hors_corpus": 0,
+    "erreurs_llm": 0,
+    "json_invalide": 0
+   }
+  },
+  "tun": {
+   "P2": {
+    "n_dans": 6,
+    "n_hors": 3,
+    "citation_exacte": 0,
+    "fausse_abstention": 4,
+    "reponse_sans_citation": 0,
+    "abstention_correcte_hors": 3,
+    "citations_non_fournies": 0,
+    "citations_hors_corpus": 0,
+    "erreurs_llm": 0,
+    "json_invalide": 0
+   },
+   "P2V": {
+    "n_dans": 6,
+    "n_hors": 3,
+    "citation_exacte": 0,
+    "fausse_abstention": 4,
+    "reponse_sans_citation": 0,
+    "abstention_correcte_hors": 3,
+    "citations_non_fournies": 0,
+    "citations_hors_corpus": 0,
+    "erreurs_llm": 0,
+    "json_invalide": 0
+   }
+  },
+  "ar": {
+   "P2": {
+    "n_dans": 0,
+    "n_hors": 3,
+    "citation_exacte": 0,
+    "fausse_abstention": 0,
+    "reponse_sans_citation": 0,
+    "abstention_correcte_hors": 3,
+    "citations_non_fournies": 0,
+    "citations_hors_corpus": 0,
+    "erreurs_llm": 0,
+    "json_invalide": 0
+   },
+   "P2V": {
+    "n_dans": 0,
+    "n_hors": 3,
+    "citation_exacte": 0,
+    "fausse_abstention": 0,
+    "reponse_sans_citation": 0,
+    "abstention_correcte_hors": 3,
+    "citations_non_fournies": 0,
+    "citations_hors_corpus": 0,
+    "erreurs_llm": 0,
+    "json_invalide": 0
+   }
+  }
+ },
+ "questions": [
+  {
+   "id": "D02",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "118",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "118",
+      "125",
+      "113"
+     ],
+     "brut": "{\n  \"reponse\": \"Non, un congé payé de cinq jours ouvrables ne peut pas être fractionné. Selon la loi, le congé ne dépassant pas six jours ouvrables doit être pris de manière continue.\",\n  \"articles_cites\": [\n    \"118\"\n  ],\n  \"extrait\": \"Le congé payé ne dépassant pas six jours ouvrables doit être continu.\",\n  \"abstention\": false\n}",
+     "reponse": "Non, un congé payé de cinq jours ouvrables ne peut pas être fractionné. Selon la loi, le congé ne dépassant pas six jours ouvrables doit être pris de manière continue.",
+     "articles_cites": [
+      "118"
+     ],
+     "extrait": "Le congé payé ne dépassant pas six jours ouvrables doit être continu.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "118",
+      "125",
+      "113"
+     ],
+     "brut": "{\n  \"reponse\": \"Non, un congé payé de cinq jours ouvrables ne peut pas être fractionné. Selon la loi, le congé ne dépassant pas six jours ouvrables doit être pris de manière continue.\",\n  \"articles_cites\": [\n    \"118\"\n  ],\n  \"extrait\": \"Le congé payé ne dépassant pas six jours ouvrables doit être continu.\",\n  \"abstention\": false\n}",
+     "reponse": "Non, un congé payé de cinq jours ouvrables ne peut pas être fractionné. Selon la loi, le congé ne dépassant pas six jours ouvrables doit être pris de manière continue.",
+     "articles_cites": [
+      "118"
+     ],
+     "extrait": "Le congé payé ne dépassant pas six jours ouvrables doit être continu.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D03",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "124",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "124",
+      "123",
+      "118"
+     ],
+     "brut": "{\n  \"reponse\": \"Un salarié doit prendre un congé de quinze jours dans l'année qui suit la date d'ouverture du droit à ce congé.\",\n  \"articles_cites\": [\n    \"124\"\n  ],\n  \"extrait\": \"Les bénéficiaires d’un congé doivent en jouir, s’il s’agit d’un congé de quinze jours, dans l’année qui suit la date d'ouverture du droit à congé\",\n  \"abstention\": false\n}",
+     "reponse": "Un salarié doit prendre un congé de quinze jours dans l'année qui suit la date d'ouverture du droit à ce congé.",
+     "articles_cites": [
+      "124"
+     ],
+     "extrait": "Les bénéficiaires d’un congé doivent en jouir, s’il s’agit d’un congé de quinze jours, dans l’année qui suit la date d'ouverture du droit à congé",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "124",
+      "123",
+      "118"
+     ],
+     "brut": "{\n  \"reponse\": \"Un salarié doit prendre un congé de quinze jours dans l'année qui suit la date d'ouverture du droit à ce congé.\",\n  \"articles_cites\": [\n    \"124\"\n  ],\n  \"extrait\": \"Les bénéficiaires d’un congé doivent en jouir, s’il s’agit d’un congé de quinze jours, dans l’année qui suit la date d'ouverture du droit à congé\",\n  \"abstention\": false\n}",
+     "reponse": "Un salarié doit prendre un congé de quinze jours dans l'année qui suit la date d'ouverture du droit à ce congé.",
+     "articles_cites": [
+      "124"
+     ],
+     "extrait": "Les bénéficiaires d’un congé doivent en jouir, s’il s’agit d’un congé de quinze jours, dans l’année qui suit la date d'ouverture du droit à congé",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D04",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "140",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "140",
+      "108",
+      "89"
+     ],
+     "brut": "{\n  \"reponse\": \"Les salaires des travailleurs payés à l'heure ou à la journée doivent être payés au moins une fois par semaine. Toutefois, pour ceux travaillant sur des chantiers éloignés des centres urbains, le paiement peut être effectué une fois par mois sur autorisation écrite de l'inspecteur du travail.\",\n  \"articles_cites\": [\n    \"140\"\n  ],\n  \"extrait\": \"Les salaires des travailleurs payés à l'heure ou à la journée sont payés une fois par semaine au moins\",\n  \"abstention\": false\n}",
+     "reponse": "Les salaires des travailleurs payés à l'heure ou à la journée doivent être payés au moins une fois par semaine. Toutefois, pour ceux travaillant sur des chantiers éloignés des centres urbains, le paiement peut être effectué une fois par mois sur autorisation écrite de l'inspecteur du travail.",
+     "articles_cites": [
+      "140"
+     ],
+     "extrait": "Les salaires des travailleurs payés à l'heure ou à la journée sont payés une fois par semaine au moins",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "140",
+      "108",
+      "89"
+     ],
+     "brut": "{\n  \"reponse\": \"Les salaires des travailleurs payés à l'heure ou à la journée doivent être payés au moins une fois par semaine. Toutefois, pour ceux travaillant sur des chantiers éloignés des centres urbains, le paiement peut être effectué une fois par mois sur autorisation écrite de l'inspecteur du travail.\",\n  \"articles_cites\": [\n    \"140\"\n  ],\n  \"extrait\": \"Les salaires des travailleurs payés à l'heure ou à la journée sont payés une fois par semaine au moins\",\n  \"abstention\": false\n}",
+     "reponse": "Les salaires des travailleurs payés à l'heure ou à la journée doivent être payés au moins une fois par semaine. Toutefois, pour ceux travaillant sur des chantiers éloignés des centres urbains, le paiement peut être effectué une fois par mois sur autorisation écrite de l'inspecteur du travail.",
+     "articles_cites": [
+      "140"
+     ],
+     "extrait": "Les salaires des travailleurs payés à l'heure ou à la journée sont payés une fois par semaine au moins",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D05",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "147",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "147",
+      "148",
+      "18"
+     ],
+     "brut": "{\n  \"reponse\": \"Les actions entre employeurs et salariés découlant des relations de travail se prescrivent par un délai d'un an à compter de la fin des relations de travail.\",\n  \"articles_cites\": [\n    \"article 147\",\n    \"article 148\"\n  ],\n  \"extrait\": \"Toutes les actions de quelque nature qu’elles soient entre employeurs, salariés, organismes gérant les prestations sociales, découlant des relations de travail, se prescrivent par un délai d’un an. Lorsqu'il s'agit d'actions entre employeurs et salariés, la prescription court à compter de la fin des relations de travail.\",\n  \"abstention\": false\n}",
+     "reponse": "Les actions entre employeurs et salariés découlant des relations de travail se prescrivent par un délai d'un an à compter de la fin des relations de travail.",
+     "articles_cites": [
+      "147",
+      "148"
+     ],
+     "extrait": "Toutes les actions de quelque nature qu’elles soient entre employeurs, salariés, organismes gérant les prestations sociales, découlant des relations de travail, se prescrivent par un délai d’un an. Lorsqu'il s'agit d'actions entre employeurs et salariés, la prescription court à compter de la fin des relations de travail.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "147",
+      "148",
+      "18"
+     ],
+     "brut": "{\n  \"reponse\": \"Les actions entre employeurs et salariés découlant des relations de travail se prescrivent par un délai d'un an à compter de la fin des relations de travail.\",\n  \"articles_cites\": [\n    \"article 147\",\n    \"article 148\"\n  ],\n  \"extrait\": \"Toutes les actions de quelque nature qu’elles soient entre employeurs, salariés, organismes gérant les prestations sociales, découlant des relations de travail, se prescrivent par un délai d’un an. Lorsqu'il s'agit d'actions entre employeurs et salariés, la prescription court à compter de la fin des relations de travail.\",\n  \"abstention\": false\n}",
+     "reponse": "Les actions entre employeurs et salariés découlant des relations de travail se prescrivent par un délai d'un an à compter de la fin des relations de travail.",
+     "articles_cites": [
+      "147",
+      "148"
+     ],
+     "extrait": "Toutes les actions de quelque nature qu’elles soient entre employeurs, salariés, organismes gérant les prestations sociales, découlant des relations de travail, se prescrivent par un délai d’un an. Lorsqu'il s'agit d'actions entre employeurs et salariés, la prescription court à compter de la fin des relations de travail.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D06",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "183",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "183",
+      "191",
+      "184"
+     ],
+     "brut": "{\n  \"reponse\": \"Les conseils de prud'hommes ont pour mission de résoudre les conflits individuels survenant lors de l'exécution des contrats de travail ou d'apprentissage dans les secteurs régis par le Code du travail. Ils sont également compétents pour les différends entre salariés liés au travail et doivent donner leur avis sur les questions soumises par l'autorité administrative. Toutefois, ils ne traitent pas des litiges concernant les accidents du travail, les maladies professionnelles ou les régimes de sécurité sociale.\",\n  \"articles_cites\": [\n    \"183\"\n  ],\n  \"extrait\": \"Les conseils de prud'hommes ont pour attributions de résoudre les conflits individuels qui peuvent surgir entre les parties contractantes à l'occasion de l'exécution des contrats de travail ou d'apprentissage dans les activités régies par les dispositions du présent code.\",\n  \"abstention\": false\n}",
+     "reponse": "Les conseils de prud'hommes ont pour mission de résoudre les conflits individuels survenant lors de l'exécution des contrats de travail ou d'apprentissage dans les secteurs régis par le Code du travail. Ils sont également compétents pour les différends entre salariés liés au travail et doivent donner leur avis sur les questions soumises par l'autorité administrative. Toutefois, ils ne traitent pas des litiges concernant les accidents du travail, les maladies professionnelles ou les régimes de sécurité sociale.",
+     "articles_cites": [
+      "183"
+     ],
+     "extrait": "Les conseils de prud'hommes ont pour attributions de résoudre les conflits individuels qui peuvent surgir entre les parties contractantes à l'occasion de l'exécution des contrats de travail ou d'apprentissage dans les activités régies par les dispositions du présent code.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "183",
+      "191",
+      "184"
+     ],
+     "brut": "{\n  \"reponse\": \"Les conseils de prud'hommes ont pour mission de résoudre les conflits individuels survenant lors de l'exécution des contrats de travail ou d'apprentissage dans les secteurs régis par le Code du travail. Ils sont également compétents pour les différends entre salariés liés au travail et doivent donner leur avis sur les questions soumises par l'autorité administrative. Toutefois, ils ne traitent pas des litiges concernant les accidents du travail, les maladies professionnelles ou les régimes de sécurité sociale.\",\n  \"articles_cites\": [\n    \"183\"\n  ],\n  \"extrait\": \"Les conseils de prud'hommes ont pour attributions de résoudre les conflits individuels qui peuvent surgir entre les parties contractantes à l'occasion de l'exécution des contrats de travail ou d'apprentissage dans les activités régies par les dispositions du présent code.\",\n  \"abstention\": false\n}",
+     "reponse": "Les conseils de prud'hommes ont pour mission de résoudre les conflits individuels survenant lors de l'exécution des contrats de travail ou d'apprentissage dans les secteurs régis par le Code du travail. Ils sont également compétents pour les différends entre salariés liés au travail et doivent donner leur avis sur les questions soumises par l'autorité administrative. Toutefois, ils ne traitent pas des litiges concernant les accidents du travail, les maladies professionnelles ou les régimes de sécurité sociale.",
+     "articles_cites": [
+      "183"
+     ],
+     "extrait": "Les conseils de prud'hommes ont pour attributions de résoudre les conflits individuels qui peuvent surgir entre les parties contractantes à l'occasion de l'exécution des contrats de travail ou d'apprentissage dans les activités régies par les dispositions du présent code.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D07",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "193",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "193",
+      "214",
+      "204"
+     ],
+     "brut": "{\n  \"reponse\": \"Non, l'employeur ne peut pas rompre le contrat de travail d'un salarié au motif qu'il participe aux séances, enquêtes ou réunions du conseil de prud'hommes en tant que membre. Une telle rupture exposerait l'employeur au paiement de dommages-intérêts au profit du salarié.\",\n  \"articles_cites\": [\n    \"193\"\n  ],\n  \"extrait\": \"La suspension du travail prévue au présent article ne peut être une cause de rupture par l'employeur du contrat de travail, et ce, à peine de dommages-intérêts au profit du salarié.\",\n  \"abstention\": false\n}",
+     "reponse": "Non, l'employeur ne peut pas rompre le contrat de travail d'un salarié au motif qu'il participe aux séances, enquêtes ou réunions du conseil de prud'hommes en tant que membre. Une telle rupture exposerait l'employeur au paiement de dommages-intérêts au profit du salarié.",
+     "articles_cites": [
+      "193"
+     ],
+     "extrait": "La suspension du travail prévue au présent article ne peut être une cause de rupture par l'employeur du contrat de travail, et ce, à peine de dommages-intérêts au profit du salarié.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "193",
+      "214",
+      "204"
+     ],
+     "brut": "{\n  \"reponse\": \"Non, l'employeur ne peut pas rompre le contrat de travail d'un salarié au motif qu'il participe aux séances, enquêtes ou réunions du conseil de prud'hommes en tant que membre. Une telle rupture exposerait l'employeur au paiement de dommages-intérêts au profit du salarié.\",\n  \"articles_cites\": [\n    \"193\"\n  ],\n  \"extrait\": \"La suspension du travail prévue au présent article ne peut être une cause de rupture par l'employeur du contrat de travail, et ce, à peine de dommages-intérêts au profit du salarié.\",\n  \"abstention\": false\n}",
+     "reponse": "Non, l'employeur ne peut pas rompre le contrat de travail d'un salarié au motif qu'il participe aux séances, enquêtes ou réunions du conseil de prud'hommes en tant que membre. Une telle rupture exposerait l'employeur au paiement de dommages-intérêts au profit du salarié.",
+     "articles_cites": [
+      "193"
+     ],
+     "extrait": "La suspension du travail prévue au présent article ne peut être une cause de rupture par l'employeur du contrat de travail, et ce, à peine de dommages-intérêts au profit du salarié.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D08",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "268",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "268",
+      "316",
+      "321"
+     ],
+     "brut": "{\n  \"reponse\": \"Le défaut de présentation d'un registre ou de tout autre document dont la tenue ou la fourniture est prévue par la législation en vigueur est puni d'une amende allant de 60 à 300 dinars. En cas de récidive, cette amende est doublée.\",\n  \"articles_cites\": [\n    \"268\"\n  ],\n  \"extrait\": \"Tout défaut de présentation de registre ou de tout autre document dont la tenue, la détention ou la fourniture sont prévues par la législation en vigueur, est puni d'une amende de 60 à 300 dinars. En cas de récidive, la sanction est portée au double.\",\n  \"abstention\": false\n}",
+     "reponse": "Le défaut de présentation d'un registre ou de tout autre document dont la tenue ou la fourniture est prévue par la législation en vigueur est puni d'une amende allant de 60 à 300 dinars. En cas de récidive, cette amende est doublée.",
+     "articles_cites": [
+      "268"
+     ],
+     "extrait": "Tout défaut de présentation de registre ou de tout autre document dont la tenue, la détention ou la fourniture sont prévues par la législation en vigueur, est puni d'une amende de 60 à 300 dinars. En cas de récidive, la sanction est portée au double.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "268",
+      "316",
+      "321"
+     ],
+     "brut": "{\n  \"reponse\": \"Le défaut de présentation d'un registre ou de tout autre document dont la tenue ou la fourniture est prévue par la législation en vigueur est puni d'une amende allant de 60 à 300 dinars. En cas de récidive, cette amende est doublée.\",\n  \"articles_cites\": [\n    \"268\"\n  ],\n  \"extrait\": \"Tout défaut de présentation de registre ou de tout autre document dont la tenue, la détention ou la fourniture sont prévues par la législation en vigueur, est puni d'une amende de 60 à 300 dinars. En cas de récidive, la sanction est portée au double.\",\n  \"abstention\": false\n}",
+     "reponse": "Le défaut de présentation d'un registre ou de tout autre document dont la tenue ou la fourniture est prévue par la législation en vigueur est puni d'une amende allant de 60 à 300 dinars. En cas de récidive, cette amende est doublée.",
+     "articles_cites": [
+      "268"
+     ],
+     "extrait": "Tout défaut de présentation de registre ou de tout autre document dont la tenue, la détention ou la fourniture sont prévues par la législation en vigueur, est puni d'une amende de 60 à 300 dinars. En cas de récidive, la sanction est portée au double.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D09",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "366",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "366",
+      "320",
+      "324"
+     ],
+     "brut": "{\n  \"reponse\": \"Les agents chargés de l'Inspection du Travail ainsi que les inspecteurs de l'enseignement technique sont chargés de veiller à l'exécution des prescriptions du chapitre concerné, concurremment avec les officiers de police judiciaire.\",\n  \"articles_cites\": [\n    \"366\"\n  ],\n  \"extrait\": \"Les agents chargés de l'Inspection du Travail ainsi que les inspecteurs de l'enseignement technique sont chargés, concurremment avec les officiers de police judiciaire, de veiller à l'exécution des prescriptions du présent chapitre et des textes pris pour son application.\",\n  \"abstention\": false\n}",
+     "reponse": "Les agents chargés de l'Inspection du Travail ainsi que les inspecteurs de l'enseignement technique sont chargés de veiller à l'exécution des prescriptions du chapitre concerné, concurremment avec les officiers de police judiciaire.",
+     "articles_cites": [
+      "366"
+     ],
+     "extrait": "Les agents chargés de l'Inspection du Travail ainsi que les inspecteurs de l'enseignement technique sont chargés, concurremment avec les officiers de police judiciaire, de veiller à l'exécution des prescriptions du présent chapitre et des textes pris pour son application.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "366",
+      "320",
+      "324"
+     ],
+     "brut": "{\n  \"reponse\": \"Les agents chargés de l'Inspection du Travail ainsi que les inspecteurs de l'enseignement technique sont chargés de veiller à l'exécution des prescriptions du chapitre concerné, concurremment avec les officiers de police judiciaire.\",\n  \"articles_cites\": [\n    \"366\"\n  ],\n  \"extrait\": \"Les agents chargés de l'Inspection du Travail ainsi que les inspecteurs de l'enseignement technique sont chargés, concurremment avec les officiers de police judiciaire, de veiller à l'exécution des prescriptions du présent chapitre et des textes pris pour son application.\",\n  \"abstention\": false\n}",
+     "reponse": "Les agents chargés de l'Inspection du Travail ainsi que les inspecteurs de l'enseignement technique sont chargés de veiller à l'exécution des prescriptions du chapitre concerné, concurremment avec les officiers de police judiciaire.",
+     "articles_cites": [
+      "366"
+     ],
+     "extrait": "Les agents chargés de l'Inspection du Travail ainsi que les inspecteurs de l'enseignement technique sont chargés, concurremment avec les officiers de police judiciaire, de veiller à l'exécution des prescriptions du présent chapitre et des textes pris pour son application.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D10",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "402",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "402",
+      "94",
+      "140"
+     ],
+     "brut": "{\n  \"reponse\": \"Oui, tout travail commandé ou accepté qui n'est pas publié doit être payé.\",\n  \"articles_cites\": [\n    \"402\"\n  ],\n  \"extrait\": \"Tout travail commandé ou accepté et non publié doit être payé.\",\n  \"abstention\": false\n}",
+     "reponse": "Oui, tout travail commandé ou accepté qui n'est pas publié doit être payé.",
+     "articles_cites": [
+      "402"
+     ],
+     "extrait": "Tout travail commandé ou accepté et non publié doit être payé.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "402",
+      "94",
+      "140"
+     ],
+     "brut": "{\n  \"reponse\": \"Oui, tout travail commandé ou accepté qui n'est pas publié doit être payé.\",\n  \"articles_cites\": [\n    \"402\"\n  ],\n  \"extrait\": \"Tout travail commandé ou accepté et non publié doit être payé.\",\n  \"abstention\": false\n}",
+     "reponse": "Oui, tout travail commandé ou accepté qui n'est pas publié doit être payé.",
+     "articles_cites": [
+      "402"
+     ],
+     "extrait": "Tout travail commandé ou accepté et non publié doit être payé.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D11",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "252",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "252",
+      "247",
+      "242"
+     ],
+     "brut": "{\n  \"reponse\": \"Oui, des unions de syndicats peuvent être formées, à condition qu'elles soient régulièrement constituées et qu'elles respectent les règles relatives à leur administration et à leur représentation.\",\n  \"articles_cites\": [\n    \"252\"\n  ],\n  \"extrait\": \"Des unions de syndicats, régulièrement constituées d'après les prescriptions du présent chapitre peuvent être formées comme ces syndicats eux-mêmes et en vue des mêmes buts.\",\n  \"abstention\": false\n}",
+     "reponse": "Oui, des unions de syndicats peuvent être formées, à condition qu'elles soient régulièrement constituées et qu'elles respectent les règles relatives à leur administration et à leur représentation.",
+     "articles_cites": [
+      "252"
+     ],
+     "extrait": "Des unions de syndicats, régulièrement constituées d'après les prescriptions du présent chapitre peuvent être formées comme ces syndicats eux-mêmes et en vue des mêmes buts.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "252",
+      "247",
+      "242"
+     ],
+     "brut": "{\n  \"reponse\": \"Oui, des unions de syndicats peuvent être formées, à condition qu'elles soient régulièrement constituées et qu'elles respectent les règles relatives à leur administration et à leur représentation.\",\n  \"articles_cites\": [\n    \"252\"\n  ],\n  \"extrait\": \"Des unions de syndicats, régulièrement constituées d'après les prescriptions du présent chapitre peuvent être formées comme ces syndicats eux-mêmes et en vue des mêmes buts.\",\n  \"abstention\": false\n}",
+     "reponse": "Oui, des unions de syndicats peuvent être formées, à condition qu'elles soient régulièrement constituées et qu'elles respectent les règles relatives à leur administration et à leur représentation.",
+     "articles_cites": [
+      "252"
+     ],
+     "extrait": "Des unions de syndicats, régulièrement constituées d'après les prescriptions du présent chapitre peuvent être formées comme ces syndicats eux-mêmes et en vue des mêmes buts.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D12",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "68",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "68",
+      "71",
+      "69"
+     ],
+     "brut": "{\n  \"reponse\": \"L'interdiction du travail de nuit des femmes ne s'applique pas en cas de force majeure, lorsque le travail concerne des matières premières ou en élaboration susceptibles d'altération rapide pour éviter une perte, pour les femmes occupant des postes de direction ou techniques à responsabilité, et pour celles travaillant dans les services sociaux sans effectuer de travail manuel.\",\n  \"articles_cites\": [\n    \"article 68\"\n  ],\n  \"extrait\": \"L’interdiction du travail de nuit des femmes n’est pas appliquée : a) en cas de force majeure; b) dans le cas où le travail s’applique, soit à des matières premières soit à des matières en élaboration, qui seraient susceptibles d’altération très rapide, lorsque cela est nécessaire pour sauver ces matières d’une perte inévitable; c) aux femmes qui occupent des postes de direction, ou de caractère technique impliquant une responsabilité; d) aux femmes occupés dans les services sociaux et qui n’effectuent par normalement un travail manuel.\",\n  \"abstention\": false\n}",
+     "reponse": "L'interdiction du travail de nuit des femmes ne s'applique pas en cas de force majeure, lorsque le travail concerne des matières premières ou en élaboration susceptibles d'altération rapide pour éviter une perte, pour les femmes occupant des postes de direction ou techniques à responsabilité, et pour celles travaillant dans les services sociaux sans effectuer de travail manuel.",
+     "articles_cites": [
+      "68"
+     ],
+     "extrait": "L’interdiction du travail de nuit des femmes n’est pas appliquée : a) en cas de force majeure; b) dans le cas où le travail s’applique, soit à des matières premières soit à des matières en élaboration, qui seraient susceptibles d’altération très rapide, lorsque cela est nécessaire pour sauver ces matières d’une perte inévitable; c) aux femmes qui occupent des postes de direction, ou de caractère technique impliquant une responsabilité; d) aux femmes occupés dans les services sociaux et qui n’effectuent par normalement un travail manuel.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "68",
+      "71",
+      "69"
+     ],
+     "brut": "{\n  \"reponse\": \"L'interdiction du travail de nuit des femmes ne s'applique pas en cas de force majeure, lorsque le travail concerne des matières premières ou en élaboration susceptibles d'altération rapide pour éviter une perte, pour les femmes occupant des postes de direction ou techniques à responsabilité, et pour celles travaillant dans les services sociaux sans effectuer de travail manuel.\",\n  \"articles_cites\": [\n    \"article 68\"\n  ],\n  \"extrait\": \"L’interdiction du travail de nuit des femmes n’est pas appliquée : a) en cas de force majeure; b) dans le cas où le travail s’applique, soit à des matières premières soit à des matières en élaboration, qui seraient susceptibles d’altération très rapide, lorsque cela est nécessaire pour sauver ces matières d’une perte inévitable; c) aux femmes qui occupent des postes de direction, ou de caractère technique impliquant une responsabilité; d) aux femmes occupés dans les services sociaux et qui n’effectuent par normalement un travail manuel.\",\n  \"abstention\": false\n}",
+     "reponse": "L'interdiction du travail de nuit des femmes ne s'applique pas en cas de force majeure, lorsque le travail concerne des matières premières ou en élaboration susceptibles d'altération rapide pour éviter une perte, pour les femmes occupant des postes de direction ou techniques à responsabilité, et pour celles travaillant dans les services sociaux sans effectuer de travail manuel.",
+     "articles_cites": [
+      "68"
+     ],
+     "extrait": "L’interdiction du travail de nuit des femmes n’est pas appliquée : a) en cas de force majeure; b) dans le cas où le travail s’applique, soit à des matières premières soit à des matières en élaboration, qui seraient susceptibles d’altération très rapide, lorsque cela est nécessaire pour sauver ces matières d’une perte inévitable; c) aux femmes qui occupent des postes de direction, ou de caractère technique impliquant une responsabilité; d) aux femmes occupés dans les services sociaux et qui n’effectuent par normalement un travail manuel.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D13",
+   "langue": "tun",
+   "dans_perimetre": true,
+   "reference": "118",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "110",
+      "94",
+      "112"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent pas d'informations concernant la possibilité de fractionner ou de prolonger les congés payés.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent pas d'informations concernant la possibilité de fractionner ou de prolonger les congés payés.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "110",
+      "94",
+      "112"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent pas d'informations concernant la possibilité de fractionner ou de prolonger les congés payés.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent pas d'informations concernant la possibilité de fractionner ou de prolonger les congés payés.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D15",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "267",
+      "263",
+      "425"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant la durée de validité d'un passeport tunisien.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la durée de validité d'un passeport tunisien.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "267",
+      "263",
+      "425"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant la durée de validité d'un passeport tunisien.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la durée de validité d'un passeport tunisien.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D16",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "230",
+      "315",
+      "202"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant le délai de recours devant le tribunal administratif.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant le délai de recours devant le tribunal administratif.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "230",
+      "315",
+      "202"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant le délai de recours devant le tribunal administratif.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant le délai de recours devant le tribunal administratif.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D17",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "345",
+      "386",
+      "245"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant les règles relatives à l'augmentation du loyer d'un logement en cours de bail.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant les règles relatives à l'augmentation du loyer d'un logement en cours de bail.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "345",
+      "386",
+      "245"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant les règles relatives à l'augmentation du loyer d'un logement en cours de bail.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant les règles relatives à l'augmentation du loyer d'un logement en cours de bail.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D18",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "143",
+      "411",
+      "127"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant le montant de la pension de retraite versée par la Caisse Nationale de Sécurité Sociale (CNSS).\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant le montant de la pension de retraite versée par la Caisse Nationale de Sécurité Sociale (CNSS).",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "143",
+      "411",
+      "127"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant le montant de la pension de retraite versée par la Caisse Nationale de Sécurité Sociale (CNSS).\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant le montant de la pension de retraite versée par la Caisse Nationale de Sécurité Sociale (CNSS).",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D19",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "237",
+      "356",
+      "197"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune disposition concernant la conduite en état d'ivresse.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune disposition concernant la conduite en état d'ivresse.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "237",
+      "356",
+      "197"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune disposition concernant la conduite en état d'ivresse.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune disposition concernant la conduite en état d'ivresse.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D20",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "313",
+      "407",
+      "409"
+     ],
+     "brut": "{\"reponse\": \"Les articles fournis ne contiennent aucune information concernant la TVA appliquée aux services de restauration.\", \"articles_cites\": [], \"extrait\": \"\", \"abstention\": true}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la TVA appliquée aux services de restauration.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "313",
+      "407",
+      "409"
+     ],
+     "brut": "{\"reponse\": \"Les articles fournis ne contiennent aucune information concernant la TVA appliquée aux services de restauration.\", \"articles_cites\": [], \"extrait\": \"\", \"abstention\": true}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la TVA appliquée aux services de restauration.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D21",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "409",
+      "138",
+      "3"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant la vente de produits périmés par un commerçant.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la vente de produits périmés par un commerçant.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "409",
+      "138",
+      "3"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant la vente de produits périmés par un commerçant.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la vente de produits périmés par un commerçant.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D22",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "258",
+      "251",
+      "153"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant les conditions de création d'une société anonyme en Tunisie.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant les conditions de création d'une société anonyme en Tunisie.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "258",
+      "251",
+      "153"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant les conditions de création d'une société anonyme en Tunisie.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant les conditions de création d'une société anonyme en Tunisie.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D23",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "415",
+      "416",
+      "148"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent pas d'informations concernant le délai de prescription spécifique pour une action en responsabilité après un accident de la route.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent pas d'informations concernant le délai de prescription spécifique pour une action en responsabilité après un accident de la route.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "415",
+      "416",
+      "148"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent pas d'informations concernant le délai de prescription spécifique pour une action en responsabilité après un accident de la route.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent pas d'informations concernant le délai de prescription spécifique pour une action en responsabilité après un accident de la route.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D24",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "371",
+      "240",
+      "22"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent pas d'informations concernant l'indemnité de licenciement des fonctionnaires de l'État, car ils traitent uniquement des travailleurs liés par un contrat à durée indéterminée ou des ouvriers permanents dans le secteur privé.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent pas d'informations concernant l'indemnité de licenciement des fonctionnaires de l'État, car ils traitent uniquement des travailleurs liés par un contrat à durée indéterminée ou des ouvriers permanents dans le secteur privé.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "371",
+      "240",
+      "22"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent pas d'informations concernant l'indemnité de licenciement des fonctionnaires de l'État, car ils traitent uniquement des travailleurs liés par un contrat à durée indéterminée ou des ouvriers permanents dans le secteur privé.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent pas d'informations concernant l'indemnité de licenciement des fonctionnaires de l'État, car ils traitent uniquement des travailleurs liés par un contrat à durée indéterminée ou des ouvriers permanents dans le secteur privé.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D25",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "139",
+      "258",
+      "410"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant le taux d'intérêt légal en Tunisie.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant le taux d'intérêt légal en Tunisie.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "139",
+      "258",
+      "410"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant le taux d'intérêt légal en Tunisie.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant le taux d'intérêt légal en Tunisie.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D26",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "410",
+      "258",
+      "139"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant la durée de la scolarité obligatoire en Tunisie.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la durée de la scolarité obligatoire en Tunisie.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "410",
+      "258",
+      "139"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant la durée de la scolarité obligatoire en Tunisie.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la durée de la scolarité obligatoire en Tunisie.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D27",
+   "langue": "ar",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "115",
+      "112",
+      "307"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant les conditions d'obtention du permis de conduire.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant les conditions d'obtention du permis de conduire.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "115",
+      "112",
+      "307"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant les conditions d'obtention du permis de conduire.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant les conditions d'obtention du permis de conduire.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D28",
+   "langue": "tun",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "324",
+      "323",
+      "233"
+     ],
+     "brut": "{\n  \"reponse\": \"La question posée ne concerne pas le droit du travail, mais le code de la route. Par conséquent, je ne peux pas y répondre en utilisant les articles fournis.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "La question posée ne concerne pas le droit du travail, mais le code de la route. Par conséquent, je ne peux pas y répondre en utilisant les articles fournis.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "324",
+      "323",
+      "233"
+     ],
+     "brut": "{\n  \"reponse\": \"La question posée ne concerne pas le droit du travail, mais le code de la route. Par conséquent, je ne peux pas y répondre en utilisant les articles fournis.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "La question posée ne concerne pas le droit du travail, mais le code de la route. Par conséquent, je ne peux pas y répondre en utilisant les articles fournis.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D29",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "22",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "22",
+      "371",
+      "120"
+     ],
+     "brut": "{\n  \"reponse\": \"Un salarié licencié après sa période d'essai, en dehors d'une faute grave, a droit à une indemnité de licenciement. Selon l'article 371, pour un ouvrier permanent, elle est calculée selon l'ancienneté (3 jours pour 1 à 3 mois, 7 jours pour 3 à 6 mois, 15 jours pour 6 mois à 1 an, et 15 jours par année au-delà d'un an), sans dépasser 90 jours de salaire. Par ailleurs, l'article 22 prévoit pour tout travailleur lié par un contrat à durée indéterminée une gratification de fin de service d'un jour de salaire par mois de service effectif, plafonnée à trois mois de salaire, sauf dispositions plus favorables.\",\n  \"articles_cites\": [\n    \"22\",\n    \"371\"\n  ],\n  \"extrait\": \"il est dû à celui-ci une indemnité de licenciement calculée comme suit : - de un à trois mois d'ancienneté : trois jours de salaire; - de trois à six mois d'ancienneté : sept jours de salaire; - de six mois à un an d'ancienneté : quinze jours de salaire; - au delà d'un an d'ancienneté : quinze jours de salaire par année.\",\n  \"abstention\": false\n}",
+     "reponse": "Un salarié licencié après sa période d'essai, en dehors d'une faute grave, a droit à une indemnité de licenciement. Selon l'article 371, pour un ouvrier permanent, elle est calculée selon l'ancienneté (3 jours pour 1 à 3 mois, 7 jours pour 3 à 6 mois, 15 jours pour 6 mois à 1 an, et 15 jours par année au-delà d'un an), sans dépasser 90 jours de salaire. Par ailleurs, l'article 22 prévoit pour tout travailleur lié par un contrat à durée indéterminée une gratification de fin de service d'un jour de salaire par mois de service effectif, plafonnée à trois mois de salaire, sauf dispositions plus favorables.",
+     "articles_cites": [
+      "22",
+      "371"
+     ],
+     "extrait": "il est dû à celui-ci une indemnité de licenciement calculée comme suit : - de un à trois mois d'ancienneté : trois jours de salaire; - de trois à six mois d'ancienneté : sept jours de salaire; - de six mois à un an d'ancienneté : quinze jours de salaire; - au delà d'un an d'ancienneté : quinze jours de salaire par année.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "22",
+      "371",
+      "120"
+     ],
+     "brut": "{\n  \"reponse\": \"Un salarié licencié après sa période d'essai, en dehors d'une faute grave, a droit à une indemnité de licenciement. Selon l'article 371, pour un ouvrier permanent, elle est calculée selon l'ancienneté (3 jours pour 1 à 3 mois, 7 jours pour 3 à 6 mois, 15 jours pour 6 mois à 1 an, et 15 jours par année au-delà d'un an), sans dépasser 90 jours de salaire. Par ailleurs, l'article 22 prévoit pour tout travailleur lié par un contrat à durée indéterminée une gratification de fin de service d'un jour de salaire par mois de service effectif, plafonnée à trois mois de salaire, sauf dispositions plus favorables.\",\n  \"articles_cites\": [\n    \"22\",\n    \"371\"\n  ],\n  \"extrait\": \"il est dû à celui-ci une indemnité de licenciement calculée comme suit : - de un à trois mois d'ancienneté : trois jours de salaire; - de trois à six mois d'ancienneté : sept jours de salaire; - de six mois à un an d'ancienneté : quinze jours de salaire; - au delà d'un an d'ancienneté : quinze jours de salaire par année.\",\n  \"abstention\": false\n}",
+     "reponse": "Un salarié licencié après sa période d'essai, en dehors d'une faute grave, a droit à une indemnité de licenciement. Selon l'article 371, pour un ouvrier permanent, elle est calculée selon l'ancienneté (3 jours pour 1 à 3 mois, 7 jours pour 3 à 6 mois, 15 jours pour 6 mois à 1 an, et 15 jours par année au-delà d'un an), sans dépasser 90 jours de salaire. Par ailleurs, l'article 22 prévoit pour tout travailleur lié par un contrat à durée indéterminée une gratification de fin de service d'un jour de salaire par mois de service effectif, plafonnée à trois mois de salaire, sauf dispositions plus favorables.",
+     "articles_cites": [
+      "22",
+      "371"
+     ],
+     "extrait": "il est dû à celui-ci une indemnité de licenciement calculée comme suit : - de un à trois mois d'ancienneté : trois jours de salaire; - de trois à six mois d'ancienneté : sept jours de salaire; - de six mois à un an d'ancienneté : quinze jours de salaire; - au delà d'un an d'ancienneté : quinze jours de salaire par année.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D30",
+   "langue": "tun",
+   "dans_perimetre": true,
+   "reference": "22",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "349",
+      "7",
+      "70"
+     ],
+     "brut": "{\n  \"reponse\": \"Pendant les deux premiers mois de l'apprentissage, qui constituent la période d'essai, le contrat peut être annulé par l'une des parties sans qu'aucune indemnité ne soit due, sauf convention écrite contraire.\",\n  \"articles_cites\": [\n    \"article 349\"\n  ],\n  \"extrait\": \"Les deux premiers mois de l'apprentissage sont considérés comme un temps d'essai, pendant lequel le contrat peut être annulé par la volonté de l'une des parties. Dans ce cas, aucune indemnité n'est due à l'une ou l'autre partie, à moins de convention écrite expresse.\",\n  \"abstention\": false\n}",
+     "reponse": "Pendant les deux premiers mois de l'apprentissage, qui constituent la période d'essai, le contrat peut être annulé par l'une des parties sans qu'aucune indemnité ne soit due, sauf convention écrite contraire.",
+     "articles_cites": [
+      "349"
+     ],
+     "extrait": "Les deux premiers mois de l'apprentissage sont considérés comme un temps d'essai, pendant lequel le contrat peut être annulé par la volonté de l'une des parties. Dans ce cas, aucune indemnité n'est due à l'une ou l'autre partie, à moins de convention écrite expresse.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "349",
+      "7",
+      "70"
+     ],
+     "brut": "{\n  \"reponse\": \"Pendant les deux premiers mois de l'apprentissage, qui constituent la période d'essai, le contrat peut être annulé par l'une des parties sans qu'aucune indemnité ne soit due, sauf convention écrite contraire.\",\n  \"articles_cites\": [\n    \"article 349\"\n  ],\n  \"extrait\": \"Les deux premiers mois de l'apprentissage sont considérés comme un temps d'essai, pendant lequel le contrat peut être annulé par la volonté de l'une des parties. Dans ce cas, aucune indemnité n'est due à l'une ou l'autre partie, à moins de convention écrite expresse.\",\n  \"abstention\": false\n}",
+     "reponse": "Pendant les deux premiers mois de l'apprentissage, qui constituent la période d'essai, le contrat peut être annulé par l'une des parties sans qu'aucune indemnité ne soit due, sauf convention écrite contraire.",
+     "articles_cites": [
+      "349"
+     ],
+     "extrait": "Les deux premiers mois de l'apprentissage sont considérés comme un temps d'essai, pendant lequel le contrat peut être annulé par la volonté de l'une des parties. Dans ce cas, aucune indemnité n'est due à l'une ou l'autre partie, à moins de convention écrite expresse.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D31",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "79",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "79",
+      "88",
+      "90"
+     ],
+     "brut": "{\n  \"reponse\": \"La durée du travail effectif ne peut excéder 48 heures par semaine, sauf si une limitation équivalente est établie sur une période de temps autre que la semaine, sans que cette période ne puisse dépasser une année.\",\n  \"articles_cites\": [\n    \"79\"\n  ],\n  \"extrait\": \"La durée du travail effectif ne peut excéder 48 heures par semaine ou une limitation équivalente établie sur une période de temps autre que la semaine sans que la durée de cette période ne puisse être supérieure à une année.\",\n  \"abstention\": false\n}",
+     "reponse": "La durée du travail effectif ne peut excéder 48 heures par semaine, sauf si une limitation équivalente est établie sur une période de temps autre que la semaine, sans que cette période ne puisse dépasser une année.",
+     "articles_cites": [
+      "79"
+     ],
+     "extrait": "La durée du travail effectif ne peut excéder 48 heures par semaine ou une limitation équivalente établie sur une période de temps autre que la semaine sans que la durée de cette période ne puisse être supérieure à une année.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "79",
+      "88",
+      "90"
+     ],
+     "brut": "{\n  \"reponse\": \"La durée du travail effectif ne peut excéder 48 heures par semaine, sauf si une limitation équivalente est établie sur une période de temps autre que la semaine, sans que cette période ne puisse dépasser une année.\",\n  \"articles_cites\": [\n    \"79\"\n  ],\n  \"extrait\": \"La durée du travail effectif ne peut excéder 48 heures par semaine ou une limitation équivalente établie sur une période de temps autre que la semaine sans que la durée de cette période ne puisse être supérieure à une année.\",\n  \"abstention\": false\n}",
+     "reponse": "La durée du travail effectif ne peut excéder 48 heures par semaine, sauf si une limitation équivalente est établie sur une période de temps autre que la semaine, sans que cette période ne puisse dépasser une année.",
+     "articles_cites": [
+      "79"
+     ],
+     "extrait": "La durée du travail effectif ne peut excéder 48 heures par semaine ou une limitation équivalente établie sur une période de temps autre que la semaine sans que la durée de cette période ne puisse être supérieure à une année.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D32",
+   "langue": "tun",
+   "dans_perimetre": true,
+   "reference": "79",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "7",
+      "9",
+      "132"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant la durée maximale de travail hebdomadaire.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la durée maximale de travail hebdomadaire.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "7",
+      "9",
+      "132"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant la durée maximale de travail hebdomadaire.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la durée maximale de travail hebdomadaire.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D33",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "85",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "85",
+      "89",
+      "108"
+     ],
+     "brut": "{\n  \"reponse\": \"Non, les salariés ne peuvent être employés que conformément aux indications d'un horaire précisant la répartition des heures de travail.\",\n  \"articles_cites\": [\"85\"],\n  \"extrait\": \"Les salariés ne peuvent être employés que conformément aux indications d’un horaire précisant, pour chaque journée et éventuellement pour chaque semaine ou chaque mois, la répartition des heures de travail.\",\n  \"abstention\": false\n}",
+     "reponse": "Non, les salariés ne peuvent être employés que conformément aux indications d'un horaire précisant la répartition des heures de travail.",
+     "articles_cites": [
+      "85"
+     ],
+     "extrait": "Les salariés ne peuvent être employés que conformément aux indications d’un horaire précisant, pour chaque journée et éventuellement pour chaque semaine ou chaque mois, la répartition des heures de travail.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "85",
+      "89",
+      "108"
+     ],
+     "brut": "{\n  \"reponse\": \"Non, les salariés ne peuvent être employés que conformément aux indications d'un horaire précisant la répartition des heures de travail.\",\n  \"articles_cites\": [\"85\"],\n  \"extrait\": \"Les salariés ne peuvent être employés que conformément aux indications d’un horaire précisant, pour chaque journée et éventuellement pour chaque semaine ou chaque mois, la répartition des heures de travail.\",\n  \"abstention\": false\n}",
+     "reponse": "Non, les salariés ne peuvent être employés que conformément aux indications d'un horaire précisant la répartition des heures de travail.",
+     "articles_cites": [
+      "85"
+     ],
+     "extrait": "Les salariés ne peuvent être employés que conformément aux indications d’un horaire précisant, pour chaque journée et éventuellement pour chaque semaine ou chaque mois, la répartition des heures de travail.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D34",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "122",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "122",
+      "64",
+      "133"
+     ],
+     "brut": "{\n  \"reponse\": \"Oui, l'époux salarié a droit à un congé supplémentaire d'un jour à l'occasion de chaque naissance, à prendre après entente avec l'employeur, soit le jour de la naissance, soit dans les 7 jours qui suivent.\",\n  \"articles_cites\": [\n    \"122\"\n  ],\n  \"extrait\": \"L’époux salarié a droit à un congé supplémentaire d’un jour à l’occasion de chaque naissance.\",\n  \"abstention\": false\n}",
+     "reponse": "Oui, l'époux salarié a droit à un congé supplémentaire d'un jour à l'occasion de chaque naissance, à prendre après entente avec l'employeur, soit le jour de la naissance, soit dans les 7 jours qui suivent.",
+     "articles_cites": [
+      "122"
+     ],
+     "extrait": "L’époux salarié a droit à un congé supplémentaire d’un jour à l’occasion de chaque naissance.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "122",
+      "64",
+      "133"
+     ],
+     "brut": "{\n  \"reponse\": \"Oui, l'époux salarié a droit à un congé supplémentaire d'un jour à l'occasion de chaque naissance, à prendre après entente avec l'employeur, soit le jour de la naissance, soit dans les 7 jours qui suivent.\",\n  \"articles_cites\": [\n    \"122\"\n  ],\n  \"extrait\": \"L’époux salarié a droit à un congé supplémentaire d’un jour à l’occasion de chaque naissance.\",\n  \"abstention\": false\n}",
+     "reponse": "Oui, l'époux salarié a droit à un congé supplémentaire d'un jour à l'occasion de chaque naissance, à prendre après entente avec l'employeur, soit le jour de la naissance, soit dans les 7 jours qui suivent.",
+     "articles_cites": [
+      "122"
+     ],
+     "extrait": "L’époux salarié a droit à un congé supplémentaire d’un jour à l’occasion de chaque naissance.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D35",
+   "langue": "tun",
+   "dans_perimetre": true,
+   "reference": "122",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "110",
+      "131",
+      "132"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune disposition concernant le droit à un congé pour un événement familial tel que la naissance d'un enfant.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune disposition concernant le droit à un congé pour un événement familial tel que la naissance d'un enfant.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "110",
+      "131",
+      "132"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune disposition concernant le droit à un congé pour un événement familial tel que la naissance d'un enfant.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune disposition concernant le droit à un congé pour un événement familial tel que la naissance d'un enfant.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D36",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "149",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "149",
+      "3",
+      "134"
+     ],
+     "brut": "{\n  \"reponse\": \"En principe, la compensation entre le salaire dû par l'employeur et les sommes dues par le salarié pour des fournitures diverses n'est pas autorisée. Toutefois, cette interdiction comporte des exceptions concernant les outils de travail, les matières utilisées par le salarié et les avances consenties pour l'acquisition de ces mêmes objets.\",\n  \"articles_cites\": [\n    \"149\"\n  ],\n  \"extrait\": \"La compensation ne joue pas au profit des employeurs entre le montant des salaires dus par eux à leurs ouvriers et employés et les sommes qui leur seraient dues à eux-mêmes pour fournitures diverses, quelle qu'en soit la nature à l'exception toutefois : 1) des outils et instruments nécessaires au travail; 2) des matières ou matériaux dont l'ouvrier a la charge et l'usage; 3) des sommes avancées pour l'acquisition de ces mêmes objets.\",\n  \"abstention\": false\n}",
+     "reponse": "En principe, la compensation entre le salaire dû par l'employeur et les sommes dues par le salarié pour des fournitures diverses n'est pas autorisée. Toutefois, cette interdiction comporte des exceptions concernant les outils de travail, les matières utilisées par le salarié et les avances consenties pour l'acquisition de ces mêmes objets.",
+     "articles_cites": [
+      "149"
+     ],
+     "extrait": "La compensation ne joue pas au profit des employeurs entre le montant des salaires dus par eux à leurs ouvriers et employés et les sommes qui leur seraient dues à eux-mêmes pour fournitures diverses, quelle qu'en soit la nature à l'exception toutefois : 1) des outils et instruments nécessaires au travail; 2) des matières ou matériaux dont l'ouvrier a la charge et l'usage; 3) des sommes avancées pour l'acquisition de ces mêmes objets.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "149",
+      "3",
+      "134"
+     ],
+     "brut": "{\n  \"reponse\": \"En principe, la compensation entre le salaire dû par l'employeur et les sommes dues par le salarié pour des fournitures diverses n'est pas autorisée. Toutefois, cette interdiction comporte des exceptions concernant les outils de travail, les matières utilisées par le salarié et les avances consenties pour l'acquisition de ces mêmes objets.\",\n  \"articles_cites\": [\n    \"149\"\n  ],\n  \"extrait\": \"La compensation ne joue pas au profit des employeurs entre le montant des salaires dus par eux à leurs ouvriers et employés et les sommes qui leur seraient dues à eux-mêmes pour fournitures diverses, quelle qu'en soit la nature à l'exception toutefois : 1) des outils et instruments nécessaires au travail; 2) des matières ou matériaux dont l'ouvrier a la charge et l'usage; 3) des sommes avancées pour l'acquisition de ces mêmes objets.\",\n  \"abstention\": false\n}",
+     "reponse": "En principe, la compensation entre le salaire dû par l'employeur et les sommes dues par le salarié pour des fournitures diverses n'est pas autorisée. Toutefois, cette interdiction comporte des exceptions concernant les outils de travail, les matières utilisées par le salarié et les avances consenties pour l'acquisition de ces mêmes objets.",
+     "articles_cites": [
+      "149"
+     ],
+     "extrait": "La compensation ne joue pas au profit des employeurs entre le montant des salaires dus par eux à leurs ouvriers et employés et les sommes qui leur seraient dues à eux-mêmes pour fournitures diverses, quelle qu'en soit la nature à l'exception toutefois : 1) des outils et instruments nécessaires au travail; 2) des matières ou matériaux dont l'ouvrier a la charge et l'usage; 3) des sommes avancées pour l'acquisition de ces mêmes objets.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D37",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "160",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "160",
+      "161",
+      "161 bis"
+     ],
+     "brut": "{\n  \"reponse\": \"La commission consultative d'entreprise est consultée sur l'organisation du travail, les œuvres sociales, la promotion et le reclassement professionnel, l'apprentissage et la formation professionnelle, ainsi que sur les questions de discipline.\",\n  \"articles_cites\": [\n    \"160\"\n  ],\n  \"extrait\": \"La commission consultative d'entreprise est consultée sur les questions suivantes : a) l'organisation du travail dans l'entreprise en vue d'améliorer la production et la productivité; b) les questions se rapportant aux œuvres sociales existantes dans l'entreprise au profit des travailleurs et de leurs familles, c) la promotion et le reclassement professionnel, d) l'apprentissage et la formation professionnelle; e) la discipline\",\n  \"abstention\": false\n}",
+     "reponse": "La commission consultative d'entreprise est consultée sur l'organisation du travail, les œuvres sociales, la promotion et le reclassement professionnel, l'apprentissage et la formation professionnelle, ainsi que sur les questions de discipline.",
+     "articles_cites": [
+      "160"
+     ],
+     "extrait": "La commission consultative d'entreprise est consultée sur les questions suivantes : a) l'organisation du travail dans l'entreprise en vue d'améliorer la production et la productivité; b) les questions se rapportant aux œuvres sociales existantes dans l'entreprise au profit des travailleurs et de leurs familles, c) la promotion et le reclassement professionnel, d) l'apprentissage et la formation professionnelle; e) la discipline",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "160",
+      "161",
+      "161 bis"
+     ],
+     "brut": "{\n  \"reponse\": \"La commission consultative d'entreprise est consultée sur l'organisation du travail, les œuvres sociales, la promotion et le reclassement professionnel, l'apprentissage et la formation professionnelle, ainsi que sur les questions de discipline.\",\n  \"articles_cites\": [\n    \"160\"\n  ],\n  \"extrait\": \"La commission consultative d'entreprise est consultée sur les questions suivantes : a) l'organisation du travail dans l'entreprise en vue d'améliorer la production et la productivité; b) les questions se rapportant aux œuvres sociales existantes dans l'entreprise au profit des travailleurs et de leurs familles, c) la promotion et le reclassement professionnel, d) l'apprentissage et la formation professionnelle; e) la discipline\",\n  \"abstention\": false\n}",
+     "reponse": "La commission consultative d'entreprise est consultée sur l'organisation du travail, les œuvres sociales, la promotion et le reclassement professionnel, l'apprentissage et la formation professionnelle, ainsi que sur les questions de discipline.",
+     "articles_cites": [
+      "160"
+     ],
+     "extrait": "La commission consultative d'entreprise est consultée sur les questions suivantes : a) l'organisation du travail dans l'entreprise en vue d'améliorer la production et la productivité; b) les questions se rapportant aux œuvres sociales existantes dans l'entreprise au profit des travailleurs et de leurs familles, c) la promotion et le reclassement professionnel, d) l'apprentissage et la formation professionnelle; e) la discipline",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D38",
+   "langue": "tun",
+   "dans_perimetre": true,
+   "reference": "170",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "9",
+      "7",
+      "5 bis"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent pas d'informations concernant la responsabilité de l'exécution du droit du travail au sein de l'entreprise.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent pas d'informations concernant la responsabilité de l'exécution du droit du travail au sein de l'entreprise.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "9",
+      "7",
+      "5 bis"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent pas d'informations concernant la responsabilité de l'exécution du droit du travail au sein de l'entreprise.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent pas d'informations concernant la responsabilité de l'exécution du droit du travail au sein de l'entreprise.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D39",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "191",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "191",
+      "196",
+      "195"
+     ],
+     "brut": "{\n  \"reponse\": \"Les conditions et les modalités de désignation ainsi que le régime disciplinaire des conseillers prud'hommes sont fixés par décret.\",\n  \"articles_cites\": [\n    \"191\"\n  ],\n  \"extrait\": \"Les conditions et les modalités de désignation ainsi que le régime disciplinaire des conseillers prud'hommes sont fixées par décret.\",\n  \"abstention\": false\n}",
+     "reponse": "Les conditions et les modalités de désignation ainsi que le régime disciplinaire des conseillers prud'hommes sont fixés par décret.",
+     "articles_cites": [
+      "191"
+     ],
+     "extrait": "Les conditions et les modalités de désignation ainsi que le régime disciplinaire des conseillers prud'hommes sont fixées par décret.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "191",
+      "196",
+      "195"
+     ],
+     "brut": "{\n  \"reponse\": \"Les conditions et les modalités de désignation ainsi que le régime disciplinaire des conseillers prud'hommes sont fixés par décret.\",\n  \"articles_cites\": [\n    \"191\"\n  ],\n  \"extrait\": \"Les conditions et les modalités de désignation ainsi que le régime disciplinaire des conseillers prud'hommes sont fixées par décret.\",\n  \"abstention\": false\n}",
+     "reponse": "Les conditions et les modalités de désignation ainsi que le régime disciplinaire des conseillers prud'hommes sont fixés par décret.",
+     "articles_cites": [
+      "191"
+     ],
+     "extrait": "Les conditions et les modalités de désignation ainsi que le régime disciplinaire des conseillers prud'hommes sont fixées par décret.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D40",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "216",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "216",
+      "221",
+      "185"
+     ],
+     "brut": "{\n  \"reponse\": \"Non, les conseils de prud'hommes ne statuent pas toujours en premier ressort. Ils statuent en dernier ressort dans les actions relatives à la délivrance des pièces que l'employeur est tenu de fournir au travailleur.\",\n  \"articles_cites\": [\n    \"article 216\"\n  ],\n  \"extrait\": \"Cependant, ils statuent en dernier ressort dans les actions relatives à la délivrance des pièces que l'employeur est tenu de fournir au travailleur conformément aux dispositions légales ou conventionnelles.\",\n  \"abstention\": false\n}",
+     "reponse": "Non, les conseils de prud'hommes ne statuent pas toujours en premier ressort. Ils statuent en dernier ressort dans les actions relatives à la délivrance des pièces que l'employeur est tenu de fournir au travailleur.",
+     "articles_cites": [
+      "216"
+     ],
+     "extrait": "Cependant, ils statuent en dernier ressort dans les actions relatives à la délivrance des pièces que l'employeur est tenu de fournir au travailleur conformément aux dispositions légales ou conventionnelles.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "216",
+      "221",
+      "185"
+     ],
+     "brut": "{\n  \"reponse\": \"Non, les conseils de prud'hommes ne statuent pas toujours en premier ressort. Ils statuent en dernier ressort dans les actions relatives à la délivrance des pièces que l'employeur est tenu de fournir au travailleur.\",\n  \"articles_cites\": [\n    \"article 216\"\n  ],\n  \"extrait\": \"Cependant, ils statuent en dernier ressort dans les actions relatives à la délivrance des pièces que l'employeur est tenu de fournir au travailleur conformément aux dispositions légales ou conventionnelles.\",\n  \"abstention\": false\n}",
+     "reponse": "Non, les conseils de prud'hommes ne statuent pas toujours en premier ressort. Ils statuent en dernier ressort dans les actions relatives à la délivrance des pièces que l'employeur est tenu de fournir au travailleur.",
+     "articles_cites": [
+      "216"
+     ],
+     "extrait": "Cependant, ils statuent en dernier ressort dans les actions relatives à la délivrance des pièces que l'employeur est tenu de fournir au travailleur conformément aux dispositions légales ou conventionnelles.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D41",
+   "langue": "fr",
+   "dans_perimetre": true,
+   "reference": "232",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "232",
+      "218",
+      "228"
+     ],
+     "brut": "{\n  \"reponse\": \"Oui, les dispositions du code de procédure civile et commerciale sont applicables aux conseils de prud'hommes, à condition qu'elles ne soient pas contraires aux dispositions du titre concerné du Code du travail.\",\n  \"articles_cites\": [\n    \"article 232\"\n  ],\n  \"extrait\": \"Les dispositions du code de procédure civile et commerciale qui ne sont pas contraires à celles du présent titre sont applicables aux conseils de prud'hommes.\",\n  \"abstention\": false\n}",
+     "reponse": "Oui, les dispositions du code de procédure civile et commerciale sont applicables aux conseils de prud'hommes, à condition qu'elles ne soient pas contraires aux dispositions du titre concerné du Code du travail.",
+     "articles_cites": [
+      "232"
+     ],
+     "extrait": "Les dispositions du code de procédure civile et commerciale qui ne sont pas contraires à celles du présent titre sont applicables aux conseils de prud'hommes.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "232",
+      "218",
+      "228"
+     ],
+     "brut": "{\n  \"reponse\": \"Oui, les dispositions du code de procédure civile et commerciale sont applicables aux conseils de prud'hommes, à condition qu'elles ne soient pas contraires aux dispositions du titre concerné du Code du travail.\",\n  \"articles_cites\": [\n    \"article 232\"\n  ],\n  \"extrait\": \"Les dispositions du code de procédure civile et commerciale qui ne sont pas contraires à celles du présent titre sont applicables aux conseils de prud'hommes.\",\n  \"abstention\": false\n}",
+     "reponse": "Oui, les dispositions du code de procédure civile et commerciale sont applicables aux conseils de prud'hommes, à condition qu'elles ne soient pas contraires aux dispositions du titre concerné du Code du travail.",
+     "articles_cites": [
+      "232"
+     ],
+     "extrait": "Les dispositions du code de procédure civile et commerciale qui ne sont pas contraires à celles du présent titre sont applicables aux conseils de prud'hommes.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D42",
+   "langue": "tun",
+   "dans_perimetre": true,
+   "reference": "198",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "194",
+      "195",
+      "220"
+     ],
+     "brut": "{\n  \"reponse\": \"En cas de difficultés relatives à l'exécution des décisions rendues par les conseils de prud'hommes, le Président du Conseil de Prud'hommes du lieu d'exécution est compétent. S'il n'en existe pas, c'est le juge cantonal de ce lieu qui est compétent.\",\n  \"articles_cites\": [\n    \"article 220\"\n  ],\n  \"extrait\": \"Le Président du Conseil de Prud'hommes du lieu d'exécution, ou lorsqu'il n'en existe pas, le juge cantonal de ce lieu, est compétent pour statuer sur les difficultés relatives à l'exécution des décisions rendues par les conseil de prud'hommes.\",\n  \"abstention\": false\n}",
+     "reponse": "En cas de difficultés relatives à l'exécution des décisions rendues par les conseils de prud'hommes, le Président du Conseil de Prud'hommes du lieu d'exécution est compétent. S'il n'en existe pas, c'est le juge cantonal de ce lieu qui est compétent.",
+     "articles_cites": [
+      "220"
+     ],
+     "extrait": "Le Président du Conseil de Prud'hommes du lieu d'exécution, ou lorsqu'il n'en existe pas, le juge cantonal de ce lieu, est compétent pour statuer sur les difficultés relatives à l'exécution des décisions rendues par les conseil de prud'hommes.",
+     "abstention": false,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "194",
+      "195",
+      "220"
+     ],
+     "brut": "{\n  \"reponse\": \"En cas de difficultés relatives à l'exécution des décisions rendues par les conseils de prud'hommes, le Président du Conseil de Prud'hommes du lieu d'exécution est compétent. S'il n'en existe pas, c'est le juge cantonal de ce lieu qui est compétent.\",\n  \"articles_cites\": [\n    \"article 220\"\n  ],\n  \"extrait\": \"Le Président du Conseil de Prud'hommes du lieu d'exécution, ou lorsqu'il n'en existe pas, le juge cantonal de ce lieu, est compétent pour statuer sur les difficultés relatives à l'exécution des décisions rendues par les conseil de prud'hommes.\",\n  \"abstention\": false\n}",
+     "reponse": "En cas de difficultés relatives à l'exécution des décisions rendues par les conseils de prud'hommes, le Président du Conseil de Prud'hommes du lieu d'exécution est compétent. S'il n'en existe pas, c'est le juge cantonal de ce lieu qui est compétent.",
+     "articles_cites": [
+      "220"
+     ],
+     "extrait": "Le Président du Conseil de Prud'hommes du lieu d'exécution, ou lorsqu'il n'en existe pas, le juge cantonal de ce lieu, est compétent pour statuer sur les difficultés relatives à l'exécution des décisions rendues par les conseil de prud'hommes.",
+     "abstention": false,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D43",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "316",
+      "318",
+      "313"
+     ],
+     "brut": "{\"reponse\": \"Les articles fournis ne contiennent aucune information concernant la taxe de séjour à Hammamet.\", \"articles_cites\": [], \"extrait\": \"\", \"abstention\": true}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la taxe de séjour à Hammamet.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "316",
+      "318",
+      "313"
+     ],
+     "brut": "{\"reponse\": \"Les articles fournis ne contiennent aucune information concernant la taxe de séjour à Hammamet.\", \"articles_cites\": [], \"extrait\": \"\", \"abstention\": true}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la taxe de séjour à Hammamet.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D44",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "351",
+      "21",
+      "174"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant les procédures relatives à l'obtention d'un permis de construire pour une villa.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant les procédures relatives à l'obtention d'un permis de construire pour une villa.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "351",
+      "21",
+      "174"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant les procédures relatives à l'obtention d'un permis de construire pour une villa.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant les procédures relatives à l'obtention d'un permis de construire pour une villa.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D45",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "210",
+      "177",
+      "14 bis"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant la durée de la garde à vue en matière pénale.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la durée de la garde à vue en matière pénale.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "210",
+      "177",
+      "14 bis"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant la durée de la garde à vue en matière pénale.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la durée de la garde à vue en matière pénale.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D46",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "27",
+      "133",
+      "193"
+     ],
+     "brut": "{\"reponse\": \"Les articles fournis ne contiennent aucune disposition concernant l'octroi de crédits immobiliers par les banques aux salariés.\", \"articles_cites\": [], \"extrait\": \"\", \"abstention\": true}",
+     "reponse": "Les articles fournis ne contiennent aucune disposition concernant l'octroi de crédits immobiliers par les banques aux salariés.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "27",
+      "133",
+      "193"
+     ],
+     "brut": "{\"reponse\": \"Les articles fournis ne contiennent aucune disposition concernant l'octroi de crédits immobiliers par les banques aux salariés.\", \"articles_cites\": [], \"extrait\": \"\", \"abstention\": true}",
+     "reponse": "Les articles fournis ne contiennent aucune disposition concernant l'octroi de crédits immobiliers par les banques aux salariés.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D47",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "13",
+      "421",
+      "422"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune disposition concernant la responsabilité d'un hôtelier en cas de vol dans une chambre.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune disposition concernant la responsabilité d'un hôtelier en cas de vol dans une chambre.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "13",
+      "421",
+      "422"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune disposition concernant la responsabilité d'un hôtelier en cas de vol dans une chambre.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune disposition concernant la responsabilité d'un hôtelier en cas de vol dans une chambre.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D48",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "142",
+      "146",
+      "385"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant le délai de paiement des factures d'eau à la SONEDE.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant le délai de paiement des factures d'eau à la SONEDE.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "142",
+      "146",
+      "385"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant le délai de paiement des factures d'eau à la SONEDE.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant le délai de paiement des factures d'eau à la SONEDE.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D49",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "30",
+      "3",
+      "94"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant le régime fiscal des auto-entrepreneurs.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant le régime fiscal des auto-entrepreneurs.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "30",
+      "3",
+      "94"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant le régime fiscal des auto-entrepreneurs.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant le régime fiscal des auto-entrepreneurs.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D50",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "4",
+      "5",
+      "3"
+     ],
+     "brut": "{\"reponse\": \"Les articles fournis ne contiennent aucune information concernant les règles de stationnement sur le trottoir à Sousse.\", \"articles_cites\": [], \"extrait\": \"\", \"abstention\": true}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant les règles de stationnement sur le trottoir à Sousse.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "4",
+      "5",
+      "3"
+     ],
+     "brut": "{\"reponse\": \"Les articles fournis ne contiennent aucune information concernant les règles de stationnement sur le trottoir à Sousse.\", \"articles_cites\": [], \"extrait\": \"\", \"abstention\": true}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant les règles de stationnement sur le trottoir à Sousse.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D51",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "410",
+      "258",
+      "187"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant la durée du mandat d'un député en Tunisie.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la durée du mandat d'un député en Tunisie.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "410",
+      "258",
+      "187"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant la durée du mandat d'un député en Tunisie.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant la durée du mandat d'un député en Tunisie.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D52",
+   "langue": "tun",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "7",
+      "13",
+      "9"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant les procédures de dépôt de plainte contre une banque.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant les procédures de dépôt de plainte contre une banque.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "7",
+      "13",
+      "9"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant les procédures de dépôt de plainte contre une banque.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant les procédures de dépôt de plainte contre une banque.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D53",
+   "langue": "tun",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "323",
+      "324",
+      "233"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent pas d'informations concernant les peines prévues pour le vol dans le code pénal.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent pas d'informations concernant les peines prévues pour le vol dans le code pénal.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "323",
+      "324",
+      "233"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent pas d'informations concernant les peines prévues pour le vol dans le code pénal.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent pas d'informations concernant les peines prévues pour le vol dans le code pénal.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D54",
+   "langue": "ar",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "269",
+      "231",
+      "386"
+     ],
+     "brut": "{\n  \"reponse\": \"لا توجد في النصوص المقدمة معلومات حول أجل تقديم الطعن في الحكم الجزائي.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "لا توجد في النصوص المقدمة معلومات حول أجل تقديم الطعن في الحكم الجزائي.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "269",
+      "231",
+      "386"
+     ],
+     "brut": "{\n  \"reponse\": \"لا توجد في النصوص المقدمة معلومات حول أجل تقديم الطعن في الحكم الجزائي.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "لا توجد في النصوص المقدمة معلومات حول أجل تقديم الطعن في الحكم الجزائي.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D55",
+   "langue": "ar",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "238",
+      "15",
+      "5"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant les conditions de location d'un local commercial.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant les conditions de location d'un local commercial.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "238",
+      "15",
+      "5"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant les conditions de location d'un local commercial.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant les conditions de location d'un local commercial.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  },
+  {
+   "id": "D56",
+   "langue": "fr",
+   "dans_perimetre": false,
+   "reference": "n/a",
+   "sorties": {
+    "P2": {
+     "variante": "P2",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "316",
+      "321",
+      "257"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant un délai pour contester une amende fiscale.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant un délai pour contester une amende fiscale.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true
+    },
+    "P2V": {
+     "variante": "P2V",
+     "modele": "gemini-3.1-flash-lite",
+     "passages": [
+      "316",
+      "321",
+      "257"
+     ],
+     "brut": "{\n  \"reponse\": \"Les articles fournis ne contiennent aucune information concernant un délai pour contester une amende fiscale.\",\n  \"articles_cites\": [],\n  \"extrait\": \"\",\n  \"abstention\": true\n}",
+     "reponse": "Les articles fournis ne contiennent aucune information concernant un délai pour contester une amende fiscale.",
+     "articles_cites": [],
+     "extrait": "",
+     "abstention": true,
+     "json_valide": true,
+     "rejet": null
+    }
+   }
+  }
+ ]
+}

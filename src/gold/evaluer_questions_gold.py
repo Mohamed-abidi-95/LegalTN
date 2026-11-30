@@ -60,6 +60,7 @@ def main():
     p.add_argument("--sans-rag", action="store_true")
     p.add_argument("--rag-hybride", action="store_true", help="passages du RAG = hybride top k")
     p.add_argument("--k-hybride", type=int, default=5)
+    p.add_argument("--modele", default=None, help="générateur du RAG (défaut qwen2.5:3b ; ex. gemini-3.1-flash-lite)")
     p.add_argument("--traduire", action="store_true", help="couche de traduction du dialecte (src/traduction/dialecte.py)")
     a = p.parse_args()
     from retrieval.dense import IndexDense, MODELE_DEFAUT
@@ -71,6 +72,8 @@ def main():
         import time as _t
         from traduction import dialecte
         a.rapports = a.rapports.rstrip("/") + "_traduction"
+    if a.modele and a.modele != rag.MODELE_DEFAUT:
+        a.rapports = a.rapports.rstrip("/") + "_" + a.modele.replace(".", "").replace(":", "")
     if a.rag_hybride:
         a.rapports = a.rapports.rstrip("/") + ("_raghybride" if a.k_hybride == 5 else f"_raghybride_k{a.k_hybride}")
     for q in jeu:
@@ -88,7 +91,7 @@ def main():
         q.update({"langue_detectee": lg, "bm25": bm[:5], "dense": dense[:5], "hybride": hyb[:5],
                   "seuil_abstient": (max(scores, default=0.0) < repondre.SEUIL_SCORE_MIN)})
         if not a.sans_rag:
-            r = rag.repondre_rag(q["question"], corpus, "P2V", index=index if a.rag_hybride else None, k_hybride=a.k_hybride)
+            r = rag.repondre_rag(q["question"], corpus, "P2V", modele=a.modele or rag.MODELE_DEFAUT, index=index if a.rag_hybride else None, k_hybride=a.k_hybride)
             q["rag"] = {k: r.get(k) for k in ("passages", "articles_cites", "abstention", "rejet", "reponse", "erreur")}
         print(q["id"], q["categorie"], q["bm25"][:1], q.get("rag", {}).get("articles_cites"),
               q.get("rag", {}).get("abstention"), flush=True)
@@ -114,7 +117,7 @@ def main():
         resume[g] = d
     meta = {"jeu": str(JEU), "sha256_jeu": hashlib.sha256(JEU.read_bytes()).hexdigest(),
             "origine": "questions proposees par IA, validees et etiquetees par l'utilisateur",
-            "modele_dense": MODELE_DEFAUT, "modele_rag": rag.MODELE_DEFAUT, "seuil_bm25": repondre.SEUIL_SCORE_MIN,
+            "modele_dense": MODELE_DEFAUT, "modele_rag": a.modele or rag.MODELE_DEFAUT, "seuil_bm25": repondre.SEUIL_SCORE_MIN,
             "convention_et_suivants": "+14 articles", "secondes": round(time.time() - t0)}
     out = Path(a.rapports)
     out.mkdir(parents=True, exist_ok=True)

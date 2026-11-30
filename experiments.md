@@ -932,3 +932,9 @@ Ne jamais modifier une entrée passée : ajouter une nouvelle entrée pour corri
 - e5 seul R@20 : total 33, tunisien 11, arabizi 7 ; BM25 seul R@20 : total 28.
 - Répartition des échecs du RAG avec hybride top 3 (reports/gold/transfert_traduction_raghybride_k3) : 16 corrects ; 10 où l'article n'est pas dans les 3 passages ; 8 où il est fourni mais le LLM s'abstient ; 3 où il est fourni mais le LLM cite un autre article.
 - Lecture : avec les passages hybrides, le LLM devient un goulot (11 pertes sur 27 articles fournis). Plafond si la sélection était parfaite dans le top 20 : arabe 15/15, tunisien 11/13 (85 %), arabizi 7/9 (78 %) ; 80 % en arabizi demanderait aussi une meilleure recherche.
+
+## 2026-11-30 — Stratégie 80 %, étape 5 avancée : Gemini comme générateur du RAG (passages hybrides top 3)
+- rag.appeler_llm route vers Gemini quand le modèle commence par « gemini » (même prompt P2, JSON imposé, température 0, vérification P2V inchangée). Modèle : gemini-3.1-flash-lite (API gratuite, 30/11/2026). Défaut de l'application inchangé (qwen2.5:3b).
+- Dev v2 (reports/gold/rag_dev_hybride_k3_gemini), P2V : FR bon article 20/20 (qwen : 17/20) ; hors périmètre refusé 28/28 (qwen : 25/28) ; fausses abstentions 4/26 (dont 4/6 tunisien, évalué sans traduction : 0/6 bon article).
+- Gold 50 avec traduction (reports/gold/transfert_traduction_gemini-31-flash-lite_raghybride_k3) : bon article 21/37 (qwen : 16/37) — arabe 11/15 (73 %), tunisien 7/13 (54 %), arabizi 3/9 (33 %) ; fausses abstentions 11/37 ; abstentions correctes 11/13 (arabe 2/4).
+- Lecture : gain net du générateur (+5 sur Gold, +3 en FR, abstention dev parfaite). Reste loin de 80 % en tunisien et arabizi : la recherche redevient la limite (plafond R@20 tunisien 11/13, arabizi 7/9). Résultat obtenu sur les questions qui ont servi au diagnostic : à confirmer sur une moitié de validation.

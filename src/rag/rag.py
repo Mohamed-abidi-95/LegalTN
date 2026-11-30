@@ -134,7 +134,41 @@ def _contenu_utilisateur(question, passages):
 
 
 # ---------------------------------------------------------------- appel et analyse
+def appeler_gemini(messages, modele, json_impose=False, delai=120):
+    """Générateur en ligne (Gold, expérience du 30/11/2026) : même prompt, température 0.
+    Quota gratuit : pause entre appels, nouvel essai sur 429 / 503. Lève OSError en cas d'échec."""
+    import os
+    import time
+    from traduction import dialecte
+    cle = dialecte._cle_api()
+    if not cle:
+        raise OSError("GEMINI_API_KEY absente")
+    systeme = "\n".join(m["content"] for m in messages if m["role"] == "system")
+    tours = [{"role": "user" if m["role"] == "user" else "model", "parts": [{"text": m["content"]}]}
+             for m in messages if m["role"] != "system"]
+    corps = {"systemInstruction": {"parts": [{"text": systeme}]}, "contents": tours,
+             "generationConfig": {"temperature": 0, **({"responseMimeType": "application/json"} if json_impose else {})}}
+    req = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{modele}:generateContent",
+        data=json.dumps(corps).encode("utf-8"), headers={"Content-Type": "application/json", "x-goog-api-key": cle})
+    derniere = None
+    for essai in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=delai) as r:
+                d = json.loads(r.read().decode("utf-8"))
+            time.sleep(float(os.environ.get("GEMINI_PAUSE", "4")))
+            return d["candidates"][0]["content"]["parts"][0]["text"]
+        except (KeyError, IndexError) as e:
+            raise OSError("reponse_gemini_vide") from e
+        except OSError as e:
+            derniere = e
+            time.sleep(20 * (essai + 1))
+    raise derniere
+
+
 def appeler_llm(messages, modele=MODELE_DEFAUT, json_impose=False, delai=300):
+    if str(modele).startswith("gemini"):
+        return appeler_gemini(messages, modele, json_impose=json_impose)
     corps = {"model": modele, "messages": messages, "stream": False,
              "options": {"temperature": 0, "seed": GRAINE, "num_ctx": NUM_CTX, "num_predict": NUM_PREDICT}}
     if json_impose:

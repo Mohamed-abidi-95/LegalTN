@@ -1,0 +1,65 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   3%|▎         | 5/199 [00:00<00:08, 22.15it/s]Loading weights:   4%|▍         | 8/199 [00:00<00:23,  8.00it/s]Loading weights:  11%|█         | 22/199 [00:00<00:06, 27.05it/s]Loading weights:  15%|█▍        | 29/199 [00:01<00:05, 33.61it/s]Loading weights:  38%|███▊      | 76/199 [00:01<00:01, 116.40it/s]Loading weights: 100%|██████████| 199/199 [00:01<00:00, 162.17it/s]
+D02 {'P2': (['118'], False), 'P2V': (['118'], False)}
+D03 {'P2': (['124'], False), 'P2V': (['124'], False)}
+D04 {'P2': (['140'], False), 'P2V': (['140'], False)}
+D05 {'P2': (['147', '148'], False), 'P2V': (['147', '148'], False)}
+D06 {'P2': (['183'], False), 'P2V': (['183'], False)}
+D07 {'P2': (['193'], False), 'P2V': (['193'], False)}
+D08 {'P2': (['268'], False), 'P2V': (['268'], False)}
+D09 {'P2': (['366'], False), 'P2V': (['366'], False)}
+D10 {'P2': (['402'], False), 'P2V': (['402'], False)}
+D11 {'P2': (['252'], False), 'P2V': (['252'], False)}
+D12 {'P2': (['68'], False), 'P2V': (['68'], False)}
+D13 {'P2': ([], True), 'P2V': ([], True)}
+D15 {'P2': ([], True), 'P2V': ([], True)}
+D16 {'P2': ([], True), 'P2V': ([], True)}
+D17 {'P2': ([], True), 'P2V': ([], True)}
+D18 {'P2': ([], True), 'P2V': ([], True)}
+D19 {'P2': ([], True), 'P2V': ([], True)}
+D20 {'P2': ([], True), 'P2V': ([], True)}
+D21 {'P2': ([], True), 'P2V': ([], True)}
+D22 {'P2': ([], True), 'P2V': ([], True)}
+D23 {'P2': ([], True), 'P2V': ([], True)}
+D24 {'P2': ([], True), 'P2V': ([], True)}
+D25 {'P2': ([], True), 'P2V': ([], True)}
+D26 {'P2': ([], True), 'P2V': ([], True)}
+D27 {'P2': ([], True), 'P2V': ([], True)}
+D28 {'P2': ([], True), 'P2V': ([], True)}
+D29 {'P2': (['22', '371'], False), 'P2V': (['22', '371'], False)}
+D30 {'P2': (['349'], False), 'P2V': (['349'], False)}
+D31 {'P2': (['79'], False), 'P2V': (['79'], False)}
+D32 {'P2': ([], True), 'P2V': ([], True)}
+D33 {'P2': (['85'], False), 'P2V': (['85'], False)}
+D34 {'P2': (['122'], False), 'P2V': (['122'], False)}
+D35 {'P2': ([], True), 'P2V': ([], True)}
+D36 {'P2': (['149'], False), 'P2V': (['149'], False)}
+D37 {'P2': (['160'], False), 'P2V': (['160'], False)}
+D38 {'P2': ([], True), 'P2V': ([], True)}
+D39 {'P2': (['191'], False), 'P2V': (['191'], False)}
+D40 {'P2': (['216'], False), 'P2V': (['216'], False)}
+D41 {'P2': (['232'], False), 'P2V': (['232'], False)}
+D42 {'P2': (['220'], False), 'P2V': (['220'], False)}
+D43 {'P2': ([], True), 'P2V': ([], True)}
+D44 {'P2': ([], True), 'P2V': ([], True)}
+D45 {'P2': ([], True), 'P2V': ([], True)}
+D46 {'P2': ([], True), 'P2V': ([], True)}
+D47 {'P2': ([], True), 'P2V': ([], True)}
+D48 {'P2': ([], True), 'P2V': ([], True)}
+D49 {'P2': ([], True), 'P2V': ([], True)}
+D50 {'P2': ([], True), 'P2V': ([], True)}
+D51 {'P2': ([], True), 'P2V': ([], True)}
+D52 {'P2': ([], True), 'P2V': ([], True)}
+D53 {'P2': ([], True), 'P2V': ([], True)}
+D54 {'P2': ([], True), 'P2V': ([], True)}
+D55 {'P2': ([], True), 'P2V': ([], True)}
+D56 {'P2': ([], True), 'P2V': ([], True)}
+{"jeu": "questions_dev_v2.csv", "sha256_jeu": "9c616a6c73e36b5cfe8c36429f9568bbfa194f8e5f4fa5c84f7994273d59deb8", "modele": "gemini-3.1-flash-lite", "temperature": 0, "graine": 2026, "k_passages": 3, "recuperation": "BM25 langue detectee, sans seuil", "exemples_exclus": ["D01", "D14"], "statut": "developpement_non_independant", "secondes": 446}
+toutes P2 {"n_dans": 26, "n_hors": 28, "citation_exacte": 20, "fausse_abstention": 4, "reponse_sans_citation": 0, "abstention_correcte_hors": 28, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
+toutes P2V {"n_dans": 26, "n_hors": 28, "citation_exacte": 20, "fausse_abstention": 4, "reponse_sans_citation": 0, "abstention_correcte_hors": 28, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
+fr P2 {"n_dans": 20, "n_hors": 22, "citation_exacte": 20, "fausse_abstention": 0, "reponse_sans_citation": 0, "abstention_correcte_hors": 22, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
+fr P2V {"n_dans": 20, "n_hors": 22, "citation_exacte": 20, "fausse_abstention": 0, "reponse_sans_citation": 0, "abstention_correcte_hors": 22, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
+tun P2 {"n_dans": 6, "n_hors": 3, "citation_exacte": 0, "fausse_abstention": 4, "reponse_sans_citation": 0, "abstention_correcte_hors": 3, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
+tun P2V {"n_dans": 6, "n_hors": 3, "citation_exacte": 0, "fausse_abstention": 4, "reponse_sans_citation": 0, "abstention_correcte_hors": 3, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
+ar P2 {"n_dans": 0, "n_hors": 3, "citation_exacte": 0, "fausse_abstention": 0, "reponse_sans_citation": 0, "abstention_correcte_hors": 3, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
+ar P2V {"n_dans": 0, "n_hors": 3, "citation_exacte": 0, "fausse_abstention": 0, "reponse_sans_citation": 0, "abstention_correcte_hors": 3, "citations_non_fournies": 0, "citations_hors_corpus": 0, "erreurs_llm": 0, "json_invalide": 0}
