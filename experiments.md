@@ -938,3 +938,8 @@ Ne jamais modifier une entrée passée : ajouter une nouvelle entrée pour corri
 - Dev v2 (reports/gold/rag_dev_hybride_k3_gemini), P2V : FR bon article 20/20 (qwen : 17/20) ; hors périmètre refusé 28/28 (qwen : 25/28) ; fausses abstentions 4/26 (dont 4/6 tunisien, évalué sans traduction : 0/6 bon article).
 - Gold 50 avec traduction (reports/gold/transfert_traduction_gemini-31-flash-lite_raghybride_k3) : bon article 21/37 (qwen : 16/37) — arabe 11/15 (73 %), tunisien 7/13 (54 %), arabizi 3/9 (33 %) ; fausses abstentions 11/37 ; abstentions correctes 11/13 (arabe 2/4).
 - Lecture : gain net du générateur (+5 sur Gold, +3 en FR, abstention dev parfaite). Reste loin de 80 % en tunisien et arabizi : la recherche redevient la limite (plafond R@20 tunisien 11/13, arabizi 7/9). Résultat obtenu sur les questions qui ont servi au diagnostic : à confirmer sur une moitié de validation.
+
+## 2026-11-30 — Stratégie 80 %, étape 2 : reclasseur bge-reranker-v2-m3 sur le top 20 hybride (recherche seule) — NON retenu
+- Script : src/gold/reclasseur.py ; sortie reports/gold/reclasseur/. Cross-encoder BAAI/bge-reranker-v2-m3 (GPU, fp16, 268 s), texte de l'article dans l'écriture de la question. Questions Gold traduites (cache), 37 avec article.
+- R@1 / R@3 / R@5, hybride → reclassé : total 18 / 27 / 27 → 19 / 26 / 30 ; arabe 9 / 13 / 13 → 10 / 13 / 14 ; tunisien 5 / 9 / 9 → 6 / 9 / 10 ; arabizi 4 / 5 / 5 → 3 / 4 / 6.
+- Lecture : aucun gain au top 3 (celui donné au LLM), +3 au top 5. Non retenu tel quel ; utile seulement si l'on donne 5 passages à un générateur capable de les trier (Gemini).

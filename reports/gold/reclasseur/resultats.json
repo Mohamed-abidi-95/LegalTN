@@ -1,0 +1,805 @@
+{
+ "meta": {
+  "modele": "BAAI/bge-reranker-v2-m3",
+  "profondeur": 20,
+  "appareil": "cuda",
+  "secondes": 268,
+  "source": "reports\\gold\\transfert_traduction\\resultats.json"
+ },
+ "resume": {
+  "toutes": {
+   "n": 37,
+   "hybride": {
+    "R@1": 18,
+    "R@3": 27,
+    "R@5": 27
+   },
+   "reclasse": {
+    "R@1": 19,
+    "R@3": 26,
+    "R@5": 30
+   }
+  },
+  "arabe": {
+   "n": 15,
+   "hybride": {
+    "R@1": 9,
+    "R@3": 13,
+    "R@5": 13
+   },
+   "reclasse": {
+    "R@1": 10,
+    "R@3": 13,
+    "R@5": 14
+   }
+  },
+  "tunisien": {
+   "n": 13,
+   "hybride": {
+    "R@1": 5,
+    "R@3": 9,
+    "R@5": 9
+   },
+   "reclasse": {
+    "R@1": 6,
+    "R@3": 9,
+    "R@5": 10
+   }
+  },
+  "arabizi": {
+   "n": 9,
+   "hybride": {
+    "R@1": 4,
+    "R@3": 5,
+    "R@5": 5
+   },
+   "reclasse": {
+    "R@1": 3,
+    "R@3": 4,
+    "R@5": 6
+   }
+  }
+ },
+ "questions": [
+  {
+   "id": "G01",
+   "langue": "tunisien",
+   "hybride": [
+    "79",
+    "90",
+    "94",
+    "97",
+    "106"
+   ],
+   "reclasse": [
+    "79",
+    "90",
+    "82",
+    "95",
+    "106"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G02",
+   "langue": "tunisien",
+   "hybride": [
+    "21",
+    "14 ter",
+    "23",
+    "230",
+    "61"
+   ],
+   "reclasse": [
+    "21",
+    "14 ter",
+    "370",
+    "23",
+    "376 ter"
+   ],
+   "rang_hybride": 2,
+   "rang_reclasse": 2
+  },
+  {
+   "id": "G03",
+   "langue": "tunisien",
+   "hybride": [
+    "119",
+    "94",
+    "114",
+    "127",
+    "125"
+   ],
+   "reclasse": [
+    "114",
+    "445",
+    "118",
+    "125",
+    "117"
+   ],
+   "rang_hybride": 3,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G04",
+   "langue": "tunisien",
+   "hybride": [
+    "122",
+    "118",
+    "94",
+    "123",
+    "97"
+   ],
+   "reclasse": [
+    "122",
+    "64",
+    "114",
+    "125",
+    "123"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G05",
+   "langue": "tunisien",
+   "hybride": [
+    "143",
+    "134",
+    "133",
+    "146",
+    "94"
+   ],
+   "reclasse": [
+    "418",
+    "143",
+    "134",
+    "412",
+    "133"
+   ],
+   "rang_hybride": null,
+   "rang_reclasse": null
+  },
+  {
+   "id": "G06",
+   "langue": "tunisien",
+   "hybride": [
+    "6",
+    "22",
+    "18",
+    "79",
+    "370"
+   ],
+   "reclasse": [
+    "22",
+    "370",
+    "371",
+    "18",
+    "79"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 18
+  },
+  {
+   "id": "G08",
+   "langue": "tunisien",
+   "hybride": [
+    "120",
+    "170",
+    "411",
+    "258",
+    "173"
+   ],
+   "reclasse": [
+    "6",
+    "167",
+    "120",
+    "193",
+    "411"
+   ],
+   "rang_hybride": null,
+   "rang_reclasse": null
+  },
+  {
+   "id": "G09",
+   "langue": "tunisien",
+   "hybride": [
+    "14 ter",
+    "23 bis",
+    "166",
+    "155",
+    "21"
+   ],
+   "reclasse": [
+    "14 ter",
+    "23 bis",
+    "371",
+    "22",
+    "14 quater"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G10",
+   "langue": "tunisien",
+   "hybride": [
+    "54",
+    "58",
+    "55",
+    "60",
+    "94"
+   ],
+   "reclasse": [
+    "58",
+    "54",
+    "55",
+    "56",
+    "61"
+   ],
+   "rang_hybride": 10,
+   "rang_reclasse": 4
+  },
+  {
+   "id": "G11",
+   "langue": "tunisien",
+   "hybride": [
+    "97",
+    "95",
+    "89",
+    "106",
+    "99"
+   ],
+   "reclasse": [
+    "95",
+    "97",
+    "106",
+    "123",
+    "113"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G12",
+   "langue": "tunisien",
+   "hybride": [
+    "63",
+    "94",
+    "20",
+    "123",
+    "83"
+   ],
+   "reclasse": [
+    "114",
+    "64",
+    "79",
+    "125",
+    "20"
+   ],
+   "rang_hybride": 12,
+   "rang_reclasse": 2
+  },
+  {
+   "id": "G14",
+   "langue": "tunisien",
+   "hybride": [
+    "183",
+    "153",
+    "207",
+    "385 bis",
+    "340"
+   ],
+   "reclasse": [
+    "183",
+    "172",
+    "207",
+    "385 bis",
+    "382"
+   ],
+   "rang_hybride": 3,
+   "rang_reclasse": 3
+  },
+  {
+   "id": "G15",
+   "langue": "tunisien",
+   "hybride": [
+    "254",
+    "242",
+    "252",
+    "253",
+    "256"
+   ],
+   "reclasse": [
+    "242",
+    "252",
+    "250",
+    "253",
+    "251"
+   ],
+   "rang_hybride": 2,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G16",
+   "langue": "arabizi",
+   "hybride": [
+    "85",
+    "90",
+    "89",
+    "83",
+    "94"
+   ],
+   "reclasse": [
+    "79",
+    "93",
+    "82",
+    "90",
+    "95"
+   ],
+   "rang_hybride": 14,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G17",
+   "langue": "arabizi",
+   "hybride": [
+    "14 ter",
+    "376 bis",
+    "21",
+    "262",
+    "370"
+   ],
+   "reclasse": [
+    "378",
+    "376 bis",
+    "21",
+    "376 ter",
+    "14 ter"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 5
+  },
+  {
+   "id": "G18",
+   "langue": "arabizi",
+   "hybride": [
+    "114",
+    "117",
+    "94",
+    "113",
+    "119"
+   ],
+   "reclasse": [
+    "117",
+    "114",
+    "113",
+    "123",
+    "125"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 2
+  },
+  {
+   "id": "G19",
+   "langue": "arabizi",
+   "hybride": [
+    "9",
+    "7",
+    "4",
+    "5 bis",
+    "49"
+   ],
+   "reclasse": [
+    "445",
+    "4",
+    "7",
+    "21",
+    "96"
+   ],
+   "rang_hybride": null,
+   "rang_reclasse": null
+  },
+  {
+   "id": "G20",
+   "langue": "arabizi",
+   "hybride": [
+    "6",
+    "371",
+    "22",
+    "88",
+    "124"
+   ],
+   "reclasse": [
+    "370",
+    "22",
+    "371",
+    "18",
+    "19"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 18
+  },
+  {
+   "id": "G22",
+   "langue": "arabizi",
+   "hybride": [
+    "122",
+    "94",
+    "368",
+    "68",
+    "59"
+   ],
+   "reclasse": [
+    "122",
+    "64",
+    "117",
+    "20",
+    "100"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G23",
+   "langue": "arabizi",
+   "hybride": [
+    "347",
+    "84",
+    "285",
+    "131",
+    "358"
+   ],
+   "reclasse": [
+    "206",
+    "135",
+    "80",
+    "81",
+    "249"
+   ],
+   "rang_hybride": null,
+   "rang_reclasse": null
+  },
+  {
+   "id": "G24",
+   "langue": "arabizi",
+   "hybride": [
+    "54",
+    "58",
+    "60",
+    "94",
+    "61"
+   ],
+   "reclasse": [
+    "58",
+    "55",
+    "54",
+    "61",
+    "56"
+   ],
+   "rang_hybride": 14,
+   "rang_reclasse": 5
+  },
+  {
+   "id": "G25",
+   "langue": "arabizi",
+   "hybride": [
+    "254",
+    "242",
+    "252",
+    "253",
+    "256"
+   ],
+   "reclasse": [
+    "242",
+    "252",
+    "250",
+    "253",
+    "251"
+   ],
+   "rang_hybride": 2,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G26",
+   "langue": "arabe",
+   "hybride": [
+    "79",
+    "90",
+    "88",
+    "114",
+    "94"
+   ],
+   "reclasse": [
+    "79",
+    "90",
+    "89",
+    "95",
+    "106"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G27",
+   "langue": "arabe",
+   "hybride": [
+    "14 bis",
+    "20",
+    "6",
+    "27",
+    "120"
+   ],
+   "reclasse": [
+    "370",
+    "23",
+    "14 bis",
+    "14 ter",
+    "27"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 3
+  },
+  {
+   "id": "G28",
+   "langue": "arabe",
+   "hybride": [
+    "94",
+    "125",
+    "119",
+    "127",
+    "118"
+   ],
+   "reclasse": [
+    "118",
+    "125",
+    "114",
+    "445",
+    "119"
+   ],
+   "rang_hybride": 8,
+   "rang_reclasse": 3
+  },
+  {
+   "id": "G29",
+   "langue": "arabe",
+   "hybride": [
+    "122",
+    "64",
+    "141",
+    "94",
+    "114"
+   ],
+   "reclasse": [
+    "122",
+    "64",
+    "114",
+    "20",
+    "445"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G30",
+   "langue": "arabe",
+   "hybride": [
+    "140",
+    "143",
+    "94",
+    "151",
+    "134"
+   ],
+   "reclasse": [
+    "140",
+    "143",
+    "94",
+    "119",
+    "85"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G31",
+   "langue": "arabe",
+   "hybride": [
+    "6",
+    "371",
+    "22",
+    "88",
+    "124"
+   ],
+   "reclasse": [
+    "370",
+    "22",
+    "371",
+    "18",
+    "19"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 18
+  },
+  {
+   "id": "G32",
+   "langue": "arabe",
+   "hybride": [
+    "23 bis",
+    "23",
+    "21",
+    "14 ter",
+    "166"
+   ],
+   "reclasse": [
+    "23 bis",
+    "371",
+    "24",
+    "22",
+    "166"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G33",
+   "langue": "arabe",
+   "hybride": [
+    "58",
+    "54",
+    "56",
+    "78",
+    "111"
+   ],
+   "reclasse": [
+    "58",
+    "54",
+    "66",
+    "56",
+    "61"
+   ],
+   "rang_hybride": 3,
+   "rang_reclasse": 4
+  },
+  {
+   "id": "G34",
+   "langue": "arabe",
+   "hybride": [
+    "68",
+    "66",
+    "69",
+    "65",
+    "77"
+   ],
+   "reclasse": [
+    "66",
+    "68",
+    "69",
+    "77",
+    "65"
+   ],
+   "rang_hybride": 2,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G35",
+   "langue": "arabe",
+   "hybride": [
+    "147",
+    "148",
+    "216",
+    "183",
+    "180"
+   ],
+   "reclasse": [
+    "147",
+    "148",
+    "183",
+    "180",
+    "202"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G36",
+   "langue": "arabe",
+   "hybride": [
+    "183",
+    "153",
+    "207",
+    "214",
+    "172"
+   ],
+   "reclasse": [
+    "172",
+    "183",
+    "207",
+    "381 bis",
+    "385"
+   ],
+   "rang_hybride": 3,
+   "rang_reclasse": 3
+  },
+  {
+   "id": "G37",
+   "langue": "arabe",
+   "hybride": [
+    "242",
+    "252",
+    "256",
+    "377",
+    "248"
+   ],
+   "reclasse": [
+    "252",
+    "242",
+    "253",
+    "247",
+    "46"
+   ],
+   "rang_hybride": 2,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G38",
+   "langue": "arabe",
+   "hybride": [
+    "125",
+    "118",
+    "94",
+    "117",
+    "114"
+   ],
+   "reclasse": [
+    "125",
+    "118",
+    "117",
+    "114",
+    "119"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G39",
+   "langue": "arabe",
+   "hybride": [
+    "268",
+    "316",
+    "368",
+    "205",
+    "17"
+   ],
+   "reclasse": [
+    "268",
+    "257",
+    "316",
+    "205",
+    "368"
+   ],
+   "rang_hybride": 1,
+   "rang_reclasse": 1
+  },
+  {
+   "id": "G40",
+   "langue": "arabe",
+   "hybride": [
+    "193",
+    "167",
+    "145",
+    "134",
+    "419"
+   ],
+   "reclasse": [
+    "150",
+    "143",
+    "193",
+    "119",
+    "121"
+   ],
+   "rang_hybride": 9,
+   "rang_reclasse": 1
+  }
+ ]
+}
