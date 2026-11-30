@@ -93,3 +93,51 @@ def traduire(question, appeler=_appeler):
         CACHE.parent.mkdir(parents=True, exist_ok=True)
         CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
     return {**res, "question": t, "traduite": t != q, "source": MODELE}
+
+
+CACHE_REFORM = RACINE / "reports" / "gold" / "reformulations_cache.json"
+CONSIGNE_REFORM = ("Tu reçois une question d'un usager tunisien sur le Code du travail tunisien (dialecte en lettres "
+                   "arabes, arabizi ou arabe standard). Donne 3 reformulations différentes en arabe standard moderne, "
+                   "avec le vocabulaire juridique du Code du travail (ex. الأجر، المؤجر، العامل، عقد الشغل، العطلة، "
+                   "مدة العمل), sans répondre et sans ajouter de fait. Réponds uniquement par un tableau JSON de 3 chaînes.")
+
+
+def reformuler(question, appeler=None):
+    """3 reformulations en arabe standard (Gemini, cache disque). Liste vide si non candidate ou en cas d'échec."""
+    q = str(question).strip()
+    if not est_candidat(q):
+        return []
+    with _verrou:
+        try:
+            cache = json.loads(CACHE_REFORM.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            cache = {}
+    if q in cache:
+        return cache[q]
+    cle = _cle_api()
+    if not cle:
+        return []
+    corps = {"systemInstruction": {"parts": [{"text": CONSIGNE_REFORM}]},
+             "contents": [{"role": "user", "parts": [{"text": q}]}],
+             "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}
+    try:
+        if appeler:
+            brut = appeler(q, cle)
+        else:
+            req = urllib.request.Request(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{MODELE}:generateContent",
+                data=json.dumps(corps).encode("utf-8"),
+                headers={"Content-Type": "application/json", "x-goog-api-key": cle})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                brut = json.loads(r.read().decode("utf-8"))["candidates"][0]["content"]["parts"][0]["text"]
+        liste = [x.strip() for x in json.loads(brut) if isinstance(x, str) and ARABE.search(x)][:3]
+    except (OSError, KeyError, IndexError, TypeError, json.JSONDecodeError):
+        return []
+    with _verrou:
+        try:
+            cache = json.loads(CACHE_REFORM.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            cache = {}
+        cache[q] = liste
+        CACHE_REFORM.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+    return liste

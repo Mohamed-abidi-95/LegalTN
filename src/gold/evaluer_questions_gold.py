@@ -60,6 +60,7 @@ def main():
     p.add_argument("--sans-rag", action="store_true")
     p.add_argument("--rag-hybride", action="store_true", help="passages du RAG = hybride top k")
     p.add_argument("--k-hybride", type=int, default=5)
+    p.add_argument("--reformulations", action="store_true", help="3 reformulations Gemini fusionnées à la recherche")
     p.add_argument("--reclasseur", default=None, help="cross-encoder pour reclasser le top 20 (ex. BAAI/bge-reranker-v2-m3)")
     p.add_argument("--modele", default=None, help="générateur du RAG (défaut qwen2.5:3b ; ex. gemini-3.1-flash-lite)")
     p.add_argument("--traduire", action="store_true", help="couche de traduction du dialecte (src/traduction/dialecte.py)")
@@ -75,6 +76,8 @@ def main():
         reclasseur = CrossEncoder(a.reclasseur, device="cuda" if torch.cuda.is_available() else "cpu", max_length=512,
                                   model_kwargs={"torch_dtype": torch.float16} if torch.cuda.is_available() else {})
         a.rapports = a.rapports.rstrip("/") + "_reclasse"
+    if a.reformulations:
+        a.rapports = a.rapports.rstrip("/") + "_reform"
     t0 = time.time()
     if a.traduire:
         import time as _t
@@ -91,6 +94,11 @@ def main():
             if tr["source"] not in ("aucune", "cache"):
                 _t.sleep(6)  # quota gratuit
             q["question_origine"], q["question"] = q["question"], tr["question"]
+        sup = []
+        if a.reformulations:
+            from traduction import dialecte as _dia
+            sup = _dia.reformuler(q.get("question_origine", q["question"]))
+            q["reformulations"] = sup
         lg = repondre.detecter_langue(q["question"])
         bm = classement_bm25(corpus[lg], q["question"])
         dense = [lab for lab, _ in index.classer(q["question"])]
@@ -99,7 +107,7 @@ def main():
         q.update({"langue_detectee": lg, "bm25": bm[:5], "dense": dense[:5], "hybride": hyb[:5],
                   "seuil_abstient": (max(scores, default=0.0) < repondre.SEUIL_SCORE_MIN)})
         if not a.sans_rag:
-            r = rag.repondre_rag(q["question"], corpus, "P2V", modele=a.modele or rag.MODELE_DEFAUT, index=index if a.rag_hybride else None, k_hybride=a.k_hybride, reclasseur=reclasseur)
+            r = rag.repondre_rag(q["question"], corpus, "P2V", modele=a.modele or rag.MODELE_DEFAUT, index=index if a.rag_hybride else None, k_hybride=a.k_hybride, reclasseur=reclasseur, requetes_sup=sup)
             q["rag"] = {k: r.get(k) for k in ("passages", "articles_cites", "abstention", "rejet", "reponse", "erreur")}
         print(q["id"], q["categorie"], q["bm25"][:1], q.get("rag", {}).get("articles_cites"),
               q.get("rag", {}).get("abstention"), flush=True)

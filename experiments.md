@@ -951,3 +951,9 @@ Ne jamais modifier une entrée passée : ajouter une nouvelle entrée pour corri
 - Dev v2 (reports/gold/rag_dev_k5_reclasse_gemini), P2V : FR 20/20 ; hors périmètre refusé 27/28 ; fausses abstentions 1/26 ; tunisien (sans traduction) 2/6.
 - Comparaison avec Gemini + hybride top 3 : Gold 21 → 25/37 ; dev hors refusé 28 → 27/28 ; fausses abstentions dev 4 → 1/26.
 - Lecture : meilleure configuration mesurée. Arabe standard au seuil de 80 % ; tunisien et arabizi en dessous. Mesuré sur les questions ayant servi aux décisions : validation sur un jeu séparé nécessaire.
+
+## 2026-11-30 — Stratégie 80 % : reformulations multiples (Gemini) + reclasseur top 5 + Gemini générateur
+- dialecte.reformuler : 3 reformulations en arabe standard avec vocabulaire du Code (gemini-3.1-flash-lite, JSON, cache reports/gold/reformulations_cache.json), seulement pour les questions en écriture arabe ou arabizi. Chaque reformulation ajoute son BM25 et son e5 à la fusion RRF, puis reclasseur bge-reranker-v2-m3 (top 20 → 5) et générateur Gemini. Option d'évaluation ; défaut de l'application inchangé.
+- Gold 50 avec traduction (reports/gold/transfert_reclasse_reform_traduction_gemini-31-flash-lite_raghybride) : bon article 31/37 (84 %) — arabe 13/15 (87 %), tunisien 11/13 (85 %), arabizi 7/9 (78 %) ; fausses abstentions 2/37 ; abstentions correctes 10/13. 2 questions dialecte sans reformulation (échec Gemini).
+- Comparaison avec la configuration sans reformulation : 25 → 31/37 ; arabizi 4 → 7/9 ; fausses abstentions 9 → 2 ; abstentions correctes 11 → 10/13.
+- Attention : configuration choisie en observant ce même jeu de 50 questions (pas de jeu de validation séparé). Chiffres optimistes tant qu'ils ne sont pas confirmés sur des questions nouvelles, puis sur test_locked. Français : non concerné (aucune question française reformulée).

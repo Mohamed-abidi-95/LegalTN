@@ -76,7 +76,7 @@ def _textes(labels, corpus):
     return [{"article": l, **textes[l]} for l in labels]
 
 
-def passages_hybrides(question, corpus, index, k=K_HYBRIDE, reclasseur=None):
+def passages_hybrides(question, corpus, index, k=K_HYBRIDE, reclasseur=None, requetes_sup=()):
     """Top-k de la fusion RRF (BM25 langue détectée + encodeur e5 croisé), textes FR et AR.
     reclasseur (CrossEncoder) fourni : on reclasse le top 20 et on garde les k premiers."""
     import repondre
@@ -84,7 +84,11 @@ def passages_hybrides(question, corpus, index, k=K_HYBRIDE, reclasseur=None):
     langue = repondre.detecter_langue(question)
     bm = classement_bm25(corpus[langue], question)
     dense = [lab for lab, _ in index.classer(question)]
-    labels = [lab for lab, _ in fusion_rrf([bm, dense])]
+    classements = [bm, dense]
+    for r in requetes_sup:  # reformulations : chaque requête apporte son BM25 et son e5, fusion RRF commune
+        lg_r = repondre.detecter_langue(r)
+        classements += [classement_bm25(corpus[lg_r], r), [lab for lab, _ in index.classer(r)]]
+    labels = [lab for lab, _ in fusion_rrf(classements)]
     if reclasseur is not None:
         cand = _textes(labels[:20], corpus)
         paires = [(question, (c.get("ar") if langue == "ar" else c.get("fr")) or c.get("fr") or c.get("ar", ""))
@@ -240,12 +244,12 @@ def verifier_citations(sortie, passages):
     return {**sortie, "rejet": None}
 
 
-def repondre_rag(question, corpus, variante="P2V", modele=MODELE_DEFAUT, exemples=(), index=None, k_hybride=K_HYBRIDE, reclasseur=None):
+def repondre_rag(question, corpus, variante="P2V", modele=MODELE_DEFAUT, exemples=(), index=None, k_hybride=K_HYBRIDE, reclasseur=None, requetes_sup=()):
     """index (IndexDense) fourni : passages de la recherche hybride ; sinon BM25 top 3 (mode Silver)."""
     if variante == "P0":
         passages = []
     elif index is not None:
-        passages = passages_hybrides(question, corpus, index, k_hybride, reclasseur)
+        passages = passages_hybrides(question, corpus, index, k_hybride, reclasseur, requetes_sup)
     else:
         passages = passages_bm25(question, corpus)
     try:
