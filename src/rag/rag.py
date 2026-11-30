@@ -198,12 +198,12 @@ def verifier_citations(sortie, passages):
     return {**sortie, "rejet": None}
 
 
-def repondre_rag(question, corpus, variante="P2V", modele=MODELE_DEFAUT, exemples=(), index=None):
+def repondre_rag(question, corpus, variante="P2V", modele=MODELE_DEFAUT, exemples=(), index=None, k_hybride=K_HYBRIDE):
     """index (IndexDense) fourni : passages de la recherche hybride ; sinon BM25 top 3 (mode Silver)."""
     if variante == "P0":
         passages = []
     elif index is not None:
-        passages = passages_hybrides(question, corpus, index)
+        passages = passages_hybrides(question, corpus, index, k_hybride)
     else:
         passages = passages_bm25(question, corpus)
     try:

@@ -72,7 +72,8 @@ def main():
     p.add_argument("--jeu", default=str(DEV_V2))
     p.add_argument("--modele", default=rag.MODELE_DEFAUT)
     p.add_argument("--rapports", required=True)
-    p.add_argument("--rag-hybride", action="store_true", help="passages = hybride top 5 (encodeur e5)")
+    p.add_argument("--rag-hybride", action="store_true", help="passages = hybride top k (encodeur e5)")
+    p.add_argument("--k-hybride", type=int, default=5)
     p.add_argument("--variantes", default="P0,P1,P2,P3", help="sous-ensemble a evaluer (P2V est derive de P2)")
     a = p.parse_args()
     jeu = verifier_jeu(a.jeu)
@@ -91,7 +92,7 @@ def main():
             continue
         sorties = {}
         for v in a.variantes.split(","):
-            sorties[v] = rag.repondre_rag(q["question"], corpus, v, a.modele, exemples, index=index)
+            sorties[v] = rag.repondre_rag(q["question"], corpus, v, a.modele, exemples, index=index, k_hybride=a.k_hybride)
         p2 = sorties.get("P2")
         if p2 is None:
             lignes.append({"id": q["id"], "langue": q["langue"], "dans_perimetre": q["type"] == "dans_perimetre",
