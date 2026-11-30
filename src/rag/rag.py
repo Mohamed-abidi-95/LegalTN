@@ -64,7 +64,7 @@ CONSIGNES_JSON = (
 
 
 # ---------------------------------------------------------------- récupération des passages
-K_HYBRIDE = 5  # Gold : passages de la recherche hybride (BM25 + e5, RRF), voir experiments.md 22/11/2026
+K_HYBRIDE = 3  # Gold : passages de la recherche hybride (BM25 + e5, RRF) ; top 3 retenu le 30/11/2026, voir experiments.md
 
 
 def _textes(labels, corpus):

@@ -919,3 +919,9 @@ Ne jamais modifier une entrée passée : ajouter une nouvelle entrée pour corri
 - Gold 50 avec traduction (reports/gold/transfert_traduction_raghybride_k3) : bon article 16/37 (arabe 9/15, tunisien 4/13, arabizi 3/9) ; fausses abstentions 13/37 ; abstentions correctes 11/13.
 - Comparaison (Gold : bon article / abstention correcte ; dev : FR bon article / hors refusé) : BM25 top 3 = 14/37, 12/13 ; 16/20, 27/28 — hybride top 5 = 16/37, 7/13 ; 17/20, 24/28 — hybride top 3 = 16/37, 11/13 ; 17/20, 25/28.
 - Lecture : top 3 garde le gain de citations de top 5 en perdant beaucoup moins d'abstention (−1 sur Gold, −2 sur le dev). Compromis à trancher ; écarts de 1 à 2 questions, du même ordre que la variabilité d'Ollama.
+
+## 2026-11-30 — Décision : passages hybrides top 3 adoptés par défaut dans l'application
+- Décision de l'utilisateur après la comparaison du 30/11 (entrée précédente). rag.K_HYBRIDE = 3 ; api.py charge l'encodeur e5 au premier appel RAG (index_dense) et repasse en BM25 top 3 si la bibliothèque manque ou si le chargement échoue ; la réponse indique `passages_recherche`.
+- Environnement : l'encodeur demande sentence-transformers (présent dans D:\LegalTN\LegalTN_actuel\.venv, absent de .venv). pyspellchecker 0.9.1 et symspellpy 6.10.2 ajoutés à l'environnement D: pour pouvoir y lancer l'API. Tests (.venv) : 105 réussis (repli BM25).
+- Vérification manuelle (pas une mesure) : la question arabe sur la durée maximale du travail reçoit les passages 79, 90, 88 et cite 79 ; la question arabizi équivalente est traduite puis cite 85 (attendu 79).
+- Remarque : un premier test envoyé par curl depuis Git Bash avait un corps arabe mal encodé (passages 96, 406, 403) ; refait en Python, correct.

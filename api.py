@@ -47,13 +47,30 @@ def corpus_rag():
     return _CORPUS_RAG
 
 
+_INDEX = {}
+
+
+def index_dense():
+    """Encodeur e5 pour les passages hybrides du RAG (choix Gold du 30/11/2026), chargé une fois.
+    Bibliothèque absente ou erreur : None, et le RAG revient aux passages BM25 (mode Silver)."""
+    if "index" not in _INDEX:
+        try:
+            from retrieval.dense import IndexDense, MODELE_DEFAUT
+            _INDEX["index"] = IndexDense(corpus_rag(), MODELE_DEFAUT)
+        except Exception as e:  # noqa: BLE001  (démo : ne jamais planter)
+            print("Passages hybrides indisponibles, repli BM25 :", type(e).__name__, flush=True)
+            _INDEX["index"] = None
+    return _INDEX["index"]
+
+
 def repondre_rag(question, chaine, k):
     """Mode RAG (variante P2V) : LLM local limité aux articles retrouvés, citations vérifiées.
 
     Si le LLM est injoignable, on répond avec le pipeline et on le signale : la démo ne plante pas."""
     corpus = corpus_rag()
     langue = repondre.detecter_langue(question)
-    r = rag.repondre_rag(question, corpus, "P2V")
+    index = index_dense()
+    r = rag.repondre_rag(question, corpus, "P2V", index=index)
     if r.get("erreur"):
         repli = chaine.repondre(question, k=k)
         repli.update({"mode": "bm25", "avertissement":
@@ -66,7 +83,8 @@ def repondre_rag(question, chaine, k):
                 textes.setdefault(a["article"], {"article": a["article"], "page": a["page"]})
                 textes[a["article"]].setdefault("texte_" + lg, a["texte"])
     return {
-        "mode": "rag", "modele": r["modele"], "langue": langue, "abstention": r["abstention"],
+        "mode": "rag", "passages_recherche": "hybride top 3" if index is not None else "bm25 top 3",
+        "modele": r["modele"], "langue": langue, "abstention": r["abstention"],
         "reponse": r["reponse"], "extrait": r["extrait"],
         "articles_cites": [textes[a] for a in r["articles_cites"] if a in textes],
         "passages_fournis": r["passages"], "rejet": r.get("rejet"), "candidats": [],
