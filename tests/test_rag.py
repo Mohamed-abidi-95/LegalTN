@@ -74,3 +74,33 @@ def test_message_abstention_selon_ecriture():
     from rag.rag import message_abstention, MESSAGE_ABSTENTION, MESSAGE_ABSTENTION_AR
     assert message_abstention("ما هي مدة فترة التجربة؟") == MESSAGE_ABSTENTION_AR
     assert message_abstention("Quelle est la période d'essai ?") == MESSAGE_ABSTENTION
+
+
+class _IndexFactice:
+    """Encodeur dense factice : renvoie un classement fixe (aucun modèle neuronal)."""
+    def __init__(self, ordre):
+        self.ordre = ordre
+
+    def classer(self, question, langues=None):
+        return [(lab, 1.0 - i / 100) for i, lab in enumerate(self.ordre)]
+
+
+def test_hybride_utilise_le_bm25_du_pipeline_par_defaut():
+    """Audit 05/12/2026 : l'hybride doit fusionner le BM25 du pipeline (racinisation), pas le BM25 brut.
+    Question traduite du cas arabizi : le BM25 du pipeline classe l'article 12 premier, le brut 29e."""
+    import repondre
+    from rag import rag
+    q = "هل يمكن للمؤجر محاسبة العامل في حال تسببه في كسر شيء عن طريق الخطأ؟"
+    assert rag.classement_bm25_pipeline(q)[0] == "12"
+    corpus = repondre.charger()
+    index = _IndexFactice([])  # dense neutre : on isole la contribution du BM25
+    defaut = [p["article"] for p in rag.passages_hybrides(q, corpus, index, k=3)]
+    brut = [p["article"] for p in rag.passages_hybrides(q, corpus, index, k=3, bm25="brut")]
+    assert "12" in defaut and "12" not in brut
+
+
+def test_hybride_refuse_un_bm25_inconnu():
+    import pytest
+    from rag import rag
+    with pytest.raises(ValueError):
+        rag.passages_hybrides("q", {}, _IndexFactice([]), bm25="autre")
