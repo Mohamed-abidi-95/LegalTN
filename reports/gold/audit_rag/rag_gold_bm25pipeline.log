@@ -1,0 +1,163 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   9%|▉         | 18/199 [00:00<00:01, 154.34it/s]Loading weights:  22%|██▏       | 43/199 [00:00<00:00, 201.18it/s]Loading weights:  39%|███▉      | 78/199 [00:00<00:00, 261.11it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 581.76it/s]
+G01 avec_article ['79'] ['79'] False
+G02 avec_article ['21'] [] True
+G03 avec_article ['114'] ['114'] False
+G04 avec_article ['122'] ['122'] False
+G05 avec_article ['133'] [] True
+G06 avec_article ['22'] ['349'] False
+G07 sans_article ['230'] [] True
+G08 avec_article ['195'] [] True
+G09 avec_article ['14 ter'] [] True
+G10 avec_article ['54'] ['55'] False
+G11 avec_article ['106'] [] True
+G12 avec_article ['63'] ['64'] True
+G13 hors ['94'] ['19'] False
+G14 avec_article ['375'] ['183'] False
+G15 avec_article ['254'] ['242'] False
+G16 avec_article ['90'] [] True
+G17 avec_article ['230'] ['14 ter'] False
+G18 avec_article ['114'] ['117'] False
+G19 avec_article ['445'] ['98'] False
+G20 avec_article ['22'] ['349'] False
+G21 sans_article ['230'] [] True
+G22 avec_article ['122'] ['122'] False
+G23 avec_article [] ['18'] False
+G24 avec_article ['415'] ['58', '54'] False
+G25 avec_article ['254'] ['252'] False
+G26 avec_article ['79'] ['79'] False
+G27 avec_article ['20'] [] True
+G28 avec_article ['94'] ['125'] False
+G29 avec_article ['122'] ['122'] False
+G30 avec_article ['140'] ['140'] False
+G31 avec_article ['22'] ['349'] False
+G32 avec_article ['23 bis'] ['23 bis'] False
+G33 avec_article ['57'] ['58', '54'] False
+G34 avec_article ['77'] ['68'] False
+G35 avec_article ['147'] ['147'] False
+G36 avec_article ['381 bis'] [] True
+G37 avec_article ['242'] ['252'] False
+G38 avec_article ['125'] ['125'] False
+G39 avec_article ['268'] ['268'] False
+G40 avec_article ['20'] ['149'] False
+G41 hors ['417'] [] True
+G42 hors ['94'] [] True
+G43 hors ['401'] [] True
+G44 hors ['365'] [] True
+G45 hors ['281'] [] True
+G46 hors ['424'] ['424'] False
+G47 hors ['15'] [] True
+G48 hors ['317'] [] True
+G49 hors ['121'] ['265'] False
+G50 hors ['38'] [] True
+{"jeu": "data\\raw\\arabic\\questions_gold_premiere_revue.csv", "sha256_jeu": "2d33bc3a37333b95f932034d043654f2d685d723f7e8bd7a85abe20191439f63", "origine": "questions proposees par IA, validees et etiquetees par l'utilisateur", "modele_dense": "intfloat/multilingual-e5-base", "modele_rag": "qwen2.5:3b", "seuil_bm25": 9.085, "convention_et_suivants": "+14 articles", "secondes": 378}
+{
+ "toutes": {
+  "n_avec_article": 37,
+  "n_sans_article": 2,
+  "n_hors": 11,
+  "bm25": {
+   "r1": 13,
+   "r5": 19
+  },
+  "dense": {
+   "r1": 14,
+   "r5": 26
+  },
+  "hybride": {
+   "r1": 18,
+   "r5": 27
+  },
+  "seuil_bm25": {
+   "abstention_correcte": 10,
+   "fausse_abstention": 16
+  },
+  "rag_p2v": {
+   "bon_article_cite": 15,
+   "fausse_abstention": 9,
+   "abstention_correcte": 10,
+   "erreurs_llm": 0
+  }
+ },
+ "tunisien": {
+  "n_avec_article": 13,
+  "n_sans_article": 1,
+  "n_hors": 5,
+  "bm25": {
+   "r1": 4,
+   "r5": 5
+  },
+  "dense": {
+   "r1": 6,
+   "r5": 9
+  },
+  "hybride": {
+   "r1": 5,
+   "r5": 9
+  },
+  "seuil_bm25": {
+   "abstention_correcte": 6,
+   "fausse_abstention": 7
+  },
+  "rag_p2v": {
+   "bon_article_cite": 4,
+   "fausse_abstention": 6,
+   "abstention_correcte": 5,
+   "erreurs_llm": 0
+  }
+ },
+ "arabizi": {
+  "n_avec_article": 9,
+  "n_sans_article": 1,
+  "n_hors": 2,
+  "bm25": {
+   "r1": 2,
+   "r5": 3
+  },
+  "dense": {
+   "r1": 2,
+   "r5": 6
+  },
+  "hybride": {
+   "r1": 4,
+   "r5": 5
+  },
+  "seuil_bm25": {
+   "abstention_correcte": 2,
+   "fausse_abstention": 6
+  },
+  "rag_p2v": {
+   "bon_article_cite": 2,
+   "fausse_abstention": 1,
+   "abstention_correcte": 3,
+   "erreurs_llm": 0
+  }
+ },
+ "arabe": {
+  "n_avec_article": 15,
+  "n_sans_article": 0,
+  "n_hors": 4,
+  "bm25": {
+   "r1": 7,
+   "r5": 11
+  },
+  "dense": {
+   "r1": 6,
+   "r5": 11
+  },
+  "hybride": {
+   "r1": 9,
+   "r5": 13
+  },
+  "seuil_bm25": {
+   "abstention_correcte": 2,
+   "fausse_abstention": 3
+  },
+  "rag_p2v": {
+   "bon_article_cite": 9,
+   "fausse_abstention": 2,
+   "abstention_correcte": 2,
+   "erreurs_llm": 0
+  }
+ }
+}

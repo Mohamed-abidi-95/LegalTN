@@ -1,0 +1,121 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  21%|██        | 41/199 [00:00<00:00, 370.05it/s]Loading weights:  40%|███▉      | 79/199 [00:00<00:00, 293.40it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 638.17it/s]
+G01 {'bm25_brut': 1, 'bm25_pipeline_app': 2, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 2, 'combsum_minmax': 1}
+G02 {'bm25_brut': 6, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 5, 'rrf60_actuel': 2, 'rrf10': 2, 'rrf60_bm2x': 2, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 2}
+G03 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 3, 'e5_ar': 3, 'e5_fr': 5, 'rrf60_actuel': 3, 'rrf10': 3, 'rrf60_bm2x': 3, 'rrf60_pipeline+e5': 3, 'combsum_minmax': 3}
+G04 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 2, 'e5_ar': 2, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+G05 {'bm25_brut': 169, 'bm25_pipeline_app': None, 'e5_croise': 21, 'e5_ar': 21, 'e5_fr': 30, 'rrf60_actuel': 49, 'rrf10': 39, 'rrf60_bm2x': 67, 'rrf60_pipeline+e5': 73, 'combsum_minmax': 49}
+G06 {'bm25_brut': 7, 'bm25_pipeline_app': 2, 'e5_croise': 6, 'e5_ar': 6, 'e5_fr': 5, 'rrf60_actuel': 1, 'rrf10': 3, 'rrf60_bm2x': 2, 'rrf60_pipeline+e5': 2, 'combsum_minmax': 3}
+G08 {'bm25_brut': 269, 'bm25_pipeline_app': 5, 'e5_croise': 31, 'e5_ar': 31, 'e5_fr': 16, 'rrf60_actuel': 87, 'rrf10': 73, 'rrf60_bm2x': 128, 'rrf60_pipeline+e5': 4, 'combsum_minmax': 115}
+G09 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 12, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+G10 {'bm25_brut': 54, 'bm25_pipeline_app': 6, 'e5_croise': 2, 'e5_ar': 2, 'e5_fr': 2, 'rrf60_actuel': 10, 'rrf10': 7, 'rrf60_bm2x': 16, 'rrf60_pipeline+e5': 3, 'combsum_minmax': 10}
+G11 {'bm25_brut': 2, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 4, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+G12 {'bm25_brut': 60, 'bm25_pipeline_app': 12, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 1, 'rrf60_actuel': 12, 'rrf10': 5, 'rrf60_bm2x': 24, 'rrf60_pipeline+e5': 6, 'combsum_minmax': 3}
+G14 {'bm25_brut': 7, 'bm25_pipeline_app': 11, 'e5_croise': 12, 'e5_ar': 12, 'e5_fr': 6, 'rrf60_actuel': 3, 'rrf10': 4, 'rrf60_bm2x': 3, 'rrf60_pipeline+e5': 9, 'combsum_minmax': 4}
+G15 {'bm25_brut': 7, 'bm25_pipeline_app': 3, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 9, 'rrf60_actuel': 2, 'rrf10': 2, 'rrf60_bm2x': 2, 'rrf60_pipeline+e5': 3, 'combsum_minmax': 4}
+G16 {'bm25_brut': 61, 'bm25_pipeline_app': 20, 'e5_croise': 3, 'e5_ar': 3, 'e5_fr': 6, 'rrf60_actuel': 14, 'rrf10': 11, 'rrf60_bm2x': 21, 'rrf60_pipeline+e5': 7, 'combsum_minmax': 17}
+G17 {'bm25_brut': 8, 'bm25_pipeline_app': 2, 'e5_croise': 3, 'e5_ar': 3, 'e5_fr': 6, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 2}
+G18 {'bm25_brut': 1, 'bm25_pipeline_app': 2, 'e5_croise': 2, 'e5_ar': 2, 'e5_fr': 8, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 2, 'combsum_minmax': 1}
+G19 {'bm25_brut': 145, 'bm25_pipeline_app': None, 'e5_croise': 238, 'e5_ar': 205, 'e5_fr': 183, 'rrf60_actuel': 203, 'rrf10': 209, 'rrf60_bm2x': 174, 'rrf60_pipeline+e5': 241, 'combsum_minmax': 238}
+G20 {'bm25_brut': 4, 'bm25_pipeline_app': 3, 'e5_croise': 7, 'e5_ar': 7, 'e5_fr': 7, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 2, 'combsum_minmax': 2}
+G22 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+G23 {'bm25_brut': None, 'bm25_pipeline_app': None, 'e5_croise': 271, 'e5_ar': 281, 'e5_fr': 193, 'rrf60_actuel': 271, 'rrf10': 271, 'rrf60_bm2x': 271, 'rrf60_pipeline+e5': 273, 'combsum_minmax': 271}
+G24 {'bm25_brut': 91, 'bm25_pipeline_app': 14, 'e5_croise': 5, 'e5_ar': 5, 'e5_fr': 6, 'rrf60_actuel': 14, 'rrf10': 10, 'rrf60_bm2x': 28, 'rrf60_pipeline+e5': 5, 'combsum_minmax': 11}
+G25 {'bm25_brut': 7, 'bm25_pipeline_app': 3, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 9, 'rrf60_actuel': 2, 'rrf10': 2, 'rrf60_bm2x': 2, 'rrf60_pipeline+e5': 3, 'combsum_minmax': 4}
+G26 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+G27 {'bm25_brut': 3, 'bm25_pipeline_app': 1, 'e5_croise': 4, 'e5_ar': 4, 'e5_fr': 22, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 2}
+G28 {'bm25_brut': 6, 'bm25_pipeline_app': 3, 'e5_croise': 8, 'e5_ar': 8, 'e5_fr': 2, 'rrf60_actuel': 8, 'rrf10': 8, 'rrf60_bm2x': 5, 'rrf60_pipeline+e5': 7, 'combsum_minmax': 5}
+G29 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 2, 'e5_ar': 2, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+G30 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+G31 {'bm25_brut': 4, 'bm25_pipeline_app': 3, 'e5_croise': 7, 'e5_ar': 7, 'e5_fr': 7, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 2, 'combsum_minmax': 2}
+G32 {'bm25_brut': 1, 'bm25_pipeline_app': 2, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 27, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+G33 {'bm25_brut': 6, 'bm25_pipeline_app': 3, 'e5_croise': 7, 'e5_ar': 7, 'e5_fr': 8, 'rrf60_actuel': 3, 'rrf10': 4, 'rrf60_bm2x': 3, 'rrf60_pipeline+e5': 3, 'combsum_minmax': 4}
+G34 {'bm25_brut': 2, 'bm25_pipeline_app': 1, 'e5_croise': 2, 'e5_ar': 2, 'e5_fr': 4, 'rrf60_actuel': 2, 'rrf10': 2, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 2}
+G35 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+G36 {'bm25_brut': 6, 'bm25_pipeline_app': 8, 'e5_croise': 13, 'e5_ar': 13, 'e5_fr': 11, 'rrf60_actuel': 3, 'rrf10': 3, 'rrf60_bm2x': 3, 'rrf60_pipeline+e5': 8, 'combsum_minmax': 3}
+G37 {'bm25_brut': 2, 'bm25_pipeline_app': 1, 'e5_croise': 2, 'e5_ar': 2, 'e5_fr': 3, 'rrf60_actuel': 2, 'rrf10': 2, 'rrf60_bm2x': 2, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 2}
+G38 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+G39 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+G40 {'bm25_brut': 32, 'bm25_pipeline_app': 3, 'e5_croise': 2, 'e5_ar': 2, 'e5_fr': 2, 'rrf60_actuel': 9, 'rrf10': 8, 'rrf60_bm2x': 13, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 11}
+D01 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 13, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D02 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 2, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D03 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 14, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D04 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D05 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 55, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D06 {'bm25_brut': 6, 'bm25_pipeline_app': 6, 'e5_croise': 1, 'e5_ar': 430, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D07 {'bm25_brut': 1, 'bm25_pipeline_app': 2, 'e5_croise': 1, 'e5_ar': 24, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D08 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 2, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D09 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D10 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D11 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 6, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D12 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D13 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 286, 'e5_ar': 240, 'e5_fr': 351, 'rrf60_actuel': 18, 'rrf10': 1, 'rrf60_bm2x': 7, 'rrf60_pipeline+e5': 14, 'combsum_minmax': 2}
+D29 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 6, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D30 {'bm25_brut': 5, 'bm25_pipeline_app': 9, 'e5_croise': 314, 'e5_ar': 390, 'e5_fr': 279, 'rrf60_actuel': 26, 'rrf10': 11, 'rrf60_bm2x': 11, 'rrf60_pipeline+e5': 28, 'combsum_minmax': 23}
+D31 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D32 {'bm25_brut': 2, 'bm25_pipeline_app': 9, 'e5_croise': 193, 'e5_ar': 149, 'e5_fr': 148, 'rrf60_actuel': 12, 'rrf10': 4, 'rrf60_bm2x': 7, 'rrf60_pipeline+e5': 22, 'combsum_minmax': 3}
+D33 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 3, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D34 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 2, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D35 {'bm25_brut': 14, 'bm25_pipeline_app': 3, 'e5_croise': 306, 'e5_ar': 405, 'e5_fr': 237, 'rrf60_actuel': 38, 'rrf10': 33, 'rrf60_bm2x': 22, 'rrf60_pipeline+e5': 13, 'combsum_minmax': 47}
+D36 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 2, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D37 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 2, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D38 {'bm25_brut': 179, 'bm25_pipeline_app': 90, 'e5_croise': 444, 'e5_ar': 430, 'e5_fr': 438, 'rrf60_actuel': 338, 'rrf10': 332, 'rrf60_bm2x': 293, 'rrf60_pipeline+e5': 196, 'combsum_minmax': 444}
+D39 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 1, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D40 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 121, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D41 {'bm25_brut': 1, 'bm25_pipeline_app': 1, 'e5_croise': 1, 'e5_ar': 69, 'e5_fr': 1, 'rrf60_actuel': 1, 'rrf10': 1, 'rrf60_bm2x': 1, 'rrf60_pipeline+e5': 1, 'combsum_minmax': 1}
+D42 {'bm25_brut': 43, 'bm25_pipeline_app': 24, 'e5_croise': 2, 'e5_ar': 18, 'e5_fr': 2, 'rrf60_actuel': 10, 'rrf10': 8, 'rrf60_bm2x': 18, 'rrf60_pipeline+e5': 6, 'combsum_minmax': 14}
+== TOUT_gold 37
+  bm25_brut              {'R@1': 13, 'R@3': 17, 'R@5': 19, 'R@10': 28, 'MRR': 0.454, 'nDCG@5': 0.364}
+  bm25_pipeline_app      {'R@1': 15, 'R@3': 27, 'R@5': 28, 'R@10': 30, 'MRR': 0.557, 'nDCG@5': 0.471}
+  e5_croise              {'R@1': 14, 'R@3': 24, 'R@5': 26, 'R@10': 31, 'MRR': 0.538, 'nDCG@5': 0.473}
+  e5_ar                  {'R@1': 14, 'R@3': 24, 'R@5': 26, 'R@10': 31, 'MRR': 0.538, 'nDCG@5': 0.473}
+  e5_fr                  {'R@1': 10, 'R@3': 14, 'R@5': 19, 'R@10': 29, 'MRR': 0.398, 'nDCG@5': 0.333}
+  rrf60_actuel           {'R@1': 18, 'R@3': 27, 'R@5': 27, 'R@10': 30, 'MRR': 0.606, 'nDCG@5': 0.523}
+  rrf10                  {'R@1': 17, 'R@3': 25, 'R@5': 28, 'R@10': 32, 'MRR': 0.59, 'nDCG@5': 0.522}
+  rrf60_bm2x             {'R@1': 18, 'R@3': 27, 'R@5': 28, 'R@10': 28, 'MRR': 0.604, 'nDCG@5': 0.517}
+  rrf60_pipeline+e5      {'R@1': 17, 'R@3': 27, 'R@5': 29, 'R@10': 34, 'MRR': 0.603, 'nDCG@5': 0.55}
+  combsum_minmax         {'R@1': 13, 'R@3': 24, 'R@5': 29, 'R@10': 30, 'MRR': 0.525, 'nDCG@5': 0.476}
+== arabe 15
+  bm25_brut              {'R@1': 7, 'R@3': 10, 'R@5': 11, 'R@10': 14, 'MRR': 0.608, 'nDCG@5': 0.534}
+  bm25_pipeline_app      {'R@1': 9, 'R@3': 14, 'R@5': 14, 'R@10': 15, 'MRR': 0.731, 'nDCG@5': 0.67}
+  e5_croise              {'R@1': 6, 'R@3': 10, 'R@5': 11, 'R@10': 14, 'MRR': 0.583, 'nDCG@5': 0.566}
+  e5_ar                  {'R@1': 6, 'R@3': 10, 'R@5': 11, 'R@10': 14, 'MRR': 0.583, 'nDCG@5': 0.566}
+  e5_fr                  {'R@1': 6, 'R@3': 9, 'R@5': 10, 'R@10': 12, 'MRR': 0.535, 'nDCG@5': 0.467}
+  rrf60_actuel           {'R@1': 9, 'R@3': 13, 'R@5': 13, 'R@10': 15, 'MRR': 0.727, 'nDCG@5': 0.679}
+  rrf10                  {'R@1': 9, 'R@3': 12, 'R@5': 13, 'R@10': 15, 'MRR': 0.722, 'nDCG@5': 0.674}
+  rrf60_bm2x             {'R@1': 10, 'R@3': 13, 'R@5': 14, 'R@10': 14, 'MRR': 0.763, 'nDCG@5': 0.696}
+  rrf60_pipeline+e5      {'R@1': 11, 'R@3': 13, 'R@5': 13, 'R@10': 15, 'MRR': 0.807, 'nDCG@5': 0.764}
+  combsum_minmax         {'R@1': 7, 'R@3': 12, 'R@5': 14, 'R@10': 14, 'MRR': 0.658, 'nDCG@5': 0.629}
+== tunisien 13
+  bm25_brut              {'R@1': 4, 'R@3': 5, 'R@5': 5, 'R@10': 9, 'MRR': 0.395, 'nDCG@5': 0.261}
+  bm25_pipeline_app      {'R@1': 5, 'R@3': 8, 'R@5': 9, 'R@10': 10, 'MRR': 0.529, 'nDCG@5': 0.383}
+  e5_croise              {'R@1': 6, 'R@3': 9, 'R@5': 9, 'R@10': 10, 'MRR': 0.589, 'nDCG@5': 0.455}
+  e5_ar                  {'R@1': 6, 'R@3': 9, 'R@5': 9, 'R@10': 10, 'MRR': 0.589, 'nDCG@5': 0.455}
+  e5_fr                  {'R@1': 3, 'R@3': 4, 'R@5': 8, 'R@10': 10, 'MRR': 0.37, 'nDCG@5': 0.334}
+  rrf60_actuel           {'R@1': 5, 'R@3': 9, 'R@5': 9, 'R@10': 10, 'MRR': 0.529, 'nDCG@5': 0.433}
+  rrf10                  {'R@1': 4, 'R@3': 8, 'R@5': 10, 'R@10': 11, 'MRR': 0.485, 'nDCG@5': 0.435}
+  rrf60_bm2x             {'R@1': 4, 'R@3': 9, 'R@5': 9, 'R@10': 9, 'MRR': 0.484, 'nDCG@5': 0.4}
+  rrf60_pipeline+e5      {'R@1': 4, 'R@3': 9, 'R@5': 10, 'R@10': 12, 'MRR': 0.503, 'nDCG@5': 0.424}
+  combsum_minmax         {'R@1': 4, 'R@3': 8, 'R@5': 10, 'R@10': 11, 'MRR': 0.471, 'nDCG@5': 0.411}
+== arabizi 9
+  bm25_brut              {'R@1': 2, 'R@3': 2, 'R@5': 3, 'R@10': 5, 'MRR': 0.284, 'nDCG@5': 0.231}
+  bm25_pipeline_app      {'R@1': 1, 'R@3': 5, 'R@5': 5, 'R@10': 5, 'MRR': 0.31, 'nDCG@5': 0.267}
+  e5_croise              {'R@1': 2, 'R@3': 5, 'R@5': 6, 'R@10': 7, 'MRR': 0.391, 'nDCG@5': 0.343}
+  e5_ar                  {'R@1': 2, 'R@3': 5, 'R@5': 6, 'R@10': 7, 'MRR': 0.391, 'nDCG@5': 0.343}
+  e5_fr                  {'R@1': 1, 'R@3': 1, 'R@5': 1, 'R@10': 7, 'MRR': 0.21, 'nDCG@5': 0.111}
+  rrf60_actuel           {'R@1': 4, 'R@3': 5, 'R@5': 5, 'R@10': 5, 'MRR': 0.517, 'nDCG@5': 0.392}
+  rrf10                  {'R@1': 4, 'R@3': 5, 'R@5': 5, 'R@10': 6, 'MRR': 0.522, 'nDCG@5': 0.392}
+  rrf60_bm2x             {'R@1': 4, 'R@3': 5, 'R@5': 5, 'R@10': 5, 'MRR': 0.51, 'nDCG@5': 0.39}
+  rrf60_pipeline+e5      {'R@1': 2, 'R@3': 5, 'R@5': 6, 'R@10': 7, 'MRR': 0.409, 'nDCG@5': 0.376}
+  combsum_minmax         {'R@1': 2, 'R@3': 4, 'R@5': 5, 'R@10': 5, 'MRR': 0.379, 'nDCG@5': 0.316}
+== fr_dev 21
+  bm25_brut              {'R@1': 20, 'R@3': 20, 'R@5': 20, 'R@10': 21, 'MRR': 0.96, 'nDCG@5': 0.952}
+  bm25_pipeline_app      {'R@1': 19, 'R@3': 20, 'R@5': 20, 'R@10': 21, 'MRR': 0.937, 'nDCG@5': 0.935}
+  e5_croise              {'R@1': 21, 'R@3': 21, 'R@5': 21, 'R@10': 21, 'MRR': 1.0, 'nDCG@5': 1.0}
+  e5_ar                  {'R@1': 6, 'R@3': 12, 'R@5': 12, 'R@10': 14, 'MRR': 0.448, 'nDCG@5': 0.46}
+  e5_fr                  {'R@1': 21, 'R@3': 21, 'R@5': 21, 'R@10': 21, 'MRR': 1.0, 'nDCG@5': 1.0}
+  rrf60_actuel           {'R@1': 21, 'R@3': 21, 'R@5': 21, 'R@10': 21, 'MRR': 1.0, 'nDCG@5': 1.0}
+  rrf10                  {'R@1': 21, 'R@3': 21, 'R@5': 21, 'R@10': 21, 'MRR': 1.0, 'nDCG@5': 1.0}
+  rrf60_bm2x             {'R@1': 21, 'R@3': 21, 'R@5': 21, 'R@10': 21, 'MRR': 1.0, 'nDCG@5': 1.0}
+  rrf60_pipeline+e5      {'R@1': 21, 'R@3': 21, 'R@5': 21, 'R@10': 21, 'MRR': 1.0, 'nDCG@5': 1.0}
+  combsum_minmax         {'R@1': 21, 'R@3': 21, 'R@5': 21, 'R@10': 21, 'MRR': 1.0, 'nDCG@5': 1.0}
