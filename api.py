@@ -63,6 +63,23 @@ def index_dense():
     return _INDEX["index"]
 
 
+# Pourquoi le système ne répond pas (audit du 05/12/2026) : « hors_perimetre » quand le BM25 du pipeline
+# reste sous le seuil d'abstention (règle du mode classique, réglée sur le dev) ; « article_non_trouve »
+# quand ce seuil est franchi mais que le RAG n'a pas trouvé ou pas pu citer un article. On ne dit plus
+# « hors du Code du travail » pour une question qui en relève.
+MESSAGES_ABSTENTION = {
+    "hors_perimetre": repondre.MESSAGE_ABSTENTION,
+    "article_non_trouve": ("La question semble relever du Code du travail, mais aucun des articles retrouvés ne "
+                           "permet d'y répondre de manière fiable. Essayez de la reformuler ou d'être plus précis."),
+}
+
+
+def type_abstention(resultat, question, chaine):
+    if resultat.get("mode") != "rag":
+        return "hors_perimetre"  # mode classique : l'abstention vient du seuil BM25
+    return "hors_perimetre" if chaine.repondre(question, k=1)["abstention"] else "article_non_trouve"
+
+
 def repondre_rag(question, chaine, k):
     """Mode RAG (variante P2V) : LLM local limité aux articles retrouvés, citations vérifiées.
 
@@ -70,7 +87,7 @@ def repondre_rag(question, chaine, k):
     corpus = corpus_rag()
     langue = repondre.detecter_langue(question)
     index = index_dense()
-    r = rag.repondre_rag(question, corpus, "P2V", index=index)
+    r = rag.repondre_rag(question, corpus, "P2V", index=index, pipeline=chaine)
     if r.get("erreur"):
         repli = chaine.repondre(question, k=k)
         repli.update({"mode": "bm25", "avertissement":
@@ -208,9 +225,10 @@ def creer_serveur(port=8000):
                 resultat["mode"] = "bm25"
             if trad and trad["source"] != "aucune":
                 resultat["traduction"] = {k2: trad[k2] for k2 in ("origine", "question", "traduite", "source", "erreur")}
-            resultat["latence_ms"] = round((time.perf_counter() - debut) * 1000, 3)
             if resultat["abstention"]:
-                resultat["message"] = repondre.MESSAGE_ABSTENTION
+                resultat["type_abstention"] = type_abstention(resultat, q, chaine)
+                resultat["message"] = MESSAGES_ABSTENTION[resultat["type_abstention"]]
+            resultat["latence_ms"] = round((time.perf_counter() - debut) * 1000, 3)
             self.envoyer(200, resultat)
 
     return ThreadingHTTPServer(("127.0.0.1", port), Requetes)

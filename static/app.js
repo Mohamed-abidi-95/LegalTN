@@ -37,6 +37,8 @@
       rag_note: "Réponse rédigée par un modèle de langage local, uniquement à partir des articles cités ci-dessous. Vérifiez toujours le texte de l'article.",
       results_title: "Articles trouvés",
       abs_title: "Question hors du Code du travail",
+      abs_title_nf: "Aucun article pertinent retrouvé",
+      abs_nf: "La question semble relever du Code du travail, mais aucun des articles retrouvés ne permet d'y répondre de manière fiable. Essayez de la reformuler ou d'être plus précis.",
       did_you_mean: "Vouliez-vous dire :",
       show_steps: "Voir les étapes", detected: "Langue détectée",
       debug_mode: "Mode debug", full_article: "Voir l'article complet", short_extract: "Voir l'extrait",
@@ -90,6 +92,8 @@
       rag_note: "إجابة محررة بنموذج لغوي محلي، اعتماداً فقط على الفصول المذكورة أدناه. تحقق دائماً من نص الفصل.",
       results_title: "الفصول المطابقة",
       abs_title: "سؤال خارج مجلة الشغل",
+      abs_title_nf: "لم يُعثر على فصل مناسب",
+      abs_nf: "يبدو أن السؤال يتعلق بمجلة الشغل، لكن الفصول المسترجعة لا تسمح بالإجابة عنه بشكل موثوق. حاول إعادة صياغته أو جعله أكثر دقة.",
       did_you_mean: "هل تقصد:",
       show_steps: "عرض المراحل", detected: "اللغة المكتشفة",
       debug_mode: "وضع التصحيح", full_article: "عرض الفصل كاملاً", short_extract: "عرض المقتطف",
@@ -325,9 +329,10 @@
     const avert = d.avertissement
       ? `<div class="abs-card" role="status">${ICON_WARN}<div><p>${esc(d.avertissement)}</p></div></div>` : "";
     if (d.abstention) {
+      const nonTrouve = d.type_abstention === "article_non_trouve";
       results.innerHTML = panneauEtapes(d) + `<div class="abs-card" role="status">${ICON_WARN}<div>
-        <h3>${esc(t("abs_title"))}</h3>
-        <p>${esc(t("abs_polite"))}</p></div></div>
+        <h3>${esc(t(nonTrouve ? "abs_title_nf" : "abs_title"))}</h3>
+        <p>${esc(t(nonTrouve ? "abs_nf" : "abs_polite"))}</p></div></div>
         <p class="latency">${esc(fmtMs(d.latence_ms))} ${esc(t("ms"))}</p>`;
       return;
     }

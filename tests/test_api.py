@@ -66,6 +66,17 @@ class TestAPI(unittest.TestCase):
         self.assertTrue(resultat["abstention"])
         self.assertEqual(resultat["candidats"], [])
         self.assertTrue(resultat["message"])
+        self.assertEqual(resultat["type_abstention"], "hors_perimetre")
+
+    def test_type_abstention_rag(self):
+        """Audit 05/12/2026 : une abstention du RAG sur une question du périmètre n'est pas « hors périmètre »."""
+        chaine = api.traitement.pipeline()
+        dans = "Quel est le préavis de rupture du contrat de travail à durée indéterminée ?"
+        hors = "Quelle est la capitale de la Tunisie ?"
+        self.assertEqual(api.type_abstention({"mode": "rag"}, dans, chaine), "article_non_trouve")
+        self.assertEqual(api.type_abstention({"mode": "rag"}, hors, chaine), "hors_perimetre")
+        self.assertEqual(api.type_abstention({"mode": "bm25"}, dans, chaine), "hors_perimetre")
+        self.assertNotEqual(api.MESSAGES_ABSTENTION["article_non_trouve"], api.MESSAGES_ABSTENTION["hors_perimetre"])
 
     def test_question_arabe_transportee_en_utf8(self):
         statut, resultat = self.requete("POST", "/repondre", {
