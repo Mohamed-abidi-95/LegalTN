@@ -85,8 +85,8 @@ class _IndexFactice:
         return [(lab, 1.0 - i / 100) for i, lab in enumerate(self.ordre)]
 
 
-def test_hybride_utilise_le_bm25_du_pipeline_par_defaut():
-    """Audit 05/12/2026 : l'hybride doit fusionner le BM25 du pipeline (racinisation), pas le BM25 brut.
+def test_hybride_option_bm25_pipeline():
+    """Audit 05/12/2026 : l'option bm25="pipeline" fusionne le BM25 du pipeline (racinisation) ; défaut "brut".
     Question traduite du cas arabizi : le BM25 du pipeline classe l'article 12 premier, le brut 29e."""
     import repondre
     from rag import rag
@@ -94,9 +94,10 @@ def test_hybride_utilise_le_bm25_du_pipeline_par_defaut():
     assert rag.classement_bm25_pipeline(q)[0] == "12"
     corpus = repondre.charger()
     index = _IndexFactice([])  # dense neutre : on isole la contribution du BM25
+    assert rag.BM25_HYBRIDE == "brut"
+    pipe = [p["article"] for p in rag.passages_hybrides(q, corpus, index, k=3, bm25="pipeline")]
     defaut = [p["article"] for p in rag.passages_hybrides(q, corpus, index, k=3)]
-    brut = [p["article"] for p in rag.passages_hybrides(q, corpus, index, k=3, bm25="brut")]
-    assert "12" in defaut and "12" not in brut
+    assert "12" in pipe and "12" not in defaut
 
 
 def test_hybride_refuse_un_bm25_inconnu():

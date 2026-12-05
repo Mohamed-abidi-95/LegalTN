@@ -78,8 +78,9 @@ def _textes(labels, corpus):
 
 # BM25 de la fusion. "pipeline" : même BM25 que le mode classique (racinisation, lexique tunisien,
 # synonymes) ; "brut" : ancien BM25 sans racinisation (R@3 Gold 17/37 contre 27/37, audit du 05/12/2026,
-# reports/gold/audit_rag/AUDIT_RAG.md). Gardé en option pour reproduire les mesures antérieures.
-BM25_HYBRIDE = "pipeline"
+# reports/gold/audit_rag/AUDIT_RAG.md). Défaut "brut" : avec "pipeline", le RAG Gold reste à 16/37 et cite
+# plus souvent un mauvais article (8 -> 12) ; choix à revoir sur le jeu de validation (experiments.md, 05/12/2026).
+BM25_HYBRIDE = "brut"
 _PIPELINE = {}
 
 
