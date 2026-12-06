@@ -28,7 +28,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(RACINE), str(RACINE / "src" / "evaluation"), str(RACINE / "src" / "demo")]
 
-from baseline_bm25 import AR, B, FR, K1, Bm25, intitule_ar, intitule_fr, lire  # noqa: E402
+from baseline_bm25 import AR, B, FR, K1, Bm25, etiquette, intitule_ar, intitule_fr, lire  # noqa: E402
 from src.correction.correcteur_symspell import (  # noqa: E402
     SIGLES, Correcteur, est_arabizi, normaliser_ar, normaliser_fr, reduire_ar,
 )
@@ -215,7 +215,7 @@ class Pipeline:
         articles, docs = [], []
         for ligne, r in enumerate(lire(chemin)):
             texte = r[colonne].strip()
-            lab = intitule(texte)
+            lab = etiquette(r, texte, intitule)
             if lab:
                 # `ligne` (rang dans le CSV) et `article_id` servent à retrouver l'article aligné.
                 articles.append({"article": lab, "texte": texte, "page": r["page"],
@@ -389,14 +389,14 @@ class Pipeline:
             if not r:
                 return {"langue": "ar", "disponible": False}
             return {"langue": "ar", "disponible": True, "article_id": ident,
-                    "article": intitule_ar(r["texte_ar"].strip()) or ident,
+                    "article": etiquette(r, r["texte_ar"].strip(), intitule_ar) or ident,
                     "page": r["page"], "texte": r["texte_ar"].strip()}
         ligne = self.ligne_fr_par_ar.get(candidat["article_id"])
         r = self.fr_par_ligne.get(ligne) if ligne is not None else None
         if not r:
             return {"langue": "fr", "disponible": False}
         return {"langue": "fr", "disponible": True, "article_id": r["article_id"],
-                "article": intitule_fr(r["texte_fr"].strip()) or r["article_id"],
+                "article": etiquette(r, r["texte_fr"].strip(), intitule_fr) or r["article_id"],
                 "page": r["page"], "texte": r["texte_fr"].strip()}
 
     def mots_a_surligner(self, texte: str, jetons_question: list[str]) -> list[str]:

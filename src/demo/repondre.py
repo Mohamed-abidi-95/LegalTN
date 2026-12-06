@@ -16,7 +16,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RACINE / "src" / "evaluation"))
-from baseline_bm25 import (Bm25, K1, B, TEST, FR, AR, intitule_fr, intitule_ar, lire, tokens)
+from baseline_bm25 import (Bm25, K1, B, TEST, FR, AR, etiquette, intitule_fr, intitule_ar, lire, tokens)
 
 SORTIE = RACINE / "data" / "processed" / "demo_bout_en_bout_v2_resultats.csv"
 # Règle d'abstention figée : choisie sur data/dev/questions_dev_v1.csv (13 dans / 15 hors), milieu de la plage
@@ -38,7 +38,7 @@ class Corpus:
         docs = []
         for r in lire(chemin):
             texte = r[col_texte].strip()
-            lab = intitule(texte)
+            lab = etiquette(r, texte, intitule)
             if not lab:
                 continue
             self.articles.append({"article": lab, "texte": texte, "page": r["page"]})

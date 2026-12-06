@@ -52,15 +52,32 @@ def tokens(texte, langue):
     return [w for w in toks if w not in stop and (len(w) > 1 or w.isdigit())]
 
 
+# Audit du prétraitement (06/12/2026) : trois en-têtes n'étaient pas reconnus, donc les articles n'étaient
+# pas indexés : « Article premier » (FR, 2 lignes), « الفصل الأول » (AR) et « الفصل7 74 » (AR, chiffre parasite
+# collé par l'OCR). Les plages abrogées (« الفصول 272 إلى 277 ») restent volontairement non indexées.
 def intitule_fr(texte):
+    if re.match(r"\s*Article\s+premier\b", texte or ""):
+        return "1"
     m = re.match(r"\s*Article\s+(\d+)(?:\s+(bis|ter|quater))?", texte or "")
     if not m:
         return None
     return m.group(1) + (" " + m.group(2) if m.group(2) else "")
 
 
+def etiquette(ligne, texte, intitule):
+    """Étiquette d'indexation : en-tête lu dans le texte, mais le numéro de la colonne `numero` du CSV l'emporte
+    s'il le contredit (OCR : l'article AR 399 commence par « الفصل 9- »). Suffixe (bis, ter…) conservé."""
+    lab = intitule(texte)
+    num = str(ligne.get("numero", "")).strip()
+    if lab and num.isdigit() and lab.split()[0] != num:
+        lab = num + (" " + lab.split(" ", 1)[1] if " " in lab else "")
+    return lab
+
+
 def intitule_ar(texte):
-    m = re.match(r"\s*الفصل\s+(\d+)(?:\s+(مكرر|ثالثا|رابعا))?", texte or "")
+    if re.match(r"\s*الفصل\s+الأول\b", texte or ""):
+        return "1"
+    m = re.match(r"\s*الفصل(?:\d+(?=\s))?\s+(\d+)(?:\s+(مكرر|ثالثا|رابعا))?", texte or "")
     if not m:
         return None
     return m.group(1) + (" " + SUFFIXES_AR[m.group(2)] if m.group(2) else "")

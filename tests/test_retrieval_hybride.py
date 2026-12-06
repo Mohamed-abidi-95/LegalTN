@@ -44,3 +44,24 @@ def test_evaluation_refuse_le_test_gele():
     import evaluer_retrieval
     with pytest.raises(ValueError):
         evaluer_retrieval.verifier_jeu(RACINE / "data" / "test_locked" / "questions_reference_v2.csv")
+
+
+def test_etiquettes_en_tetes_ocr():
+    """Audit du prétraitement (06/12/2026) : articles 74 AR, 1 AR/FR et 399 AR n'étaient pas indexés ou mal étiquetés."""
+    from baseline_bm25 import etiquette, intitule_ar, intitule_fr
+    assert intitule_ar("الفصل7 74.- يتمتع الأطفال") == "74"
+    assert intitule_ar("الفصل الأول.- تنطبق أحكام") == "1"
+    assert intitule_fr("Article premier.- Les textes") == "1"
+    assert intitule_ar("الفصل 14 مكرر (أضيف") == "14 bis"
+    assert intitule_ar("الفصول 272 إلى 277 (ألغيت") is None
+    assert etiquette({"numero": "399"}, "الفصل 9- إذا كان الرفت", intitule_ar) == "399"
+    assert etiquette({"numero": "14"}, "الفصل 14 مكرر (أضيف", intitule_ar) == "14 bis"
+
+
+def test_aucun_article_du_corpus_ignore():
+    import csv
+    from baseline_bm25 import AR, FR, etiquette, intitule_ar, intitule_fr
+    for chemin, col, f in ((AR, "texte_ar", intitule_ar), (FR, "texte_fr", intitule_fr)):
+        for r in csv.DictReader(open(chemin, encoding="utf-8-sig")):
+            if not etiquette(r, r[col].strip(), f):
+                assert r[col].lstrip().startswith(("الفصول", "الفصلان")), r[col][:30]  # plages abrogées seulement
