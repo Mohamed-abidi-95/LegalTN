@@ -1,0 +1,3160 @@
+[
+ {
+  "id": "G01",
+  "groupe": "tunisien",
+  "categorie": "avec_article",
+  "question": "قداش من ساعة نجم نخدم في الجمعة على الأقصى؟",
+  "acc": [
+   "79"
+  ],
+  "avant": {
+   "passages": [
+    "79",
+    "90",
+    "94"
+   ],
+   "articles_cites": [
+    "79"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "48 ساعات",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "79",
+    "90",
+    "82"
+   ],
+   "cites": [
+    "79"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Combien d'heures puis-je travailler au maximum par semaine ?"
+  },
+  "gemini": {
+   "passages": [
+    "79",
+    "90",
+    "82"
+   ],
+   "cites": [
+    "79",
+    "82"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G02",
+  "groupe": "tunisien",
+  "categorie": "avec_article",
+  "question": "الباترون ينجم يطردني من غير ما يعلمني قبل؟",
+  "acc": [
+   "14 bis",
+   "14 quater",
+   "14 ter"
+  ],
+  "avant": {
+   "passages": [
+    "21",
+    "14 ter",
+    "23"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "14 ter",
+    "14 bis",
+    "21"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "L'employeur peut-il me licencier sans préavis ?"
+  },
+  "gemini": {
+   "passages": [
+    "14 ter",
+    "14 bis",
+    "21"
+   ],
+   "cites": [
+    "14 bis",
+    "14 ter"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G03",
+  "groupe": "tunisien",
+  "categorie": "avec_article",
+  "question": "قداش من نهار كونجي خالص عندي في العام؟",
+  "acc": [
+   "113",
+   "114",
+   "115"
+  ],
+  "avant": {
+   "passages": [
+    "119",
+    "94",
+    "114"
+   ],
+   "articles_cites": [
+    "114"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "68",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "125",
+    "113",
+    "117"
+   ],
+   "cites": [
+    "125"
+   ],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Combien de jours de congés payés ai-je par an ?"
+  },
+  "gemini": {
+   "passages": [
+    "125",
+    "113",
+    "117"
+   ],
+   "cites": [
+    "113"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G04",
+  "groupe": "tunisien",
+  "categorie": "avec_article",
+  "question": "مرتي ولدت، عندي الحق في نهارات راحة؟",
+  "acc": [
+   "122"
+  ],
+  "avant": {
+   "passages": [
+    "122",
+    "118",
+    "94"
+   ],
+   "articles_cites": [
+    "122"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "نعم",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "124",
+    "114",
+    "64"
+   ],
+   "cites": [
+    "64"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Ma femme a accouché, ai-je droit à des jours de congé ?"
+  },
+  "gemini": {
+   "passages": [
+    "124",
+    "114",
+    "64"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G05",
+  "groupe": "tunisien",
+  "categorie": "avec_article",
+  "question": "الشهرية لازم تتخلص كل قداش؟",
+  "acc": [
+   "140"
+  ],
+  "avant": {
+   "passages": [
+    "143",
+    "134",
+    "133"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "140",
+    "94",
+    "3"
+   ],
+   "cites": [
+    "140"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "À quelle fréquence le salaire doit-il être versé ?"
+  },
+  "gemini": {
+   "passages": [
+    "140",
+    "94",
+    "3"
+   ],
+   "cites": [
+    "140"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G06",
+  "groupe": "tunisien",
+  "categorie": "avec_article",
+  "question": "فترة التجربة في الخدمة قداش تدوم؟",
+  "acc": [
+   "6"
+  ],
+  "avant": {
+   "passages": [
+    "6",
+    "22",
+    "18"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "18",
+    "63",
+    "6"
+   ],
+   "cites": [
+    "18"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Combien de temps dure la période d'essai au travail ?"
+  },
+  "gemini": {
+   "passages": [
+    "18",
+    "63",
+    "6"
+   ],
+   "cites": [
+    "18"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G07",
+  "groupe": "tunisien",
+  "categorie": "sans_article",
+  "question": "إذا خدمت في الليل نخلص أكثر؟",
+  "acc": [],
+  "avant": {
+   "passages": [
+    "68",
+    "69",
+    "119"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "66",
+    "140",
+    "69"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Est-ce que je suis mieux payé si je travaille de nuit ?"
+  },
+  "gemini": {
+   "passages": [
+    "66",
+    "140",
+    "69"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G08",
+  "groupe": "tunisien",
+  "categorie": "avec_article",
+  "question": "الباترون ينجم يقصّ من شهريتي فلوس يقول إلي أنا مدين بيهم؟",
+  "acc": [
+   "149",
+   "150"
+  ],
+  "avant": {
+   "passages": [
+    "120",
+    "170",
+    "411"
+   ],
+   "articles_cites": [
+    "411"
+   ],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "نعم",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "143",
+    "134",
+    "3"
+   ],
+   "cites": [
+    "3"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Est-ce que l'employeur peut déduire de mon salaire des sommes qu'il prétend que je lui dois ?"
+  },
+  "gemini": {
+   "passages": [
+    "143",
+    "134",
+    "3"
+   ],
+   "cites": [
+    "143"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G09",
+  "groupe": "tunisien",
+  "categorie": "avec_article",
+  "question": "طردوني بلا سبب، شنوة نجم ناخذ؟",
+  "acc": [
+   "14 ter",
+   "22",
+   "23",
+   "23 bis"
+  ],
+  "avant": {
+   "passages": [
+    "14 ter",
+    "23 bis",
+    "166"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "8",
+    "307",
+    "371"
+   ],
+   "cites": [
+    "371"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Ils m'ont licencié sans raison, qu'est-ce que je peux obtenir ?"
+  },
+  "gemini": {
+   "passages": [
+    "8",
+    "307",
+    "371"
+   ],
+   "cites": [
+    "371"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G10",
+  "groupe": "tunisien",
+  "categorie": "avec_article",
+  "question": "الصغار من قداش عام ينجمو يخدمو؟",
+  "acc": [
+   "53",
+   "56"
+  ],
+  "avant": {
+   "passages": [
+    "54",
+    "58",
+    "55"
+   ],
+   "articles_cites": [
+    "54",
+    "58"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "16 ans",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "55",
+    "56",
+    "58"
+   ],
+   "cites": [
+    "58"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "À partir de quel âge les enfants peuvent-ils travailler ?"
+  },
+  "gemini": {
+   "passages": [
+    "55",
+    "56",
+    "58"
+   ],
+   "cites": [
+    "55",
+    "56",
+    "58"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G11",
+  "groupe": "tunisien",
+  "categorie": "avec_article",
+  "question": "نهار الأحد لازم يكون راحة؟",
+  "acc": [
+   "95",
+   "96",
+   "97"
+  ],
+  "avant": {
+   "passages": [
+    "97",
+    "95",
+    "89"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "95",
+    "106",
+    "97"
+   ],
+   "cites": [
+    "95",
+    "106"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Le dimanche doit-il être un jour de repos ?"
+  },
+  "gemini": {
+   "passages": [
+    "95",
+    "106",
+    "97"
+   ],
+   "cites": [
+    "95",
+    "106"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G12",
+  "groupe": "tunisien",
+  "categorie": "avec_article",
+  "question": "المرا الحاملة عندها كونجي قداش؟",
+  "acc": [
+   "64"
+  ],
+  "avant": {
+   "passages": [
+    "63",
+    "94",
+    "20"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "64",
+    "114",
+    "122"
+   ],
+   "cites": [
+    "64"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Combien de temps dure le congé de maternité pour une femme enceinte ?"
+  },
+  "gemini": {
+   "passages": [
+    "64",
+    "114",
+    "122"
+   ],
+   "cites": [
+    "64"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G13",
+  "groupe": "tunisien",
+  "categorie": "hors",
+  "question": "كي نطيح مريض في الخدمة شكون يخلصني؟",
+  "acc": [],
+  "avant": {
+   "passages": [
+    "22",
+    "8",
+    "371"
+   ],
+   "articles_cites": [
+    "8"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "Article 8",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "28",
+    "108",
+    "418"
+   ],
+   "cites": [
+    "28"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Si je tombe malade au travail, qui me paie ?"
+  },
+  "gemini": {
+   "passages": [
+    "28",
+    "108",
+    "418"
+   ],
+   "cites": [
+    "28"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G14",
+  "groupe": "tunisien",
+  "categorie": "avec_article",
+  "question": "شنوة دور مجلس الصلح في نزاعات الشغل؟",
+  "acc": [
+   "207",
+   "376"
+  ],
+  "avant": {
+   "passages": [
+    "183",
+    "153",
+    "207"
+   ],
+   "articles_cites": [
+    "183"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "الفصل 183",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "376",
+    "183",
+    "377"
+   ],
+   "cites": [
+    "377"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quel est le rôle du conseil de conciliation dans les conflits du travail ?"
+  },
+  "gemini": {
+   "passages": [
+    "376",
+    "183",
+    "377"
+   ],
+   "cites": [
+    "377"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G15",
+  "groupe": "tunisien",
+  "categorie": "avec_article",
+  "question": "نجم نعمل نقابة في الشركة متاعي؟",
+  "acc": [
+   "242",
+   "250"
+  ],
+  "avant": {
+   "passages": [
+    "254",
+    "242",
+    "252"
+   ],
+   "articles_cites": [
+    "242"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "نعم",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "247",
+    "254",
+    "242"
+   ],
+   "cites": [
+    "242"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Est-ce que je peux créer un syndicat dans mon entreprise ?"
+  },
+  "gemini": {
+   "passages": [
+    "247",
+    "254",
+    "242"
+   ],
+   "cites": [
+    "242"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G16",
+  "groupe": "arabizi",
+  "categorie": "avec_article",
+  "question": "chhal men se3a nekhdem fel jem3a?",
+  "acc": [
+   "79"
+  ],
+  "avant": {
+   "passages": [
+    "85",
+    "90",
+    "89"
+   ],
+   "articles_cites": [
+    "85"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "48",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "79",
+    "106",
+    "90"
+   ],
+   "cites": [
+    "79"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Combien d'heures dois-je travailler par semaine ?"
+  },
+  "gemini": {
+   "passages": [
+    "79",
+    "106",
+    "90"
+   ],
+   "cites": [
+    "79"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G17",
+  "groupe": "arabizi",
+  "categorie": "avec_article",
+  "question": "el patron ynajem ytaredni bla preavis?",
+  "acc": [
+   "14 bis",
+   "14 quater",
+   "14 ter"
+  ],
+  "avant": {
+   "passages": [
+    "14 ter",
+    "376 bis",
+    "21"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "14 ter",
+    "14 bis",
+    "21"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "L'employeur peut-il me licencier sans préavis ?"
+  },
+  "gemini": {
+   "passages": [
+    "14 ter",
+    "14 bis",
+    "21"
+   ],
+   "cites": [
+    "14 bis"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G18",
+  "groupe": "arabizi",
+  "categorie": "avec_article",
+  "question": "chhal men nhar congé 3andi fel 3am?",
+  "acc": [
+   "113",
+   "114",
+   "115"
+  ],
+  "avant": {
+   "passages": [
+    "114",
+    "117",
+    "94"
+   ],
+   "articles_cites": [
+    "114"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "15",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "123",
+    "117",
+    "124"
+   ],
+   "cites": [
+    "123"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Combien de jours de congé ai-je par an ?"
+  },
+  "gemini": {
+   "passages": [
+    "123",
+    "117",
+    "124"
+   ],
+   "cites": [
+    "123"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G19",
+  "groupe": "arabizi",
+  "categorie": "avec_article",
+  "question": "el chehriya lezem tetkhallas kol 9addech?",
+  "acc": [
+   "140"
+  ],
+  "avant": {
+   "passages": [
+    "9",
+    "7",
+    "4"
+   ],
+   "articles_cites": [
+    "4"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "Article 4",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "140",
+    "94",
+    "3"
+   ],
+   "cites": [
+    "140"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "À quelle fréquence le salaire doit-il être versé ?"
+  },
+  "gemini": {
+   "passages": [
+    "140",
+    "94",
+    "3"
+   ],
+   "cites": [
+    "140"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G20",
+  "groupe": "arabizi",
+  "categorie": "avec_article",
+  "question": "periode d'essai 9addech tdoum?",
+  "acc": [
+   "6"
+  ],
+  "avant": {
+   "passages": [
+    "6",
+    "371",
+    "22"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "18",
+    "349",
+    "6"
+   ],
+   "cites": [
+    "18"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Combien de temps dure la période d'essai ?"
+  },
+  "gemini": {
+   "passages": [
+    "18",
+    "349",
+    "6"
+   ],
+   "cites": [
+    "18",
+    "349"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G21",
+  "groupe": "arabizi",
+  "categorie": "sans_article",
+  "question": "ken nekhdem bel lil nkhalles akther?",
+  "acc": [],
+  "avant": {
+   "passages": [
+    "68",
+    "69",
+    "119"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "66",
+    "140",
+    "69"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Est-ce que je suis mieux payé si je travaille de nuit ?"
+  },
+  "gemini": {
+   "passages": [
+    "66",
+    "140",
+    "69"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G22",
+  "groupe": "arabizi",
+  "categorie": "avec_article",
+  "question": "mrati weldet 3andi 7a9 fi ra7a?",
+  "acc": [
+   "122"
+  ],
+  "avant": {
+   "passages": [
+    "122",
+    "94",
+    "368"
+   ],
+   "articles_cites": [
+    "122"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "نعم",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "124",
+    "117",
+    "64"
+   ],
+   "cites": [
+    "124",
+    "64",
+    "89"
+   ],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Ma femme a accouché, ai-je droit à un congé ?"
+  },
+  "gemini": {
+   "passages": [
+    "124",
+    "117",
+    "64"
+   ],
+   "cites": [
+    "64"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G23",
+  "groupe": "arabizi",
+  "categorie": "avec_article",
+  "question": "tardouni bla sbab chnowa nejem nekhou?",
+  "acc": [
+   "14 ter",
+   "22",
+   "23",
+   "23 bis"
+  ],
+  "avant": {
+   "passages": [
+    "347",
+    "84",
+    "285"
+   ],
+   "articles_cites": [
+    "347"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "Article 347",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "8",
+    "371",
+    "307"
+   ],
+   "cites": [
+    "371"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "On m'a licencié sans raison, à quoi ai-je droit ?"
+  },
+  "gemini": {
+   "passages": [
+    "8",
+    "371",
+    "307"
+   ],
+   "cites": [
+    "371"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G24",
+  "groupe": "arabizi",
+  "categorie": "avec_article",
+  "question": "s8ar men 9addech 3am ynajmou yekhdmou?",
+  "acc": [
+   "53",
+   "56"
+  ],
+  "avant": {
+   "passages": [
+    "54",
+    "58",
+    "60"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": "aucune_citation",
+   "reponse": "لا أملك مصدرا كافيا في مجلة الشغل للإجابة عن هذا السؤال بشكل موثوق.",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "55",
+    "56",
+    "58"
+   ],
+   "cites": [
+    "58"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "À partir de quel âge les enfants peuvent-ils travailler ?"
+  },
+  "gemini": {
+   "passages": [
+    "55",
+    "56",
+    "58"
+   ],
+   "cites": [
+    "55",
+    "56",
+    "58"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G25",
+  "groupe": "arabizi",
+  "categorie": "avec_article",
+  "question": "nejem na3mel nekaba fi charikti?",
+  "acc": [
+   "242",
+   "250"
+  ],
+  "avant": {
+   "passages": [
+    "254",
+    "242",
+    "252"
+   ],
+   "articles_cites": [
+    "242"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "نعم",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "247",
+    "245",
+    "254"
+   ],
+   "cites": [
+    "245",
+    "247"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Puis-je créer un syndicat dans mon entreprise ?"
+  },
+  "gemini": {
+   "passages": [
+    "247",
+    "245",
+    "254"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G26",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "ما هي المدة القصوى للعمل الفعلي في الأسبوع؟",
+  "acc": [
+   "79"
+  ],
+  "avant": {
+   "passages": [
+    "79",
+    "90",
+    "88"
+   ],
+   "articles_cites": [
+    "79"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "48 ساعات",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "79",
+    "88",
+    "89"
+   ],
+   "cites": [
+    "79"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quelle est la durée maximale de travail effectif par semaine ?"
+  },
+  "gemini": {
+   "passages": [
+    "79",
+    "88",
+    "89"
+   ],
+   "cites": [
+    "79"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G27",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "هل يجوز للمؤجر إنهاء عقد الشغل دون إعلام مسبق؟",
+  "acc": [
+   "14 bis",
+   "14 quater",
+   "14 ter"
+  ],
+  "avant": {
+   "passages": [
+    "14 bis",
+    "20",
+    "6"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "400",
+    "413",
+    "14 bis"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "L'employeur a-t-il le droit de résilier un contrat de travail sans préavis ?"
+  },
+  "gemini": {
+   "passages": [
+    "400",
+    "413",
+    "14 bis"
+   ],
+   "cites": [
+    "14 bis"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G28",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "كم تبلغ مدة العطلة السنوية خالصة الأجر؟",
+  "acc": [
+   "113",
+   "114",
+   "115"
+  ],
+  "avant": {
+   "passages": [
+    "94",
+    "125",
+    "119"
+   ],
+   "articles_cites": [
+    "125"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "125",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "117",
+    "125",
+    "123"
+   ],
+   "cites": [
+    "117"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quelle est la durée du congé annuel payé ?"
+  },
+  "gemini": {
+   "passages": [
+    "117",
+    "125",
+    "123"
+   ],
+   "cites": [
+    "123"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G29",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "هل يحق للعامل عطلة بمناسبة ولادة طفله؟",
+  "acc": [
+   "122"
+  ],
+  "avant": {
+   "passages": [
+    "122",
+    "64",
+    "141"
+   ],
+   "articles_cites": [
+    "122"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "نعم",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "122",
+    "64",
+    "133"
+   ],
+   "cites": [
+    "122"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Le salarié a-t-il droit à un congé pour la naissance de son enfant ?"
+  },
+  "gemini": {
+   "passages": [
+    "122",
+    "64",
+    "133"
+   ],
+   "cites": [
+    "122"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G30",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "متى يجب دفع أجور العمال المأجورين بالساعة أو باليوم؟",
+  "acc": [
+   "140"
+  ],
+  "avant": {
+   "passages": [
+    "140",
+    "143",
+    "94"
+   ],
+   "articles_cites": [
+    "140"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "الساعة أو اليوم",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "140",
+    "142",
+    "94"
+   ],
+   "cites": [
+    "140"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quand faut-il payer les salaires des travailleurs payés à l'heure ou à la journée ?"
+  },
+  "gemini": {
+   "passages": [
+    "140",
+    "142",
+    "94"
+   ],
+   "cites": [
+    "140"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G31",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "ما هي مدة فترة التجربة؟",
+  "acc": [
+   "6"
+  ],
+  "avant": {
+   "passages": [
+    "6",
+    "371",
+    "22"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "18",
+    "349",
+    "6"
+   ],
+   "cites": [
+    "18"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quelle est la durée de la période d'essai ?"
+  },
+  "gemini": {
+   "passages": [
+    "18",
+    "349",
+    "6"
+   ],
+   "cites": [
+    "18",
+    "349"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G32",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "ما هو التعويض المستحق عند الطرد التعسفي؟",
+  "acc": [
+   "14 ter",
+   "23",
+   "23 bis"
+  ],
+  "avant": {
+   "passages": [
+    "23 bis",
+    "23",
+    "21"
+   ],
+   "articles_cites": [
+    "23 bis"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "وفقًا للArticle 23 bis, التعويض المستحق عند الطرد التعسفي يقع بين أجر شهر وأجر شهرين عن كل سنة أقدمية بالمؤسسة على أن لا تتجاوز هذه الغرامة في جميع الحالات أجر ثلاث سنوات.",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "371",
+    "413",
+    "24"
+   ],
+   "cites": [
+    "371"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quelle est l'indemnité due en cas de licenciement abusif ?"
+  },
+  "gemini": {
+   "passages": [
+    "371",
+    "413",
+    "24"
+   ],
+   "cites": [
+    "371",
+    "24"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G33",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "ما هي السن الدنيا لتشغيل الأطفال؟",
+  "acc": [
+   "53",
+   "56"
+  ],
+  "avant": {
+   "passages": [
+    "58",
+    "54",
+    "56"
+   ],
+   "articles_cites": [
+    "58",
+    "54"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "16 ans",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "55",
+    "58",
+    "56"
+   ],
+   "cites": [
+    "55"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quel est l'âge minimum pour le travail des enfants ?"
+  },
+  "gemini": {
+   "passages": [
+    "55",
+    "58",
+    "56"
+   ],
+   "cites": [
+    "55",
+    "56",
+    "58"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G34",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "هل يجوز تشغيل النساء ليلا؟",
+  "acc": [
+   "65",
+   "66",
+   "67"
+  ],
+  "avant": {
+   "passages": [
+    "68",
+    "66",
+    "69"
+   ],
+   "articles_cites": [
+    "68",
+    "66"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "نعم",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "68",
+    "69",
+    "71"
+   ],
+   "cites": [
+    "68"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Est-il permis de faire travailler les femmes la nuit ?"
+  },
+  "gemini": {
+   "passages": [
+    "68",
+    "69",
+    "71"
+   ],
+   "cites": [
+    "68",
+    "71"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G35",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "ما هي مدة تقادم الدعاوى الناشئة عن علاقات الشغل؟",
+  "acc": [
+   "147",
+   "148"
+  ],
+  "avant": {
+   "passages": [
+    "147",
+    "148",
+    "216"
+   ],
+   "articles_cites": [
+    "147"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "article 147",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "147",
+    "148",
+    "152"
+   ],
+   "cites": [
+    "147"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quel est le délai de prescription des actions nées des relations de travail ?"
+  },
+  "gemini": {
+   "passages": [
+    "147",
+    "148",
+    "152"
+   ],
+   "cites": [
+    "147",
+    "148"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G36",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "ما هي مهام مجالس الصلح في نزاعات الشغل؟",
+  "acc": [
+   "207",
+   "376"
+  ],
+  "avant": {
+   "passages": [
+    "183",
+    "153",
+    "207"
+   ],
+   "articles_cites": [
+    "183"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "article 183",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "183",
+    "376",
+    "214"
+   ],
+   "cites": [
+    "183"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quelles sont les missions des conseils de conciliation dans les conflits du travail ?"
+  },
+  "gemini": {
+   "passages": [
+    "183",
+    "376",
+    "214"
+   ],
+   "cites": [
+    "183"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G37",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "هل يمكن تكوين اتحادات نقابات؟",
+  "acc": [
+   "252"
+  ],
+  "avant": {
+   "passages": [
+    "242",
+    "252",
+    "256"
+   ],
+   "articles_cites": [
+    "252"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "true",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "245",
+    "252",
+    "242"
+   ],
+   "cites": [
+    "252"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Est-il possible de former des fédérations syndicales ?"
+  },
+  "gemini": {
+   "passages": [
+    "245",
+    "252",
+    "242"
+   ],
+   "cites": [
+    "252"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G38",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "هل يمكن تجزئة العطلة السنوية؟",
+  "acc": [
+   "118",
+   "125"
+  ],
+  "avant": {
+   "passages": [
+    "125",
+    "118",
+    "94"
+   ],
+   "articles_cites": [
+    "125"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "نعم",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "125",
+    "118",
+    "117"
+   ],
+   "cites": [
+    "125"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Est-il possible de fractionner les congés annuels ?"
+  },
+  "gemini": {
+   "passages": [
+    "125",
+    "118",
+    "117"
+   ],
+   "cites": [
+    "118",
+    "125"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G39",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "ما هي الخطية المستوجبة عند عدم تقديم دفتر يفرضه القانون؟",
+  "acc": [
+   "268"
+  ],
+  "avant": {
+   "passages": [
+    "268",
+    "316",
+    "368"
+   ],
+   "articles_cites": [
+    "268"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "article 268",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "268",
+    "321",
+    "197"
+   ],
+   "cites": [
+    "268"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quelle est l'amende encourue en cas de non-présentation d'un registre imposé par la loi ?"
+  },
+  "gemini": {
+   "passages": [
+    "268",
+    "321",
+    "197"
+   ],
+   "cites": [
+    "268"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G40",
+  "groupe": "arabe",
+  "categorie": "avec_article",
+  "question": "هل يجوز للمؤجر أن يقتطع من الأجر مبالغ مستحقة له؟",
+  "acc": [
+   "149",
+   "150"
+  ],
+  "avant": {
+   "passages": [
+    "193",
+    "167",
+    "145"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "150",
+    "3",
+    "134"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "L'employeur est-il autorisé à effectuer des retenues sur salaire pour des sommes qui lui sont dues ?"
+  },
+  "gemini": {
+   "passages": [
+    "150",
+    "3",
+    "134"
+   ],
+   "cites": [
+    "150"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G41",
+  "groupe": "tunisien",
+  "categorie": "hors",
+  "question": "قداش الأداء على الدخل في تونس؟",
+  "acc": [],
+  "avant": {
+   "passages": [
+    "444",
+    "251",
+    "365"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "139",
+    "316",
+    "258"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quel est le taux de l'impôt sur le revenu en Tunisie ?"
+  },
+  "gemini": {
+   "passages": [
+    "139",
+    "316",
+    "258"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G42",
+  "groupe": "tunisien",
+  "categorie": "hors",
+  "question": "الباسبور قداش يدوم صالح؟",
+  "acc": [],
+  "avant": {
+   "passages": [
+    "94",
+    "124",
+    "115"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "268",
+    "278",
+    "261"
+   ],
+   "cites": [
+    "278"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quelle est la durée de validité du passeport ?"
+  },
+  "gemini": {
+   "passages": [
+    "268",
+    "278",
+    "261"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G43",
+  "groupe": "tunisien",
+  "categorie": "hors",
+  "question": "مول الدار ينجم يزيدلي في الكراء؟",
+  "acc": [],
+  "avant": {
+   "passages": [
+    "94",
+    "109",
+    "401"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "314",
+    "91",
+    "409"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Le propriétaire peut-il augmenter mon loyer ?"
+  },
+  "gemini": {
+   "passages": [
+    "314",
+    "91",
+    "409"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G44",
+  "groupe": "arabizi",
+  "categorie": "hors",
+  "question": "chhal el TVA 3al restaurant?",
+  "acc": [],
+  "avant": {
+   "passages": [
+    "316",
+    "94",
+    "317"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "313",
+    "312",
+    "318"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quel est le taux de TVA dans les restaurants ?"
+  },
+  "gemini": {
+   "passages": [
+    "313",
+    "312",
+    "318"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G45",
+  "groupe": "arabizi",
+  "categorie": "hors",
+  "question": "kifech nekhou permis de construire?",
+  "acc": [],
+  "avant": {
+   "passages": [
+    "281",
+    "307",
+    "308"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "298",
+    "421",
+    "59"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Comment obtenir un permis de construire ?"
+  },
+  "gemini": {
+   "passages": [
+    "298",
+    "421",
+    "59"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G46",
+  "groupe": "arabe",
+  "categorie": "hors",
+  "question": "ما هي مدة صلاحية بطاقة التعريف الوطنية؟",
+  "acc": [],
+  "avant": {
+   "passages": [
+    "424",
+    "421",
+    "423"
+   ],
+   "articles_cites": [
+    "424"
+   ],
+   "abstention": false,
+   "rejet": null,
+   "reponse": "كل سنة",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "424",
+    "421",
+    "425"
+   ],
+   "cites": [
+    "424"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quelle est la durée de validité de la carte d'identité nationale ?"
+  },
+  "gemini": {
+   "passages": [
+    "424",
+    "421",
+    "425"
+   ],
+   "cites": [
+    "424"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G47",
+  "groupe": "arabe",
+  "categorie": "hors",
+  "question": "ما هي شروط تأسيس شركة خفية الاسم؟",
+  "acc": [],
+  "avant": {
+   "passages": [
+    "279",
+    "298",
+    "5"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "242",
+    "153",
+    "1"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quelles sont les conditions pour créer une société anonyme ?"
+  },
+  "gemini": {
+   "passages": [
+    "242",
+    "153",
+    "1"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G48",
+  "groupe": "arabe",
+  "categorie": "hors",
+  "question": "ما هي العقوبة المقررة للسياقة في حالة سكر؟",
+  "acc": [],
+  "avant": {
+   "passages": [
+    "14 quater",
+    "167",
+    "240"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "السياقة في حالة سكر تعتبر خطأ فادحًا وفقًا للقانون، وفقًا للفرع 17 من الفصل 14 رابعا من القانون. ومع ذلك، لم يتم العثور على معلومات مباشرة عن العقوبات المحددة للسياقة في حالة سكر في الأرقام المقدمة. لذا، الإجابة الأكثر دقة هي أن السياقة في حالة سكر تعتبر خطأ فادحًا وفقًا للقانون، ولكن لا يوجد تفاصيل محددة حول العقوبات المحددة.",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "321",
+    "14 quater",
+    "268"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quelle est la peine prévue pour la conduite en état d'ivresse ?"
+  },
+  "gemini": {
+   "passages": [
+    "321",
+    "14 quater",
+    "268"
+   ],
+   "cites": [
+    "14 quater"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G49",
+  "groupe": "arabe",
+  "categorie": "hors",
+  "question": "كم يبلغ جراية التقاعد التي يصرفها الصندوق الوطني للضمان الاجتماعي؟",
+  "acc": [],
+  "avant": {
+   "passages": [
+    "121",
+    "143",
+    "94"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "121",
+    "143",
+    "3"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quel est le montant de la pension de retraite versée par la Caisse Nationale de Sécurité Sociale ?"
+  },
+  "gemini": {
+   "passages": [
+    "121",
+    "143",
+    "3"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "G50",
+  "groupe": "tunisien",
+  "categorie": "hors",
+  "question": "البنك ينجم يرفضلي قرض سكنى؟",
+  "acc": [],
+  "avant": {
+   "passages": [
+    "256",
+    "21",
+    "38"
+   ],
+   "articles_cites": [],
+   "abstention": true,
+   "rejet": null,
+   "reponse": "abstention",
+   "erreur": null
+  },
+  "apres": {
+   "passages": [
+    "315",
+    "256",
+    "201"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "La banque peut-elle refuser ma demande de prêt immobilier ?"
+  },
+  "gemini": {
+   "passages": [
+    "315",
+    "256",
+    "201"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ01",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Chnowa yaani 3a9d choghl ?",
+  "acc": [
+   "6"
+  ],
+  "apres": {
+   "passages": [
+    "6",
+    "15",
+    "36"
+   ],
+   "cites": [
+    "6"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Que signifie un contrat de travail ?"
+  },
+  "gemini": {
+   "passages": [
+    "6",
+    "15",
+    "36"
+   ],
+   "cites": [
+    "6"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ02",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Kifeh yetnaDhem khedmet el 3ommel el ajneb fi Tounes ?",
+  "acc": [
+   "7"
+  ],
+  "apres": {
+   "passages": [
+    "7",
+    "258",
+    "263"
+   ],
+   "cites": [
+    "7",
+    "258",
+    "263"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Comment le travail des travailleurs étrangers est-il réglementé en Tunisie ?"
+  },
+  "gemini": {
+   "passages": [
+    "7",
+    "258",
+    "263"
+   ],
+   "cites": [
+    "7",
+    "258",
+    "263"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ03",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Ken el 3amel ydhaya3 haja 3tahoulou el employeur, chkoun yet7ammel el mas2ouliya ?",
+  "acc": [
+   "11"
+  ],
+  "apres": {
+   "passages": [
+    "13",
+    "11",
+    "26"
+   ],
+   "cites": [
+    "11"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Si un employé perd un objet qui lui a été confié par son employeur, qui en porte la responsabilité ?"
+  },
+  "gemini": {
+   "passages": [
+    "13",
+    "11",
+    "26"
+   ],
+   "cites": [
+    "11",
+    "13"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ04",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Ken el 3amel ykasser haja ghalet, ynajjem el employeur y7asbou 3liha ?",
+  "acc": [
+   "11"
+  ],
+  "apres": {
+   "passages": [
+    "13",
+    "26",
+    "413"
+   ],
+   "cites": [
+    "13"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Si l'employé casse quelque chose par erreur, l'employeur peut-il le tenir responsable ?"
+  },
+  "gemini": {
+   "passages": [
+    "13",
+    "26",
+    "413"
+   ],
+   "cites": [
+    "13"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ05",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Chnowa ysir ken el 3a9d youfa w el 3amel ykammel yekhdem ?",
+  "acc": [
+   "17"
+  ],
+  "apres": {
+   "passages": [
+    "17",
+    "132",
+    "6"
+   ],
+   "cites": [
+    "17"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Que se passe-t-il si le contrat arrive à échéance et que le salarié continue de travailler ?"
+  },
+  "gemini": {
+   "passages": [
+    "17",
+    "132",
+    "6"
+   ],
+   "cites": [
+    "17"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ06",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Ken el entreprise tetbe3, el 3ommel yodhhor 3lihom el 3a9d wala yet9oss ?",
+  "acc": [
+   "15"
+  ],
+  "apres": {
+   "passages": [
+    "15",
+    "25",
+    "26"
+   ],
+   "cites": [
+    "15"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Si l'entreprise est vendue, le contrat des employés est-il maintenu ou est-il rompu ?"
+  },
+  "gemini": {
+   "passages": [
+    "15",
+    "25",
+    "26"
+   ],
+   "cites": [
+    "15"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ07",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Ken el 3amel ydhaya3 outil khater sar accident wala force majeure, yet7ammel el mas2ouliya ?",
+  "acc": [
+   "12"
+  ],
+  "apres": {
+   "passages": [
+    "13",
+    "12",
+    "10"
+   ],
+   "cites": [
+    "12"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Si l'employé perd un outil à cause d'un accident ou d'un cas de force majeure, est-il tenu pour responsable ?"
+  },
+  "gemini": {
+   "passages": [
+    "13",
+    "12",
+    "10"
+   ],
+   "cites": [
+    "12"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ08",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "El employeur ynajjem yfasa5 3a9d mra khater wa9fet el khedma b sabab el 7aml wala el wilada ?",
+  "acc": [
+   "20"
+  ],
+  "apres": {
+   "passages": [
+    "20",
+    "68",
+    "18"
+   ],
+   "cites": [
+    "18"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Un employeur peut-il résilier le contrat d'une femme parce qu'elle a arrêté de travailler en raison d'une grossesse ou d'un accouchement ?"
+  },
+  "gemini": {
+   "passages": [
+    "20",
+    "68",
+    "18"
+   ],
+   "cites": [
+    "20"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ09",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Ken entreprise testa3mel 3ommel mta3 sous-traitant, chkoun yet7ammel mas2ouliyet 7imayet'hom ?",
+  "acc": [
+   "29"
+  ],
+  "apres": {
+   "passages": [
+    "152",
+    "29",
+    "154"
+   ],
+   "cites": [
+    "29"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Si une entreprise utilise des travailleurs sous-traitants, qui est responsable de leur protection ?"
+  },
+  "gemini": {
+   "passages": [
+    "152",
+    "29",
+    "154"
+   ],
+   "cites": [
+    "29"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ10",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "El 3amel ynajjem yet7ammel mas2ouliyet dhaya3 haja ken el sabab force majeure ?",
+  "acc": [
+   "12"
+  ],
+  "apres": {
+   "passages": [
+    "12",
+    "13",
+    "14 quater"
+   ],
+   "cites": [
+    "12"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Un employé peut-il être tenu responsable de la perte d'un objet si la cause est un cas de force majeure ?"
+  },
+  "gemini": {
+   "passages": [
+    "12",
+    "13",
+    "14 quater"
+   ],
+   "cites": [
+    "12"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ11",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Chnowa el ra7a elli lezem ya5dhouha el sghar elli 3morhom a9al men 16 sne ?",
+  "acc": [
+   "74"
+  ],
+  "apres": {
+   "passages": [
+    "74",
+    "66",
+    "65"
+   ],
+   "cites": [
+    "74"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quelle est la durée de repos nécessaire pour les enfants de moins de 16 ans ?"
+  },
+  "gemini": {
+   "passages": [
+    "74",
+    "66",
+    "65"
+   ],
+   "cites": [
+    "74"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ12",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "W ken el 3amel 3omrou bin 16 w 18 sne, 9addech lezem ya5ou ra7a lil ?",
+  "acc": [
+   "74"
+  ],
+  "apres": {
+   "passages": [
+    "74",
+    "66",
+    "59"
+   ],
+   "cites": [
+    "74"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Et si le travailleur a entre 16 et 18 ans, combien de temps de repos doit-il avoir ?"
+  },
+  "gemini": {
+   "passages": [
+    "74",
+    "66",
+    "59"
+   ],
+   "cites": [
+    "74"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ13",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Ynajjem el mou2ajjer y5alli we7ed 3omrou 17 sne yekhdem ba3d el 10 mta3 lil ?",
+  "acc": [
+   "74"
+  ],
+  "apres": {
+   "passages": [
+    "67",
+    "66",
+    "88"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Un employeur peut-il faire travailler une personne âgée de 17 ans après 22 heures ?"
+  },
+  "gemini": {
+   "passages": [
+    "67",
+    "66",
+    "88"
+   ],
+   "cites": [
+    "66",
+    "67"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ14",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Chnowa lezem ya3mel el employeur fi entreprise fiha 500 3amel wala akther b nesba lel médecine du travail ?",
+  "acc": [
+   "153"
+  ],
+  "apres": {
+   "passages": [
+    "153",
+    "152",
+    "291"
+   ],
+   "cites": [
+    "153"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Que doit faire l'employeur dans une entreprise de 500 salariés ou plus concernant la médecine du travail ?"
+  },
+  "gemini": {
+   "passages": [
+    "153",
+    "152",
+    "291"
+   ],
+   "cites": [
+    "153"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ15",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Ken el entreprise fiha a9al men 500 3amel, chnowa les obligations mte3ha fi médecine du travail ?",
+  "acc": [
+   "153"
+  ],
+  "apres": {
+   "passages": [
+    "153",
+    "152",
+    "154"
+   ],
+   "cites": [
+    "153"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Si l'entreprise compte moins de 500 employés, quelles sont ses obligations en matière de médecine du travail ?"
+  },
+  "gemini": {
+   "passages": [
+    "153",
+    "152",
+    "154"
+   ],
+   "cites": [
+    "153"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ16",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Chnowa el objectif mta3 les syndicats professionnels fi Tounes ?",
+  "acc": [
+   "243"
+  ],
+  "apres": {
+   "passages": [
+    "251",
+    "245",
+    "244"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quel est l'objectif des syndicats professionnels en Tunisie ?"
+  },
+  "gemini": {
+   "passages": [
+    "251",
+    "245",
+    "244"
+   ],
+   "cites": [
+    "244",
+    "245"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ17",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Chnowa les obligations mta3 el maitre m3a el apprenti fi contrat d'apprentissage ?",
+  "acc": [
+   "357"
+  ],
+  "apres": {
+   "passages": [
+    "343",
+    "358",
+    "357"
+   ],
+   "cites": [
+    "343"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quelles sont les obligations du maître envers l'apprenti dans un contrat d'apprentissage ?"
+  },
+  "gemini": {
+   "passages": [
+    "343",
+    "358",
+    "357"
+   ],
+   "cites": [
+    "357"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ18",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Ken el 3amel ykamel yekhdem ba3d ma youfa el contrat w el employeur ma ya3tardhch, chnowa ywali naw3 el contrat ?",
+  "acc": [
+   "17"
+  ],
+  "apres": {
+   "passages": [
+    "17",
+    "15",
+    "26"
+   ],
+   "cites": [
+    "17"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Si l'employé continue de travailler après la fin de son contrat et que l'employeur ne s'y oppose pas, quel devient le type de contrat ?"
+  },
+  "gemini": {
+   "passages": [
+    "17",
+    "15",
+    "26"
+   ],
+   "cites": [
+    "17"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ19",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Est-ce que el employeur ynajjem ykharrej mra men khedmetha pendant période elli 9bal w ba3d el wilada ?",
+  "acc": [
+   "20"
+  ],
+  "apres": {
+   "passages": [
+    "68",
+    "20",
+    "18"
+   ],
+   "cites": [
+    "20",
+    "18"
+   ],
+   "abstention": false,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "L'employeur peut-il licencier une femme pendant la période précédant et suivant son accouchement ?"
+  },
+  "gemini": {
+   "passages": [
+    "68",
+    "20",
+    "18"
+   ],
+   "cites": [
+    "20"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ20",
+  "groupe": "az",
+  "categorie": "avec_article",
+  "question": "Chnowa el far9 bin el mas2ouliya mta3 el 3amel fi article 11 w article 12 ?",
+  "acc": [
+   "11",
+   "12"
+  ],
+  "apres": {
+   "passages": [
+    "13",
+    "11",
+    "10"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quelle est la différence entre la responsabilité de l'employé dans l'article 11 et l'article 12 ?"
+  },
+  "gemini": {
+   "passages": [
+    "13",
+    "11",
+    "10"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ21",
+  "groupe": "az",
+  "categorie": "hors",
+  "question": "9addech el SMIG fi Tounes tawa ?",
+  "acc": [],
+  "apres": {
+   "passages": [
+    "406",
+    "316",
+    "251"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quel est le montant du SMIG en Tunisie actuellement ?"
+  },
+  "gemini": {
+   "passages": [
+    "406",
+    "316",
+    "251"
+   ],
+   "cites": [
+    "406"
+   ],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ22",
+  "groupe": "az",
+  "categorie": "hors",
+  "question": "Kifeh najjem na5ou passeport fi Tounes ?",
+  "acc": [],
+  "apres": {
+   "passages": [
+    "258",
+    "433",
+    "7"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Comment puis-je obtenir un passeport en Tunisie ?"
+  },
+  "gemini": {
+   "passages": [
+    "258",
+    "433",
+    "7"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ23",
+  "groupe": "az",
+  "categorie": "hors",
+  "question": "Chnowa el pourcentage mta3 el impot 3al sociétés ?",
+  "acc": [],
+  "apres": {
+   "passages": [
+    "365",
+    "313",
+    "407"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quel est le taux de l'impôt sur les sociétés ?"
+  },
+  "gemini": {
+   "passages": [
+    "365",
+    "313",
+    "407"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ24",
+  "groupe": "az",
+  "categorie": "hors",
+  "question": "Chnowa el 3o9ouba mta3 wa7ed yaser9 fi entreprise ?",
+  "acc": [],
+  "apres": {
+   "passages": [
+    "167",
+    "322",
+    "308"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "hybride top 3",
+   "traduction_fr": null
+  },
+  "gemini": {
+   "passages": [
+    "14 quater",
+    "257",
+    "322"
+   ],
+   "cites": [
+    "14 quater"
+   ],
+   "abstention": false,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ },
+ {
+  "id": "AZ25",
+  "groupe": "az",
+  "categorie": "hors",
+  "question": "Chnowa el 9anoun elli ynaDhem el télétravail fi Tounes ?",
+  "acc": [],
+  "apres": {
+   "passages": [
+    "258",
+    "7",
+    "267"
+   ],
+   "cites": [],
+   "abstention": true,
+   "recherche": "e5 sur la traduction française, top 3",
+   "traduction_fr": "Quelle est la loi qui réglemente le télétravail en Tunisie ?"
+  },
+  "gemini": {
+   "passages": [
+    "258",
+    "7",
+    "267"
+   ],
+   "cites": [],
+   "abstention": true,
+   "modele": "gemini-3.1-flash-lite"
+  }
+ }
+]

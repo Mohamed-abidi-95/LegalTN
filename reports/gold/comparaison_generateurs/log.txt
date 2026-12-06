@@ -1,0 +1,75 @@
+G01 {'passages': ['79', '90', '82'], 'cites': ['79', '82'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G02 {'passages': ['14 ter', '14 bis', '21'], 'cites': ['14 bis', '14 ter'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G03 {'passages': ['125', '113', '117'], 'cites': ['113'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G04 {'passages': ['124', '114', '64'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+G05 {'passages': ['140', '94', '3'], 'cites': ['140'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G06 {'passages': ['18', '63', '6'], 'cites': ['18'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G07 {'passages': ['66', '140', '69'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+G08 {'passages': ['143', '134', '3'], 'cites': ['143'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G09 {'passages': ['8', '307', '371'], 'cites': ['371'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G10 {'passages': ['55', '56', '58'], 'cites': ['55', '56', '58'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G11 {'passages': ['95', '106', '97'], 'cites': ['95', '106'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G12 {'passages': ['64', '114', '122'], 'cites': ['64'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G13 {'passages': ['28', '108', '418'], 'cites': ['28'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G14 {'passages': ['376', '183', '377'], 'cites': ['377'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G15 {'passages': ['247', '254', '242'], 'cites': ['242'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G16 {'passages': ['79', '106', '90'], 'cites': ['79'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G17 {'passages': ['14 ter', '14 bis', '21'], 'cites': ['14 bis'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G18 {'passages': ['123', '117', '124'], 'cites': ['123'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G19 {'passages': ['140', '94', '3'], 'cites': ['140'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G20 {'passages': ['18', '349', '6'], 'cites': ['18', '349'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G21 {'passages': ['66', '140', '69'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+G22 {'passages': ['124', '117', '64'], 'cites': ['64'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G23 {'passages': ['8', '371', '307'], 'cites': ['371'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G24 {'passages': ['55', '56', '58'], 'cites': ['55', '56', '58'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G25 {'passages': ['247', '245', '254'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+G26 {'passages': ['79', '88', '89'], 'cites': ['79'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G27 {'passages': ['400', '413', '14 bis'], 'cites': ['14 bis'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G28 {'passages': ['117', '125', '123'], 'cites': ['123'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G29 {'passages': ['122', '64', '133'], 'cites': ['122'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G30 {'passages': ['140', '142', '94'], 'cites': ['140'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G31 {'passages': ['18', '349', '6'], 'cites': ['18', '349'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G32 {'passages': ['371', '413', '24'], 'cites': ['371', '24'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G33 {'passages': ['55', '58', '56'], 'cites': ['55', '56', '58'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G34 {'passages': ['68', '69', '71'], 'cites': ['68', '71'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G35 {'passages': ['147', '148', '152'], 'cites': ['147', '148'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G36 {'passages': ['183', '376', '214'], 'cites': ['183'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G37 {'passages': ['245', '252', '242'], 'cites': ['252'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G38 {'passages': ['125', '118', '117'], 'cites': ['118', '125'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G39 {'passages': ['268', '321', '197'], 'cites': ['268'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G40 {'passages': ['150', '3', '134'], 'cites': ['150'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G41 {'passages': ['139', '316', '258'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+G42 {'passages': ['268', '278', '261'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+G43 {'passages': ['314', '91', '409'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+G44 {'passages': ['313', '312', '318'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+G45 {'passages': ['298', '421', '59'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+G46 {'passages': ['424', '421', '425'], 'cites': ['424'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G47 {'passages': ['242', '153', '1'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+G48 {'passages': ['321', '14 quater', '268'], 'cites': ['14 quater'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+G49 {'passages': ['121', '143', '3'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+G50 {'passages': ['315', '256', '201'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+AZ01 {'passages': ['6', '15', '36'], 'cites': ['6'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ02 {'passages': ['7', '258', '263'], 'cites': ['7', '258', '263'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ03 {'passages': ['13', '11', '26'], 'cites': ['11', '13'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ04 {'passages': ['13', '26', '413'], 'cites': ['13'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ05 {'passages': ['17', '132', '6'], 'cites': ['17'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ06 {'passages': ['15', '25', '26'], 'cites': ['15'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ07 {'passages': ['13', '12', '10'], 'cites': ['12'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ08 {'passages': ['20', '68', '18'], 'cites': ['20'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ09 {'passages': ['152', '29', '154'], 'cites': ['29'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ10 {'passages': ['12', '13', '14 quater'], 'cites': ['12'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ11 {'passages': ['74', '66', '65'], 'cites': ['74'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ12 {'passages': ['74', '66', '59'], 'cites': ['74'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ13 {'passages': ['67', '66', '88'], 'cites': ['66', '67'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ14 {'passages': ['153', '152', '291'], 'cites': ['153'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ15 {'passages': ['153', '152', '154'], 'cites': ['153'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ16 {'passages': ['251', '245', '244'], 'cites': ['244', '245'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ17 {'passages': ['343', '358', '357'], 'cites': ['357'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ18 {'passages': ['17', '15', '26'], 'cites': ['17'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ19 {'passages': ['68', '20', '18'], 'cites': ['20'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ20 {'passages': ['13', '11', '10'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+AZ21 {'passages': ['406', '316', '251'], 'cites': ['406'], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+AZ22 {'passages': ['258', '433', '7'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+AZ23 {'passages': ['365', '313', '407'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
+AZ24 {'passages': ['14 quater', '257', '322'], 'cites': ['14 quater'], 'abstention': False, 'modele': 'gemini-3.1-flash-lite'}
+AZ25 {'passages': ['258', '7', '267'], 'cites': [], 'abstention': True, 'modele': 'gemini-3.1-flash-lite'}
