@@ -153,6 +153,13 @@
               <span data-i18n="rag_mode">Réponse rédigée (RAG)</span>
             </label>
             <label class="debug-toggle">
+              <span data-i18n="gen_label">Modèle</span>
+              <select id="sel-generateur">
+                <option value="qwen" data-i18n="gen_qwen">qwen (local)</option>
+                <option value="gemini" data-i18n="gen_gemini">Gemini (en ligne)</option>
+              </select>
+            </label>
+            <label class="debug-toggle">
               <input type="checkbox" id="chk-qualite">
               <span data-i18n="qualite_mode">RAG qualité max (Gemini)</span>
             </label>

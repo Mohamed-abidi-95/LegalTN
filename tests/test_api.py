@@ -72,6 +72,10 @@ class TestAPI(unittest.TestCase):
         statut, _ = self.requete("POST", "/repondre", {"question": "congé", "mode": "rag", "qualite": "ultra"})
         self.assertEqual(statut, 400)
 
+    def test_generateur_invalide_refuse(self):
+        statut, _ = self.requete("POST", "/repondre", {"question": "congé", "mode": "rag", "generateur": "gpt"})
+        self.assertEqual(statut, 400)
+
     def test_type_abstention_rag(self):
         """Audit 05/12/2026 : une abstention du RAG sur une question du périmètre n'est pas « hors périmètre »."""
         chaine = api.traitement.pipeline()

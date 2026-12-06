@@ -105,7 +105,11 @@ def reclasseur():
     return _RECLASSEUR["r"]
 
 
-def repondre_rag(question, chaine, k, qualite="standard", question_origine=None):
+# Générateur du RAG standard au choix : « qwen » (local, défaut) ou « gemini » (en ligne ; mêmes passages).
+MODELES_GENERATEUR = {"qwen": rag.MODELE_DEFAUT, "gemini": MODELE_QUALITE}
+
+
+def repondre_rag(question, chaine, k, qualite="standard", question_origine=None, generateur="qwen"):
     """Mode RAG (variante P2V) : LLM limité aux articles retrouvés, citations vérifiées.
 
     Si le LLM est injoignable, on répond avec le pipeline et on le signale : la démo ne plante pas."""
@@ -113,12 +117,15 @@ def repondre_rag(question, chaine, k, qualite="standard", question_origine=None)
     langue = repondre.detecter_langue(question)
     index = index_dense()
     options = {}
-    if qualite == "max" and index is not None and dialecte._cle_api():
+    qmax = qualite == "max" and index is not None and bool(dialecte._cle_api())
+    if qmax:
         options = {"modele": MODELE_QUALITE, "k_hybride": K_QUALITE, "reclasseur": reclasseur(),
                    "requetes_sup": dialecte.reformuler(question_origine or question)}
     requete_fr = None
-    if not options and index is not None:  # RAG standard : arabe / tunisien / arabizi -> e5 sur la traduction FR
+    if not qmax and index is not None:  # RAG standard : arabe / tunisien / arabizi -> e5 sur la traduction FR
         requete_fr = dialecte.traduire_fr(question_origine or question)
+    if not qmax and generateur == "gemini" and dialecte._cle_api():  # sans clé : qwen
+        options = {"modele": MODELES_GENERATEUR["gemini"]}
     r = rag.repondre_rag(question, corpus, "P2V", index=index, pipeline=chaine, requete_fr=requete_fr, **options)
     if r.get("erreur"):
         repli = chaine.repondre(question, k=k)
@@ -132,8 +139,8 @@ def repondre_rag(question, chaine, k, qualite="standard", question_origine=None)
                 textes.setdefault(a["article"], {"article": a["article"], "page": a["page"]})
                 textes[a["article"]].setdefault("texte_" + lg, a["texte"])
     return {
-        "mode": "rag", "qualite": "max" if options else "standard",
-        "passages_recherche": ("reformulations + hybride + reclasseur top 5" if options else
+        "mode": "rag", "qualite": "max" if qmax else "standard",
+        "passages_recherche": ("reformulations + hybride + reclasseur top 5" if qmax else
                                "e5 sur la traduction française, top 3" if requete_fr else
                                "hybride top 3" if index is not None else "bm25 top 3"),
         "traduction_fr": requete_fr,
@@ -255,11 +262,15 @@ def creer_serveur(port=8000):
             if qualite not in ("standard", "max"):
                 self.envoyer(400, {"erreur": "qualite doit valoir 'standard' ou 'max'."})
                 return
+            generateur = contenu.get("generateur", "qwen")
+            if generateur not in MODELES_GENERATEUR:
+                self.envoyer(400, {"erreur": "generateur doit valoir 'qwen' ou 'gemini'."})
+                return
             debut = time.perf_counter()
             trad = dialecte.traduire(question) if traduire else None
             q = trad["question"] if trad else question.strip()
             if mode == "rag":
-                resultat = repondre_rag(q, chaine, k, qualite, question.strip())
+                resultat = repondre_rag(q, chaine, k, qualite, question.strip(), generateur)
             else:
                 resultat = chaine.repondre(q, k=k)
                 resultat["mode"] = "bm25"
