@@ -398,7 +398,7 @@
     try { localStorage.setItem("legaltn-debug", state.debug ? "1" : "0"); } catch { /* ignoré */ }
     if (state.dernier) rendre(state.dernier);
   };
-  $("#chk-rag").onchange = (e) => { state.rag = e.target.checked; };
+  $("#chk-rag").onchange = (e) => { state.rag = e.target.checked; $("#rag-options").hidden = !state.rag; };
   $("#chk-qualite").onchange = (e) => { state.qualite = e.target.checked; };
   $("#sel-generateur").onchange = (e) => { state.generateur = e.target.value; };
   $("#btn-new").onclick = () => {
