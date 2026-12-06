@@ -80,14 +80,43 @@ def type_abstention(resultat, question, chaine):
     return "hors_perimetre" if chaine.repondre(question, k=1)["abstention"] else "article_non_trouve"
 
 
-def repondre_rag(question, chaine, k):
-    """Mode RAG (variante P2V) : LLM local limité aux articles retrouvés, citations vérifiées.
+# Option « qualité max » du RAG (meilleure configuration mesurée, experiments.md 30/11/2026 : Gold 31/37
+# contre 16/37, chiffre optimiste car choisi sur ce même jeu) : 3 reformulations Gemini fusionnées à la
+# recherche, reclasseur bge-reranker-v2-m3 (top 20 -> 5), générateur Gemini. Dépend d'une API externe :
+# seules la question et des articles publics du Code sont envoyés. Sans clé : repli sur le RAG standard.
+MODELE_QUALITE = "gemini-3.1-flash-lite"
+RECLASSEUR_QUALITE = "BAAI/bge-reranker-v2-m3"
+K_QUALITE = 5
+_RECLASSEUR = {}
+
+
+def reclasseur():
+    """Cross-encoder chargé une fois ; None si indisponible (le RAG garde alors l'ordre de la fusion)."""
+    if "r" not in _RECLASSEUR:
+        try:
+            import torch
+            from sentence_transformers import CrossEncoder
+            dev = "cuda" if torch.cuda.is_available() else "cpu"
+            _RECLASSEUR["r"] = CrossEncoder(RECLASSEUR_QUALITE, device=dev, max_length=512,
+                                            model_kwargs={"torch_dtype": torch.float16} if dev == "cuda" else {})
+        except Exception as e:  # noqa: BLE001  (démo : ne jamais planter)
+            print("Reclasseur indisponible :", type(e).__name__, flush=True)
+            _RECLASSEUR["r"] = None
+    return _RECLASSEUR["r"]
+
+
+def repondre_rag(question, chaine, k, qualite="standard", question_origine=None):
+    """Mode RAG (variante P2V) : LLM limité aux articles retrouvés, citations vérifiées.
 
     Si le LLM est injoignable, on répond avec le pipeline et on le signale : la démo ne plante pas."""
     corpus = corpus_rag()
     langue = repondre.detecter_langue(question)
     index = index_dense()
-    r = rag.repondre_rag(question, corpus, "P2V", index=index, pipeline=chaine)
+    options = {}
+    if qualite == "max" and index is not None and dialecte._cle_api():
+        options = {"modele": MODELE_QUALITE, "k_hybride": K_QUALITE, "reclasseur": reclasseur(),
+                   "requetes_sup": dialecte.reformuler(question_origine or question)}
+    r = rag.repondre_rag(question, corpus, "P2V", index=index, pipeline=chaine, **options)
     if r.get("erreur"):
         repli = chaine.repondre(question, k=k)
         repli.update({"mode": "bm25", "avertissement":
@@ -100,7 +129,9 @@ def repondre_rag(question, chaine, k):
                 textes.setdefault(a["article"], {"article": a["article"], "page": a["page"]})
                 textes[a["article"]].setdefault("texte_" + lg, a["texte"])
     return {
-        "mode": "rag", "passages_recherche": "hybride top 3" if index is not None else "bm25 top 3",
+        "mode": "rag", "qualite": "max" if options else "standard",
+        "passages_recherche": ("reformulations + hybride + reclasseur top 5" if options else
+                               "hybride top 3" if index is not None else "bm25 top 3"),
         "modele": r["modele"], "langue": langue, "abstention": r["abstention"],
         "reponse": r["reponse"], "extrait": r["extrait"],
         "articles_cites": [textes[a] for a in r["articles_cites"] if a in textes],
@@ -215,11 +246,15 @@ def creer_serveur(port=8000):
             if not isinstance(traduire, bool):
                 self.envoyer(400, {"erreur": "traduire_dialecte doit être un booléen."})
                 return
+            qualite = contenu.get("qualite", "standard")
+            if qualite not in ("standard", "max"):
+                self.envoyer(400, {"erreur": "qualite doit valoir 'standard' ou 'max'."})
+                return
             debut = time.perf_counter()
             trad = dialecte.traduire(question) if traduire else None
             q = trad["question"] if trad else question.strip()
             if mode == "rag":
-                resultat = repondre_rag(q, chaine, k)
+                resultat = repondre_rag(q, chaine, k, qualite, question.strip())
             else:
                 resultat = chaine.repondre(q, k=k)
                 resultat["mode"] = "bm25"

@@ -32,7 +32,7 @@
         "Quelle est la capitale de la Tunisie ?",
       ],
       thinking: "Recherche dans le corpus…",
-      rag_mode: "Réponse rédigée (RAG)", thinking_rag: "Le modèle de langage rédige une réponse à partir des articles trouvés…",
+      rag_mode: "Réponse rédigée (RAG)", qualite_mode: "RAG qualité max (Gemini)", thinking_rag: "Le modèle de langage rédige une réponse à partir des articles trouvés…",
       rag_title: "Réponse", rag_sources: "Articles cités", rag_quote: "Extrait cité",
       rag_note: "Réponse rédigée par un modèle de langage local, uniquement à partir des articles cités ci-dessous. Vérifiez toujours le texte de l'article.",
       results_title: "Articles trouvés",
@@ -87,7 +87,7 @@
         "Quel est le préavis de rupture d'un CDI ?",
       ],
       thinking: "جارٍ البحث في المحتوى…",
-      rag_mode: "إجابة محررة (RAG)", thinking_rag: "يحرر النموذج اللغوي إجابة انطلاقاً من الفصول المسترجعة…",
+      rag_mode: "إجابة محررة (RAG)", qualite_mode: "RAG بأعلى جودة (Gemini)", thinking_rag: "يحرر النموذج اللغوي إجابة انطلاقاً من الفصول المسترجعة…",
       rag_title: "الإجابة", rag_sources: "الفصول المذكورة", rag_quote: "المقطع المقتبس",
       rag_note: "إجابة محررة بنموذج لغوي محلي، اعتماداً فقط على الفصول المذكورة أدناه. تحقق دائماً من نص الفصل.",
       results_title: "الفصول المطابقة",
@@ -372,7 +372,8 @@
       const r = await fetch("/repondre", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ question: q, k: 3, mode: state.rag ? "rag" : "bm25" }),
+        body: JSON.stringify({ question: q, k: 3, mode: state.rag ? "rag" : "bm25",
+                               qualite: state.rag && state.qualite ? "max" : "standard" }),
       });
       const d = await r.json();
       if (!r.ok) etatErreur(d.erreur || String(r.status));
@@ -395,6 +396,7 @@
     if (state.dernier) rendre(state.dernier);
   };
   $("#chk-rag").onchange = (e) => { state.rag = e.target.checked; };
+  $("#chk-qualite").onchange = (e) => { state.qualite = e.target.checked; };
   $("#btn-new").onclick = () => {
     $("#input-q").value = ""; state.dernier = null; bandeauCorrection(null); etatVide(); naviguer("recherche");
   };

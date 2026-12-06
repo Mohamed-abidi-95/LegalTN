@@ -68,6 +68,10 @@ class TestAPI(unittest.TestCase):
         self.assertTrue(resultat["message"])
         self.assertEqual(resultat["type_abstention"], "hors_perimetre")
 
+    def test_qualite_invalide_refusee(self):
+        statut, _ = self.requete("POST", "/repondre", {"question": "congé", "mode": "rag", "qualite": "ultra"})
+        self.assertEqual(statut, 400)
+
     def test_type_abstention_rag(self):
         """Audit 05/12/2026 : une abstention du RAG sur une question du périmètre n'est pas « hors périmètre »."""
         chaine = api.traitement.pipeline()
