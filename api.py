@@ -116,7 +116,10 @@ def repondre_rag(question, chaine, k, qualite="standard", question_origine=None)
     if qualite == "max" and index is not None and dialecte._cle_api():
         options = {"modele": MODELE_QUALITE, "k_hybride": K_QUALITE, "reclasseur": reclasseur(),
                    "requetes_sup": dialecte.reformuler(question_origine or question)}
-    r = rag.repondre_rag(question, corpus, "P2V", index=index, pipeline=chaine, **options)
+    requete_fr = None
+    if not options and index is not None:  # RAG standard : arabe / tunisien / arabizi -> e5 sur la traduction FR
+        requete_fr = dialecte.traduire_fr(question_origine or question)
+    r = rag.repondre_rag(question, corpus, "P2V", index=index, pipeline=chaine, requete_fr=requete_fr, **options)
     if r.get("erreur"):
         repli = chaine.repondre(question, k=k)
         repli.update({"mode": "bm25", "avertissement":
@@ -131,7 +134,9 @@ def repondre_rag(question, chaine, k, qualite="standard", question_origine=None)
     return {
         "mode": "rag", "qualite": "max" if options else "standard",
         "passages_recherche": ("reformulations + hybride + reclasseur top 5" if options else
+                               "e5 sur la traduction française, top 3" if requete_fr else
                                "hybride top 3" if index is not None else "bm25 top 3"),
+        "traduction_fr": requete_fr,
         "modele": r["modele"], "langue": langue, "abstention": r["abstention"],
         "reponse": r["reponse"], "extrait": r["extrait"],
         "articles_cites": [textes[a] for a in r["articles_cites"] if a in textes],

@@ -104,9 +104,11 @@ def classement_bm25_pipeline(question, pipeline=None):
 
 
 def passages_hybrides(question, corpus, index, k=K_HYBRIDE, reclasseur=None, requetes_sup=(),
-                      bm25=BM25_HYBRIDE, pipeline=None):
+                      bm25=BM25_HYBRIDE, pipeline=None, requete_fr=None):
     """Top-k de la fusion RRF (BM25 + encodeur e5 croisé), textes FR et AR.
-    reclasseur (CrossEncoder) fourni : on reclasse le top 20 et on garde les k premiers."""
+    reclasseur (CrossEncoder) fourni : on reclasse le top 20 et on garde les k premiers.
+    requete_fr (traduction française d'une question en arabe, tunisien ou arabizi) : classement par e5 sur
+    cette traduction seule, sans BM25 (audit du prétraitement, 06/12/2026 : R@5 39/42 contre 31/42)."""
     import repondre
     from retrieval.hybride import classement_bm25, fusion_rrf
     if bm25 not in ("pipeline", "brut"):
@@ -118,7 +120,10 @@ def passages_hybrides(question, corpus, index, k=K_HYBRIDE, reclasseur=None, req
         return classement_bm25(corpus[repondre.detecter_langue(q)], q)
 
     langue = repondre.detecter_langue(question)
-    classements = [classer_bm25(question), [lab for lab, _ in index.classer(question)]]
+    if requete_fr:
+        classements = [[lab for lab, _ in index.classer(requete_fr)]]
+    else:
+        classements = [classer_bm25(question), [lab for lab, _ in index.classer(question)]]
     for r in requetes_sup:  # reformulations : chaque requête apporte son BM25 et son e5, fusion RRF commune
         classements += [classer_bm25(r), [lab for lab, _ in index.classer(r)]]
     labels = [lab for lab, _ in fusion_rrf(classements)]
@@ -277,12 +282,13 @@ def verifier_citations(sortie, passages):
     return {**sortie, "rejet": None}
 
 
-def repondre_rag(question, corpus, variante="P2V", modele=MODELE_DEFAUT, exemples=(), index=None, k_hybride=K_HYBRIDE, reclasseur=None, requetes_sup=(), bm25=BM25_HYBRIDE, pipeline=None):
+def repondre_rag(question, corpus, variante="P2V", modele=MODELE_DEFAUT, exemples=(), index=None, k_hybride=K_HYBRIDE, reclasseur=None, requetes_sup=(), bm25=BM25_HYBRIDE, pipeline=None, requete_fr=None):
     """index (IndexDense) fourni : passages de la recherche hybride ; sinon BM25 top 3 (mode Silver)."""
     if variante == "P0":
         passages = []
     elif index is not None:
-        passages = passages_hybrides(question, corpus, index, k_hybride, reclasseur, requetes_sup, bm25, pipeline)
+        passages = passages_hybrides(question, corpus, index, k_hybride, reclasseur, requetes_sup, bm25, pipeline,
+                                     requete_fr)
     else:
         passages = passages_bm25(question, corpus)
     try:

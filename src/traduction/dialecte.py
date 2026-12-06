@@ -103,6 +103,62 @@ def traduire(question, appeler=_appeler):
     return {**res, "question": t, "traduite": t != q, "source": MODELE}
 
 
+CACHE_FR = RACINE / "reports" / "gold" / "traduction_fr_cache.json"
+CONSIGNE_FR = ("Traduis la question suivante (arabe standard, dialecte tunisien en lettres arabes ou latines/arabizi) "
+               "en français clair, sans répondre et sans ajouter d'information. Si elle est déjà en français, "
+               "renvoie-la telle quelle. Donne uniquement la question.")
+
+
+def _appeler_fr(question, cle, delai=30):
+    corps = {"systemInstruction": {"parts": [{"text": CONSIGNE_FR}]},
+             "contents": [{"role": "user", "parts": [{"text": question}]}],
+             "generationConfig": {"temperature": 0}}
+    req = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{MODELE}:generateContent",
+        data=json.dumps(corps).encode("utf-8"),
+        headers={"Content-Type": "application/json", "x-goog-api-key": cle})
+    with urllib.request.urlopen(req, timeout=delai) as r:
+        d = json.loads(r.read().decode("utf-8"))
+    return d["candidates"][0]["content"]["parts"][0]["text"].strip()
+
+
+def traduire_fr(question, appeler=_appeler_fr):
+    """Traduction française d'une question en arabe / tunisien / arabizi, pour la recherche e5 (audit du
+    prétraitement, 06/12/2026 : e5 sur la traduction française, R@5 39/42 contre 31/42 pour l'hybride sur
+    l'arabe traduit). None si la question n'est pas candidate, sans clé ou en cas d'échec. Cache disque."""
+    q = str(question).strip()
+    if not est_candidat(q):
+        return None
+    with _verrou:
+        try:
+            cache = json.loads(CACHE_FR.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            cache = {}
+    if q in cache:
+        return cache[q]
+    cle = _cle_api()
+    if not cle:
+        return None
+    try:
+        try:
+            t = appeler(q, cle)
+        except (KeyError, IndexError):  # réponse vide (MALFORMED_RESPONSE) : second essai préfixé
+            t = appeler("Question : " + q, cle)
+    except (OSError, KeyError, IndexError, json.JSONDecodeError):
+        return None
+    if not t or ARABE.search(t):  # sortie vide ou encore en arabe : inutilisable pour l'index français
+        return None
+    with _verrou:
+        try:
+            cache = json.loads(CACHE_FR.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            cache = {}
+        cache[q] = t
+        CACHE_FR.parent.mkdir(parents=True, exist_ok=True)
+        CACHE_FR.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+    return t
+
+
 CACHE_REFORM = RACINE / "reports" / "gold" / "reformulations_cache.json"
 CONSIGNE_REFORM = ("Tu reçois une question d'un usager tunisien sur le Code du travail tunisien (dialecte en lettres "
                    "arabes, arabizi ou arabe standard). Donne 3 reformulations différentes en arabe standard moderne, "

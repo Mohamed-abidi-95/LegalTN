@@ -105,3 +105,17 @@ def test_hybride_refuse_un_bm25_inconnu():
     from rag import rag
     with pytest.raises(ValueError):
         rag.passages_hybrides("q", {}, _IndexFactice([]), bm25="autre")
+
+
+def test_requete_fr_classe_par_e5_seul():
+    """Audit du prétraitement (06/12/2026) : avec une traduction française, seul e5 sur cette traduction classe."""
+    import repondre
+    from rag import rag
+
+    class Index:
+        def classer(self, q, langues=None):
+            return [("74", 0.9), ("6", 0.8), ("11", 0.7)] if q.startswith("Quelle") else [("999", 0.9)]
+    corpus = repondre.charger()
+    p = rag.passages_hybrides("ما هي فترة الراحة", corpus, Index(), k=3, requete_fr="Quelle est la durée de repos ?")
+    assert [x["article"] for x in p] == ["74", "6", "11"]
+    assert p[0].get("ar") and p[0].get("fr")  # article 74 désormais présent dans l'index arabe

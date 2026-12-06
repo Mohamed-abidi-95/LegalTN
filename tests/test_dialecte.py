@@ -67,3 +67,28 @@ def test_reponse_mal_formee_relancee_avec_prefixe(tmp_path, monkeypatch):
         return "ما هو القانون؟"
     r = dialecte.traduire("Chnowa el 9anoun ?", appeler=appeler)
     assert r["source"] == dialecte.MODELE and r["question"] == "ما هو القانون؟" and len(appels) == 2
+
+
+def test_traduire_fr_cache_relance_et_garde_fous(tmp_path, monkeypatch):
+    from traduction import dialecte
+    monkeypatch.setattr(dialecte, "CACHE_FR", tmp_path / "fr.json")
+    monkeypatch.setattr(dialecte, "_cle_api", lambda: "cle")
+    assert dialecte.traduire_fr("Quel est le préavis ?") is None          # français : jamais envoyé
+    appels = []
+
+    def appeler(q, cle):
+        appels.append(q)
+        if not q.startswith("Question : "):
+            raise KeyError("parts")
+        return "Que signifie un contrat de travail ?"
+    assert dialecte.traduire_fr("Chnowa yaani 3a9d choghl ?", appeler) == "Que signifie un contrat de travail ?"
+    assert len(appels) == 2
+    assert dialecte.traduire_fr("Chnowa yaani 3a9d choghl ?", lambda q, c: 1 / 0) == "Que signifie un contrat de travail ?"  # cache
+    assert dialecte.traduire_fr("ما معنى عقد الشغل؟", lambda q, c: "ما معنى عقد الشغل؟") is None  # sortie encore arabe
+
+
+def test_traduire_fr_sans_cle(monkeypatch, tmp_path):
+    from traduction import dialecte
+    monkeypatch.setattr(dialecte, "CACHE_FR", tmp_path / "fr.json")
+    monkeypatch.setattr(dialecte, "_cle_api", lambda: None)
+    assert dialecte.traduire_fr("ما معنى عقد الشغل؟") is None
