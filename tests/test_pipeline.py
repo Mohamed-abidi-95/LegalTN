@@ -116,3 +116,11 @@ def test_resultats_enrichis_pour_l_interface(p):
     assert {"durée", "travail", "semaine"} <= set(c["surligner"])
     va = c["version_alignee"]
     assert va["disponible"] and va["langue"] == "ar" and va["article"] == "79"
+
+
+def test_arabizi_pas_de_symspell_sur_les_mots_translitteres():
+    """Audit du prétraitement (06/12/2026) : « ynajjem » devenait مناجم (mines) après SymSpell."""
+    from src.pipeline.traitement import pipeline
+    t = pipeline().traiter("Ken el 3amel ykasser haja ghalet, ynajjem el employeur y7asbou 3liha ?")
+    assert "مناجم" not in t["jetons"]
+    assert not [c for c in t["corrections"] if c["avant"] and any("؀" <= ch <= "ۿ" for ch in c["avant"])]

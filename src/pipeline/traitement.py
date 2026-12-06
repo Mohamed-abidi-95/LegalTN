@@ -296,7 +296,12 @@ class Pipeline:
 
         corrections = []
         if self.config.symspell:
-            jetons, corrections = self.corriger_jetons(jetons, noms_propres(question))
+            intacts = noms_propres(question)
+            if langue == "arabizi":
+                # Audit du prétraitement (06/12/2026) : SymSpell transformait les mots translittérés en faux sens
+                # (يناججم -> مناجم « mines », يخالل -> يخالف « enfreindre »). Jetons arabes issus de l'arabizi : intacts.
+                intacts = set(intacts) | {j for j in jetons if script_de(j) == "ar"}
+            jetons, corrections = self.corriger_jetons(jetons, intacts)
         etapes.append({"etape": "7. correction SymSpell", "sortie": " ".join(jetons)})
 
         if self.config.synonymes:
