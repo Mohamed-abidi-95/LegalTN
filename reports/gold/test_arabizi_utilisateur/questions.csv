@@ -1,0 +1,26 @@
+id,categorie,question,attendu
+AZ01,simple,Chnowa yaani 3a9d choghl ?,6
+AZ02,simple,Kifeh yetnaDhem khedmet el 3ommel el ajneb fi Tounes ?,7
+AZ03,simple,"Ken el 3amel ydhaya3 haja 3tahoulou el employeur, chkoun yet7ammel el mas2ouliya ?",11
+AZ04,simple,"Ken el 3amel ykasser haja ghalet, ynajjem el employeur y7asbou 3liha ?",11
+AZ05,simple,Chnowa ysir ken el 3a9d youfa w el 3amel ykammel yekhdem ?,17
+AZ06,raisonnement,"Ken el entreprise tetbe3, el 3ommel yodhhor 3lihom el 3a9d wala yet9oss ?",15
+AZ07,raisonnement,"Ken el 3amel ydhaya3 outil khater sar accident wala force majeure, yet7ammel el mas2ouliya ?",12
+AZ08,raisonnement,El employeur ynajjem yfasa5 3a9d mra khater wa9fet el khedma b sabab el 7aml wala el wilada ?,20
+AZ09,raisonnement,"Ken entreprise testa3mel 3ommel mta3 sous-traitant, chkoun yet7ammel mas2ouliyet 7imayet'hom ?",29
+AZ10,raisonnement,El 3amel ynajjem yet7ammel mas2ouliyet dhaya3 haja ken el sabab force majeure ?,12
+AZ11,droits,Chnowa el ra7a elli lezem ya5dhouha el sghar elli 3morhom a9al men 16 sne ?,74
+AZ12,droits,"W ken el 3amel 3omrou bin 16 w 18 sne, 9addech lezem ya5ou ra7a lil ?",74
+AZ13,droits,Ynajjem el mou2ajjer y5alli we7ed 3omrou 17 sne yekhdem ba3d el 10 mta3 lil ?,74
+AZ14,droits,Chnowa lezem ya3mel el employeur fi entreprise fiha 500 3amel wala akther b nesba lel médecine du travail ?,153
+AZ15,droits,"Ken el entreprise fiha a9al men 500 3amel, chnowa les obligations mte3ha fi médecine du travail ?",153
+AZ16,complexe,Chnowa el objectif mta3 les syndicats professionnels fi Tounes ?,243
+AZ17,complexe,Chnowa les obligations mta3 el maitre m3a el apprenti fi contrat d'apprentissage ?,357
+AZ18,complexe,"Ken el 3amel ykamel yekhdem ba3d ma youfa el contrat w el employeur ma ya3tardhch, chnowa ywali naw3 el contrat ?",17
+AZ19,complexe,Est-ce que el employeur ynajjem ykharrej mra men khedmetha pendant période elli 9bal w ba3d el wilada ?,20
+AZ20,complexe,Chnowa el far9 bin el mas2ouliya mta3 el 3amel fi article 11 w article 12 ?,11|12
+AZ21,abstention,9addech el SMIG fi Tounes tawa ?,abstention
+AZ22,abstention,Kifeh najjem na5ou passeport fi Tounes ?,abstention
+AZ23,abstention,Chnowa el pourcentage mta3 el impot 3al sociétés ?,abstention
+AZ24,abstention,Chnowa el 3o9ouba mta3 wa7ed yaser9 fi entreprise ?,abstention
+AZ25,abstention,Chnowa el 9anoun elli ynaDhem el télétravail fi Tounes ?,abstention

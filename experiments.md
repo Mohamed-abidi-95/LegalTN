@@ -970,3 +970,13 @@ Ne jamais modifier une entrée passée : ajouter une nouvelle entrée pour corri
 - Contrôle manuel (4 questions, non statistique) : arabizi « ykasser haja ghalet » → article 12 cité (standard : abstention) ; « ytaredni bla preavis » → 14 ter et 370 ; « الزيادات في الاجور » → article 94 (majoration 25 % des heures supplémentaires, secteur agricole : réponse partielle) ; TVA restauration → abstention hors périmètre.
 - Latence : première question ≈ 4 min (chargement du reclasseur), puis 16 à 25 s par question.
 - Mesure de référence de cette configuration : Gold 31/37 (30/11/2026), optimiste ; à confirmer sur le jeu de validation séparé.
+
+## 2026-12-06 — Test arabizi fourni par l'utilisateur (25 questions) et corrections de la détection
+- Jeu : reports/gold/test_arabizi_utilisateur/questions.csv (20 questions avec article attendu, 5 abstentions ; questions et étiquettes fournies par l'utilisateur, articles attendus vérifiés sur le texte du corpus). Script lancer.py (API port 8000), sorties resultats.json.
+- Critère : bon si un article attendu est cité (BM25 : top 1) ; pour AZ21-25, bon si abstention.
+- Avant correction : BM25 9/25 ; RAG standard (qwen, hybride top 3) 15/25 ; RAG qualité max (reformulations + reclasseur top 5 + Gemini) 16/25. Abstentions à tort sur les 20 questions du périmètre : 4 / 5 / 3.
+- Défauts trouvés (génériques) : (1) détection arabizi : « 3a9d » non reconnu (AZ01 non traduite) ; (2) Gemini renvoie MALFORMED_RESPONSE (reproductible à T = 0) sur AZ25 → repli sans traduction.
+- Corrections (src/traduction/dialecte.py) : motif « lettres + chiffres 2-9 à toute position » ; second essai préfixé « Question : » si la réponse est vide. Contrôle : 0 question française détectée à tort sur 44 (dev + validation) ; 25/25 questions arabizi détectées.
+- Après correction (AZ01 et AZ25 rejouées) : AZ01 → article 6 cité dans les deux modes ; AZ25 inchangée (abstention correcte). Total : RAG standard 16/25, RAG qualité max 17/25.
+- Échecs restants : AZ11-13 (article 74, repos de nuit des enfants) jamais dans les passages (échec de recherche) ; AZ17 (357, apprentissage) cite 345 ; AZ02 (article 7) présent dans les passages mais Gemini s'abstient ; AZ21 (SMIG) cite 134 et AZ24 (vol) cite 14 quater en qualité max au lieu de s'abstenir ; AZ04 cite 12 au lieu de 11 (étiquette discutable : « ghalet » peut relever des articles 11 ou 12).
+- Limite : 25 questions écrites par une seule personne, une passe ; chiffres indicatifs.

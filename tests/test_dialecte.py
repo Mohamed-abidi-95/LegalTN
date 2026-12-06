@@ -45,3 +45,25 @@ def test_traduction_mise_en_cache(monkeypatch, tmp_path):
     assert r["traduite"] and r["question"] == "كم ساعة أعمل؟"
     r2 = dialecte.traduire("قداش نخدم؟", appeler=lambda q, c: (_ for _ in ()).throw(AssertionError()))
     assert r2["source"] == "cache"
+
+
+def test_arabizi_chiffres_en_toute_position():
+    """Test arabizi du 06/12/2026 : « 3a9d » (chiffre initial puis chiffre interne) n'était pas reconnu."""
+    from traduction import dialecte
+    assert dialecte.est_candidat("Chnowa yaani 3a9d choghl ?")
+    assert not dialecte.est_candidat("Article 14 bis : préavis de 30 jours pour 500 salariés ?")
+
+
+def test_reponse_mal_formee_relancee_avec_prefixe(tmp_path, monkeypatch):
+    from traduction import dialecte
+    monkeypatch.setattr(dialecte, "CACHE", tmp_path / "cache.json")
+    monkeypatch.setattr(dialecte, "_cle_api", lambda: "cle")
+    appels = []
+
+    def appeler(q, cle):
+        appels.append(q)
+        if not q.startswith("Question : "):
+            raise KeyError("parts")
+        return "ما هو القانون؟"
+    r = dialecte.traduire("Chnowa el 9anoun ?", appeler=appeler)
+    assert r["source"] == dialecte.MODELE and r["question"] == "ما هو القانون؟" and len(appels) == 2

@@ -23,7 +23,10 @@ CONSIGNE = ("Tu reçois une question d'un usager sur le Code du travail tunisien
             "répondre et sans ajouter d'information. Si elle est déjà en arabe standard, renvoie-la telle quelle. "
             "Donne uniquement la question.")
 ARABE = re.compile(r"[؀-ۿ]")
-ARABIZI_CHIFFRE = re.compile(r"(?i)\b[a-z]*[a-z][2-9][a-z]*\b|\b[379][a-z]+\b")
+# Mot mêlant lettres et chiffres-lettres 2-9 à n'importe quelle position (« 3a9d », « ya5ou », « 7aml »).
+# L'ancien motif exigeait une lettre juste avant le chiffre ou un chiffre initial suivi de lettres seulement :
+# « 3a9d » n'était pas reconnu (test arabizi du 06/12/2026, AZ01).
+ARABIZI_CHIFFRE = re.compile(r"(?i)\b(?=[a-z2-9]*[a-z])[a-z]*[2-9][a-z2-9]*\b")
 ARABIZI_MOTS = re.compile(r"(?i)\b(chhal|chnowa|chnoua|chkoun|9addech|kadech|nejem|najem|ynajem|3andi|ken|mta3|"
                           r"fel|bech|lezem|barcha|kifech|wela|mte3i|chehriya|khedma|nekhdem|tardouni|nekhou|bla|ytaredni|ynajmou)\b")
 _verrou = threading.Lock()
@@ -82,7 +85,12 @@ def traduire(question, appeler=_appeler):
     if not cle:
         return {**res, "source": "repli", "erreur": "GEMINI_API_KEY absente"}
     try:
-        t = appeler(q, cle)
+        try:
+            t = appeler(q, cle)
+        except (KeyError, IndexError):
+            # Réponse sans contenu (finishReason MALFORMED_RESPONSE, reproductible à température 0 sur certaines
+            # questions) : un second essai avec la question préfixée suffit (test arabizi du 06/12/2026, AZ25).
+            t = appeler("Question : " + q, cle)
     except (OSError, KeyError, IndexError, json.JSONDecodeError) as e:
         return {**res, "source": "repli", "erreur": type(e).__name__}
     if not t or not ARABE.search(t):  # sortie vide ou non arabe : on garde la question d'origine
