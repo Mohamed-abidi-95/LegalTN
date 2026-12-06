@@ -376,7 +376,7 @@
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ question: q, k: 3, mode: state.rag ? "rag" : "bm25",
                                qualite: state.rag && state.qualite ? "max" : "standard",
-                               generateur: state.generateur || "qwen" }),
+                               generateur: state.generateur || "gemini" }),
       });
       const d = await r.json();
       if (!r.ok) etatErreur(d.erreur || String(r.status));

@@ -993,3 +993,4 @@ Ne jamais modifier une entrée passée : ajouter une nouvelle entrée pour corri
 - Bonnes réponses qwen → Gemini : arabe 7 → 10/15 ; tunisien 5 → 8/13 ; arabizi Gold 2 → 4/9 ; arabizi AZ 14 → 16/20 ; refus hors périmètre 15 → 14/18 ; total 43 → 52/75 (+11 / −2, McNemar exact p = 0,022).
 - Abstentions à tort 9 → 3/57 ; mauvais article cité 20 → 16/57.
 - Lecture : Gemini meilleur dans chaque groupe de langue, significatif sur le total seulement (groupes trop petits). Une question hors périmètre de plus reçoit une réponse. Jeux déjà utilisés pour des choix : à confirmer sur le jeu de validation. Gemini = dépendance en ligne (question et articles publics envoyés).
+- Décision (06/12/2026, demandée par l'utilisateur) : Gemini devient le générateur par défaut du RAG standard dans l'application (repli automatique sur qwen sans clé Gemini ; qwen reste sélectionnable).

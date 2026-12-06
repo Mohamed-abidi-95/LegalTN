@@ -109,7 +109,7 @@ def reclasseur():
 MODELES_GENERATEUR = {"qwen": rag.MODELE_DEFAUT, "gemini": MODELE_QUALITE}
 
 
-def repondre_rag(question, chaine, k, qualite="standard", question_origine=None, generateur="qwen"):
+def repondre_rag(question, chaine, k, qualite="standard", question_origine=None, generateur="gemini"):
     """Mode RAG (variante P2V) : LLM limité aux articles retrouvés, citations vérifiées.
 
     Si le LLM est injoignable, on répond avec le pipeline et on le signale : la démo ne plante pas."""
@@ -130,7 +130,7 @@ def repondre_rag(question, chaine, k, qualite="standard", question_origine=None,
     if r.get("erreur"):
         repli = chaine.repondre(question, k=k)
         repli.update({"mode": "bm25", "avertissement":
-                      "LLM local indisponible : réponse par la recherche classique seule."})
+                      "Modèle de langage indisponible : réponse par la recherche classique seule."})
         return repli
     textes = {}
     for lg in ("fr", "ar"):
@@ -262,7 +262,8 @@ def creer_serveur(port=8000):
             if qualite not in ("standard", "max"):
                 self.envoyer(400, {"erreur": "qualite doit valoir 'standard' ou 'max'."})
                 return
-            generateur = contenu.get("generateur", "qwen")
+            # Défaut Gemini (choix de l'équipe, 06/12/2026 : 52/75 contre 43/75 pour qwen, p = 0,022) ; sans clé : qwen.
+            generateur = contenu.get("generateur", "gemini")
             if generateur not in MODELES_GENERATEUR:
                 self.envoyer(400, {"erreur": "generateur doit valoir 'qwen' ou 'gemini'."})
                 return
